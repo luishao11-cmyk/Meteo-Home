@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:15:20.261042+01:00",
+  "generated_at": "2026-12-17T18:57:50.313254+01:00",
   "timezone": "Europe/Madrid",
   "source": "Meteo v14",
   "locations": {
@@ -12,270 +12,270 @@
         "longitude": -3.639,
         "elevation_m": 680
       },
-      "generated_at": "2026-12-17T07:15:28.199610+01:00",
+      "generated_at": "2026-12-17T18:57:57.630938+01:00",
       "timezone": "Europe/Madrid",
       "daily": {
         "models": {
           "ECMWF (europeo)": {
             "2026-12-17": {
-              "tmax": 10.0,
+              "tmax": 10.1,
               "tmin": 4.0,
               "rain_prob": 100,
-              "rain_mm": 9.9,
+              "rain_mm": 8.9,
               "snow_cm": 0.0,
-              "wind_gust": 38.2,
-              "wind_dir": 266,
+              "wind_gust": 32.4,
+              "wind_dir": 272,
               "weather_code": 61,
-              "feels_max": 6.2,
-              "feels_min": 0.5,
-              "t850_min": 1.7,
-              "iso_min": null,
-              "snow_depth_max_m": 0.0,
-              "cape_max": 10.0
-            },
-            "2026-12-18": {
-              "tmax": 10.1,
-              "tmin": 4.1,
-              "rain_prob": 100,
-              "rain_mm": 4.5,
-              "snow_cm": 0.0,
-              "wind_gust": 43.2,
-              "wind_dir": 227,
-              "weather_code": 55,
-              "feels_max": 7.1,
-              "feels_min": 1.2,
-              "t850_min": 1.3,
+              "feels_max": 6.3,
+              "feels_min": 0.4,
+              "t850_min": 1.9,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 20.0
             },
-            "2026-12-19": {
-              "tmax": 11.9,
-              "tmin": 5.8,
-              "rain_prob": 95,
-              "rain_mm": 3.5,
+            "2026-12-18": {
+              "tmax": 9.6,
+              "tmin": 3.9,
+              "rain_prob": 100,
+              "rain_mm": 2.9,
               "snow_cm": 0.0,
-              "wind_gust": 64.8,
-              "wind_dir": 237,
+              "wind_gust": 44.6,
+              "wind_dir": 230,
               "weather_code": 53,
-              "feels_max": 7.3,
-              "feels_min": 1.4,
+              "feels_max": 5.9,
+              "feels_min": 1.5,
               "t850_min": 1.3,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 350.0
+              "cape_max": 10.0
+            },
+            "2026-12-19": {
+              "tmax": 11.9,
+              "tmin": 5.7,
+              "rain_prob": 100,
+              "rain_mm": 2.5,
+              "snow_cm": 0.0,
+              "wind_gust": 65.5,
+              "wind_dir": 234,
+              "weather_code": 53,
+              "feels_max": 6.8,
+              "feels_min": 1.1,
+              "t850_min": 1.0,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 180.0
             },
             "2026-12-20": {
               "tmax": 9.6,
-              "tmin": 4.2,
-              "rain_prob": 18,
+              "tmin": 3.9,
+              "rain_prob": 16,
               "rain_mm": 0.1,
               "snow_cm": 0.0,
-              "wind_gust": 50.4,
-              "wind_dir": 244,
+              "wind_gust": 45.4,
+              "wind_dir": 243,
               "weather_code": 51,
               "feels_max": 5.4,
-              "feels_min": 0.2,
-              "t850_min": 0.4,
+              "feels_min": 0.1,
+              "t850_min": 0.6,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2026-12-21": {
-              "tmax": 9.5,
+              "tmax": 9.2,
               "tmin": 4.9,
-              "rain_prob": 8,
-              "rain_mm": 0.0,
+              "rain_prob": 10,
+              "rain_mm": 0.2,
               "snow_cm": 0.0,
               "wind_gust": 37.4,
-              "wind_dir": 246,
-              "weather_code": 3,
-              "feels_max": 4.9,
-              "feels_min": 0.5,
-              "t850_min": -0.4,
+              "wind_dir": 250,
+              "weather_code": 51,
+              "feels_max": 4.7,
+              "feels_min": 0.6,
+              "t850_min": -0.1,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2026-12-22": {
-              "tmax": 11.5,
-              "tmin": 4.2,
-              "rain_prob": 33,
-              "rain_mm": 1.4,
+              "tmax": 10.8,
+              "tmin": 5.2,
+              "rain_prob": 47,
+              "rain_mm": 4.7,
               "snow_cm": 0.0,
               "wind_gust": 45.0,
-              "wind_dir": 223,
-              "weather_code": 51,
-              "feels_max": 9.1,
-              "feels_min": -0.3,
-              "t850_min": 1.1,
+              "wind_dir": 219,
+              "weather_code": 53,
+              "feels_max": 8.7,
+              "feels_min": 0.8,
+              "t850_min": 4.2,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 90.0
+              "cape_max": 30.0
             },
             "2026-12-23": {
-              "tmax": 9.8,
-              "tmin": 3.7,
-              "rain_prob": 10,
+              "tmax": 13.5,
+              "tmin": 6.7,
+              "rain_prob": 6,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 23.8,
-              "wind_dir": 257,
+              "wind_gust": 34.6,
+              "wind_dir": 258,
               "weather_code": 3,
-              "feels_max": 7.0,
-              "feels_min": 2.6,
-              "t850_min": 0.2,
+              "feels_max": 10.1,
+              "feels_min": 5.4,
+              "t850_min": 4.1,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 0.0
+              "cape_max": 10.0
             }
           },
           "GFS": {
             "2026-12-17": {
-              "tmax": 10.4,
-              "tmin": 5.4,
+              "tmax": 11.0,
+              "tmin": 5.7,
               "rain_prob": 100,
-              "rain_mm": 11.4,
+              "rain_mm": 11.7,
               "snow_cm": 0.0,
-              "wind_gust": 26.3,
-              "wind_dir": 270,
+              "wind_gust": 28.4,
+              "wind_dir": 265,
               "weather_code": 63,
-              "feels_max": 6.3,
-              "feels_min": 2.2,
+              "feels_max": 6.2,
+              "feels_min": 1.9,
               "t850_min": 1.2,
-              "iso_min": 1630.0,
+              "iso_min": 1640.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 10.0
             },
             "2026-12-18": {
-              "tmax": 8.7,
-              "tmin": 5.4,
-              "rain_prob": 89,
-              "rain_mm": 2.1,
+              "tmax": 10.1,
+              "tmin": 5.5,
+              "rain_prob": 100,
+              "rain_mm": 3.4,
               "snow_cm": 0.0,
-              "wind_gust": 43.2,
+              "wind_gust": 42.5,
               "wind_dir": 227,
               "weather_code": 61,
-              "feels_max": 5.6,
-              "feels_min": 1.1,
-              "t850_min": 0.7,
-              "iso_min": 1730.0,
+              "feels_max": 7.5,
+              "feels_min": 0.9,
+              "t850_min": 1.1,
+              "iso_min": 1770.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2026-12-19": {
-              "tmax": 11.4,
-              "tmin": 5.7,
-              "rain_prob": 94,
-              "rain_mm": 0.7,
+              "tmax": 11.5,
+              "tmin": 5.2,
+              "rain_prob": 90,
+              "rain_mm": 2.7,
               "snow_cm": 0.0,
               "wind_gust": 54.7,
-              "wind_dir": 244,
+              "wind_dir": 242,
               "weather_code": 53,
-              "feels_max": 5.9,
+              "feels_max": 6.2,
               "feels_min": 0.9,
-              "t850_min": -0.5,
-              "iso_min": 1340.0,
+              "t850_min": -0.2,
+              "iso_min": 1380.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 110.0
+              "cape_max": 130.0
             },
             "2026-12-20": {
-              "tmax": 9.6,
-              "tmin": 5.7,
-              "rain_prob": 29,
-              "rain_mm": 0.2,
+              "tmax": 9.4,
+              "tmin": 4.6,
+              "rain_prob": 35,
+              "rain_mm": 0.3,
               "snow_cm": 0.0,
-              "wind_gust": 58.0,
+              "wind_gust": 56.5,
               "wind_dir": 278,
               "weather_code": 51,
-              "feels_max": 4.4,
-              "feels_min": -1.1,
-              "t850_min": -1.1,
-              "iso_min": 1280.0,
+              "feels_max": 4.8,
+              "feels_min": -0.2,
+              "t850_min": -1.0,
+              "iso_min": 1320.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 20.0
             },
             "2026-12-21": {
-              "tmax": 9.0,
-              "tmin": 5.0,
+              "tmax": 8.8,
+              "tmin": 5.4,
               "rain_prob": 6,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 52.9,
-              "wind_dir": 269,
+              "wind_gust": 48.2,
+              "wind_dir": 268,
               "weather_code": 3,
-              "feels_max": 4.8,
-              "feels_min": 2.0,
+              "feels_max": 4.1,
+              "feels_min": 0.6,
               "t850_min": -0.4,
-              "iso_min": 1470.0,
+              "iso_min": 1460.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 10.0
             },
             "2026-12-22": {
-              "tmax": 9.9,
-              "tmin": 5.6,
-              "rain_prob": 19,
+              "tmax": 12.1,
+              "tmin": 7.5,
+              "rain_prob": 16,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 61.6,
-              "wind_dir": 286,
+              "wind_gust": 59.4,
+              "wind_dir": 274,
               "weather_code": 3,
-              "feels_max": 4.7,
-              "feels_min": 2.3,
-              "t850_min": -0.4,
-              "iso_min": 1430.0,
+              "feels_max": 7.3,
+              "feels_min": 4.1,
+              "t850_min": 1.6,
+              "iso_min": 1670.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 20.0
+              "cape_max": 0.0
             },
             "2026-12-23": {
-              "tmax": 7.5,
-              "tmin": 3.8,
-              "rain_prob": 6,
+              "tmax": 9.9,
+              "tmin": 5.6,
+              "rain_prob": 1,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 49.0,
-              "wind_dir": 342,
+              "wind_gust": 37.4,
+              "wind_dir": 348,
               "weather_code": 3,
-              "feels_max": 2.5,
-              "feels_min": 0.4,
-              "t850_min": -1.7,
-              "iso_min": 1230.0,
+              "feels_max": 5.1,
+              "feels_min": 2.8,
+              "t850_min": -1.6,
+              "iso_min": 1380.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 10.0
+              "cape_max": 30.0
             }
           },
           "AROME": {
             "2026-12-17": {
-              "tmax": 10.1,
-              "tmin": 5.2,
+              "tmax": 10.3,
+              "tmin": 5.6,
               "rain_prob": null,
-              "rain_mm": 11.1,
+              "rain_mm": 11.0,
               "snow_cm": null,
-              "wind_gust": 46.4,
-              "wind_dir": 257,
+              "wind_gust": 48.6,
+              "wind_dir": 262,
               "weather_code": null,
-              "feels_max": 6.5,
-              "feels_min": 1.0,
+              "feels_max": 6.1,
+              "feels_min": 1.4,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
               "cape_max": 60.0
             },
             "2026-12-18": {
-              "tmax": 9.2,
-              "tmin": 5.6,
+              "tmax": 9.3,
+              "tmin": 5.9,
               "rain_prob": null,
-              "rain_mm": 0.2,
+              "rain_mm": 1.4,
               "snow_cm": null,
-              "wind_gust": 42.8,
-              "wind_dir": 226,
+              "wind_gust": 45.4,
+              "wind_dir": 227,
               "weather_code": null,
-              "feels_max": 6.4,
-              "feels_min": 1.2,
+              "feels_max": 6.8,
+              "feels_min": 1.4,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 160.0
+              "cape_max": 150.0
             }
           }
         },
@@ -314,7 +314,7 @@
         "models": {
           "ECMWF": {
             "2026-12-17T00:00": {
-              "temperature": 5.7,
+              "temperature": 5.9,
               "precipitation": 0.43,
               "rain": 0.43,
               "snowfall": 0.0,
@@ -322,7 +322,7 @@
               "probability": 77
             },
             "2026-12-17T01:00": {
-              "temperature": 5.5,
+              "temperature": 5.8,
               "precipitation": 0.43,
               "rain": 0.43,
               "snowfall": 0.0,
@@ -330,151 +330,151 @@
               "probability": 98
             },
             "2026-12-17T02:00": {
-              "temperature": 5.6,
-              "precipitation": 1.77,
-              "rain": 1.77,
+              "temperature": 5.8,
+              "precipitation": 1.53,
+              "rain": 1.53,
               "snowfall": 0.0,
               "weather_code": 61,
               "probability": 100
             },
             "2026-12-17T03:00": {
-              "temperature": 5.9,
-              "precipitation": 1.77,
-              "rain": 1.77,
+              "temperature": 6.0,
+              "precipitation": 1.53,
+              "rain": 1.53,
               "snowfall": 0.0,
               "weather_code": 61,
               "probability": 100
             },
             "2026-12-17T04:00": {
               "temperature": 6.0,
-              "precipitation": 1.77,
-              "rain": 1.77,
+              "precipitation": 1.53,
+              "rain": 1.53,
               "snowfall": 0.0,
               "weather_code": 61,
               "probability": 100
             },
             "2026-12-17T05:00": {
-              "temperature": 6.0,
-              "precipitation": 0.67,
-              "rain": 0.67,
+              "temperature": 5.8,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
               "weather_code": 53,
               "probability": 100
             },
             "2026-12-17T06:00": {
-              "temperature": 5.8,
-              "precipitation": 0.67,
-              "rain": 0.67,
+              "temperature": 5.6,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 99
+              "probability": 100
             },
             "2026-12-17T07:00": {
-              "temperature": 5.7,
-              "precipitation": 0.67,
-              "rain": 0.67,
+              "temperature": 5.4,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 96
+              "probability": 100
             },
             "2026-12-17T08:00": {
               "temperature": 5.5,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 91
+              "probability": 93
             },
             "2026-12-17T09:00": {
-              "temperature": 5.4,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 5.7,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 84
+              "probability": 81
             },
             "2026-12-17T10:00": {
-              "temperature": 5.7,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 6.2,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 73
+              "probability": 67
             },
             "2026-12-17T11:00": {
-              "temperature": 6.8,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 7.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 55
+              "weather_code": 1,
+              "probability": 46
             },
             "2026-12-17T12:00": {
               "temperature": 8.4,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 33
+              "weather_code": 1,
+              "probability": 22
             },
             "2026-12-17T13:00": {
-              "temperature": 9.5,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 9.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 16
+              "weather_code": 1,
+              "probability": 4
             },
             "2026-12-17T14:00": {
               "temperature": 9.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 7
-            },
-            "2026-12-17T15:00": {
-              "temperature": 10.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 3
-            },
-            "2026-12-17T16:00": {
-              "temperature": 9.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 1,
               "probability": 0
             },
-            "2026-12-17T17:00": {
-              "temperature": 8.5,
+            "2026-12-17T15:00": {
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 1,
               "probability": 0
             },
-            "2026-12-17T18:00": {
-              "temperature": 6.9,
+            "2026-12-17T16:00": {
+              "temperature": 10.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2026-12-17T17:00": {
+              "temperature": 8.7,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 0
+            },
+            "2026-12-17T18:00": {
+              "temperature": 6.8,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
               "probability": 0
             },
             "2026-12-17T19:00": {
-              "temperature": 5.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 5.3,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 51,
               "probability": 0
             },
             "2026-12-17T20:00": {
-              "temperature": 4.8,
+              "temperature": 4.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -482,11 +482,11 @@
               "probability": 0
             },
             "2026-12-17T21:00": {
-              "temperature": 4.2,
+              "temperature": 4.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2026-12-17T22:00": {
@@ -494,7 +494,7 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2026-12-17T23:00": {
@@ -502,7 +502,7 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2026-12-18T00:00": {
@@ -519,95 +519,95 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 4
             },
             "2026-12-18T02:00": {
               "temperature": 5.6,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 14
+              "probability": 27
             },
             "2026-12-18T03:00": {
-              "temperature": 5.6,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 5.8,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 34
+              "probability": 59
             },
             "2026-12-18T04:00": {
-              "temperature": 5.6,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 5.8,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 53
+              "probability": 84
             },
             "2026-12-18T05:00": {
-              "temperature": 5.6,
-              "precipitation": 1.23,
-              "rain": 1.23,
+              "temperature": 5.8,
+              "precipitation": 0.77,
+              "rain": 0.77,
               "snowfall": 0.0,
-              "weather_code": 55,
-              "probability": 72
+              "weather_code": 53,
+              "probability": 96
             },
             "2026-12-18T06:00": {
-              "temperature": 5.6,
-              "precipitation": 1.23,
-              "rain": 1.23,
+              "temperature": 5.8,
+              "precipitation": 0.77,
+              "rain": 0.77,
               "snowfall": 0.0,
-              "weather_code": 55,
-              "probability": 90
+              "weather_code": 53,
+              "probability": 100
             },
             "2026-12-18T07:00": {
-              "temperature": 5.6,
-              "precipitation": 1.23,
-              "rain": 1.23,
+              "temperature": 5.9,
+              "precipitation": 0.77,
+              "rain": 0.77,
               "snowfall": 0.0,
-              "weather_code": 55,
+              "weather_code": 53,
               "probability": 100
             },
             "2026-12-18T08:00": {
-              "temperature": 5.9,
-              "precipitation": 0.17,
-              "rain": 0.17,
+              "temperature": 6.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 98
+              "weather_code": 3,
+              "probability": 92
             },
             "2026-12-18T09:00": {
-              "temperature": 6.3,
-              "precipitation": 0.17,
-              "rain": 0.17,
+              "temperature": 6.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 89
+              "weather_code": 3,
+              "probability": 79
             },
             "2026-12-18T10:00": {
-              "temperature": 6.7,
-              "precipitation": 0.17,
-              "rain": 0.17,
+              "temperature": 6.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 76
+              "weather_code": 3,
+              "probability": 65
             },
             "2026-12-18T11:00": {
-              "temperature": 7.3,
+              "temperature": 7.4,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 58
+              "probability": 52
             },
             "2026-12-18T12:00": {
-              "temperature": 8.0,
+              "temperature": 8.1,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 37
+              "probability": 39
             },
             "2026-12-18T13:00": {
               "temperature": 8.6,
@@ -615,26 +615,26 @@
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 20
+              "probability": 27
             },
             "2026-12-18T14:00": {
-              "temperature": 9.2,
+              "temperature": 8.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 12
+              "probability": 18
             },
             "2026-12-18T15:00": {
-              "temperature": 9.8,
+              "temperature": 8.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 9
+              "probability": 11
             },
             "2026-12-18T16:00": {
-              "temperature": 10.0,
+              "temperature": 8.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -642,7 +642,7 @@
               "probability": 6
             },
             "2026-12-18T17:00": {
-              "temperature": 9.6,
+              "temperature": 8.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -650,7 +650,7 @@
               "probability": 3
             },
             "2026-12-18T18:00": {
-              "temperature": 8.8,
+              "temperature": 8.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -658,7 +658,7 @@
               "probability": 1
             },
             "2026-12-18T19:00": {
-              "temperature": 8.2,
+              "temperature": 8.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -666,7 +666,7 @@
               "probability": 0
             },
             "2026-12-18T20:00": {
-              "temperature": 7.9,
+              "temperature": 8.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -674,7 +674,7 @@
               "probability": 0
             },
             "2026-12-18T21:00": {
-              "temperature": 7.8,
+              "temperature": 8.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -682,7 +682,7 @@
               "probability": 0
             },
             "2026-12-18T22:00": {
-              "temperature": 7.8,
+              "temperature": 8.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -690,203 +690,203 @@
               "probability": 0
             },
             "2026-12-18T23:00": {
-              "temperature": 7.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 8.6,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
+              "weather_code": 51,
+              "probability": 0
             },
             "2026-12-19T00:00": {
-              "temperature": 8.1,
+              "temperature": 8.8,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 0
+            },
+            "2026-12-19T01:00": {
+              "temperature": 8.9,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 0
+            },
+            "2026-12-19T02:00": {
+              "temperature": 8.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 1
+              "probability": 0
             },
-            "2026-12-19T01:00": {
+            "2026-12-19T03:00": {
+              "temperature": 8.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2026-12-19T04:00": {
               "temperature": 8.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
-            },
-            "2026-12-19T02:00": {
-              "temperature": 8.2,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 2
-            },
-            "2026-12-19T03:00": {
-              "temperature": 7.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 2
-            },
-            "2026-12-19T04:00": {
-              "temperature": 7.8,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 2
+              "probability": 0
             },
             "2026-12-19T05:00": {
-              "temperature": 7.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 8.3,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 3
+              "weather_code": 51,
+              "probability": 2
             },
             "2026-12-19T06:00": {
-              "temperature": 8.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 8.5,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 51,
               "probability": 4
             },
             "2026-12-19T07:00": {
-              "temperature": 8.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 8.7,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 51,
               "probability": 6
             },
             "2026-12-19T08:00": {
-              "temperature": 8.7,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 9.0,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 7
+              "probability": 5
             },
             "2026-12-19T09:00": {
-              "temperature": 9.1,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 9.3,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 8
+              "probability": 4
             },
             "2026-12-19T10:00": {
-              "temperature": 9.5,
+              "temperature": 9.7,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 6
+            },
+            "2026-12-19T11:00": {
+              "temperature": 10.1,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 13
+            },
+            "2026-12-19T12:00": {
+              "temperature": 10.5,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 24
+            },
+            "2026-12-19T13:00": {
+              "temperature": 10.8,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 37
+            },
+            "2026-12-19T14:00": {
+              "temperature": 11.1,
               "precipitation": 0.07,
               "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 14
-            },
-            "2026-12-19T11:00": {
-              "temperature": 10.2,
-              "precipitation": 0.17,
-              "rain": 0.17,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 29
-            },
-            "2026-12-19T12:00": {
-              "temperature": 10.9,
-              "precipitation": 0.17,
-              "rain": 0.17,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 50
-            },
-            "2026-12-19T13:00": {
-              "temperature": 11.4,
-              "precipitation": 0.17,
-              "rain": 0.17,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 67
-            },
-            "2026-12-19T14:00": {
-              "temperature": 11.3,
-              "precipitation": 0.53,
-              "rain": 0.53,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 79
+              "probability": 54
             },
             "2026-12-19T15:00": {
-              "temperature": 10.9,
+              "temperature": 11.2,
+              "precipitation": 0.07,
+              "rain": 0.07,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 72
+            },
+            "2026-12-19T16:00": {
+              "temperature": 11.0,
+              "precipitation": 0.07,
+              "rain": 0.07,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 86
+            },
+            "2026-12-19T17:00": {
+              "temperature": 10.0,
               "precipitation": 0.53,
               "rain": 0.53,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 89
+              "probability": 95
             },
-            "2026-12-19T16:00": {
-              "temperature": 10.3,
+            "2026-12-19T18:00": {
+              "temperature": 8.6,
+              "precipitation": 0.53,
+              "rain": 0.53,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 100
+            },
+            "2026-12-19T19:00": {
+              "temperature": 7.4,
               "precipitation": 0.53,
               "rain": 0.53,
               "snowfall": 0.0,
               "weather_code": 53,
               "probability": 94
             },
-            "2026-12-19T17:00": {
-              "temperature": 9.5,
-              "precipitation": 0.37,
-              "rain": 0.37,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 95
-            },
-            "2026-12-19T18:00": {
-              "temperature": 8.4,
-              "precipitation": 0.37,
-              "rain": 0.37,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 92
-            },
-            "2026-12-19T19:00": {
-              "temperature": 7.5,
-              "precipitation": 0.37,
-              "rain": 0.37,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 82
-            },
             "2026-12-19T20:00": {
-              "temperature": 6.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 58
-            },
-            "2026-12-19T21:00": {
-              "temperature": 6.2,
+              "temperature": 6.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 2,
-              "probability": 27
+              "probability": 68
             },
-            "2026-12-19T22:00": {
-              "temperature": 5.7,
+            "2026-12-19T21:00": {
+              "temperature": 6.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
+              "probability": 31
+            },
+            "2026-12-19T22:00": {
+              "temperature": 5.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 0,
               "probability": 4
             },
             "2026-12-19T23:00": {
-              "temperature": 5.2,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 5.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
+              "weather_code": 1,
               "probability": 0
             }
           },
@@ -937,7 +937,7 @@
               "rain": 1.3,
               "snowfall": 0.0,
               "weather_code": 61,
-              "probability": 96
+              "probability": 95
             },
             "2026-12-17T06:00": {
               "temperature": 6.8,
@@ -945,7 +945,7 @@
               "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 87
+              "probability": 86
             },
             "2026-12-17T07:00": {
               "temperature": 6.9,
@@ -961,26 +961,26 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 67
+              "probability": 71
             },
             "2026-12-17T09:00": {
               "temperature": 7.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 55
-            },
-            "2026-12-17T10:00": {
-              "temperature": 7.3,
               "precipitation": 0.1,
               "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 48
+              "probability": 65
+            },
+            "2026-12-17T10:00": {
+              "temperature": 7.4,
+              "precipitation": 0.3,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 58
             },
             "2026-12-17T11:00": {
-              "temperature": 7.7,
+              "temperature": 8.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -988,63 +988,63 @@
               "probability": 49
             },
             "2026-12-17T12:00": {
-              "temperature": 9.0,
+              "temperature": 9.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 54
+              "probability": 39
             },
             "2026-12-17T13:00": {
-              "temperature": 9.8,
+              "temperature": 10.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 52
+              "probability": 29
             },
             "2026-12-17T14:00": {
-              "temperature": 10.2,
+              "temperature": 10.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 37
+              "weather_code": 0,
+              "probability": 18
             },
             "2026-12-17T15:00": {
+              "temperature": 11.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 0,
+              "probability": 8
+            },
+            "2026-12-17T16:00": {
+              "temperature": 10.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 0,
+              "probability": 0
+            },
+            "2026-12-17T17:00": {
               "temperature": 10.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 16
-            },
-            "2026-12-17T16:00": {
-              "temperature": 10.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
               "weather_code": 2,
               "probability": 0
             },
-            "2026-12-17T17:00": {
-              "temperature": 9.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 0
-            },
             "2026-12-17T18:00": {
-              "temperature": 8.9,
+              "temperature": 9.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 3,
               "probability": 0
             },
             "2026-12-17T19:00": {
-              "temperature": 8.2,
+              "temperature": 8.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1052,7 +1052,7 @@
               "probability": 0
             },
             "2026-12-17T20:00": {
-              "temperature": 7.7,
+              "temperature": 7.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1060,7 +1060,7 @@
               "probability": 0
             },
             "2026-12-17T21:00": {
-              "temperature": 7.4,
+              "temperature": 7.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1068,7 +1068,7 @@
               "probability": 0
             },
             "2026-12-17T22:00": {
-              "temperature": 6.6,
+              "temperature": 6.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1084,7 +1084,7 @@
               "probability": 0
             },
             "2026-12-18T00:00": {
-              "temperature": 5.4,
+              "temperature": 5.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1092,7 +1092,7 @@
               "probability": 0
             },
             "2026-12-18T01:00": {
-              "temperature": 5.5,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1100,7 +1100,7 @@
               "probability": 0
             },
             "2026-12-18T02:00": {
-              "temperature": 5.9,
+              "temperature": 6.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1108,7 +1108,7 @@
               "probability": 0
             },
             "2026-12-18T03:00": {
-              "temperature": 6.2,
+              "temperature": 6.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1116,127 +1116,127 @@
               "probability": 0
             },
             "2026-12-18T04:00": {
-              "temperature": 6.3,
+              "temperature": 6.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 6
+              "probability": 3
             },
             "2026-12-18T05:00": {
-              "temperature": 6.1,
+              "temperature": 6.2,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 30
+            },
+            "2026-12-18T06:00": {
+              "temperature": 6.3,
+              "precipitation": 0.4,
+              "rain": 0.4,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 68
+            },
+            "2026-12-18T07:00": {
+              "temperature": 6.4,
+              "precipitation": 2.2,
+              "rain": 2.2,
+              "snowfall": 0.0,
+              "weather_code": 61,
+              "probability": 94
+            },
+            "2026-12-18T08:00": {
+              "temperature": 6.5,
+              "precipitation": 0.7,
+              "rain": 0.7,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 100
+            },
+            "2026-12-18T09:00": {
+              "temperature": 6.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 97
+            },
+            "2026-12-18T10:00": {
+              "temperature": 6.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 87
+            },
+            "2026-12-18T11:00": {
+              "temperature": 7.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 67
+            },
+            "2026-12-18T12:00": {
+              "temperature": 7.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 41
+            },
+            "2026-12-18T13:00": {
+              "temperature": 8.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 23
+            },
+            "2026-12-18T14:00": {
+              "temperature": 8.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 21
+            },
+            "2026-12-18T15:00": {
+              "temperature": 9.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 27
+            },
+            "2026-12-18T16:00": {
+              "temperature": 10.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 29
             },
-            "2026-12-18T06:00": {
-              "temperature": 6.0,
-              "precipitation": 0.2,
-              "rain": 0.2,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 59
-            },
-            "2026-12-18T07:00": {
-              "temperature": 5.9,
-              "precipitation": 1.4,
-              "rain": 1.4,
-              "snowfall": 0.0,
-              "weather_code": 61,
-              "probability": 81
-            },
-            "2026-12-18T08:00": {
-              "temperature": 6.1,
-              "precipitation": 0.4,
-              "rain": 0.4,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 89
-            },
-            "2026-12-18T09:00": {
-              "temperature": 6.3,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 89
-            },
-            "2026-12-18T10:00": {
-              "temperature": 6.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 84
-            },
-            "2026-12-18T11:00": {
-              "temperature": 6.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 72
-            },
-            "2026-12-18T12:00": {
-              "temperature": 7.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 54
-            },
-            "2026-12-18T13:00": {
-              "temperature": 8.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 39
-            },
-            "2026-12-18T14:00": {
-              "temperature": 8.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 30
-            },
-            "2026-12-18T15:00": {
-              "temperature": 8.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 25
-            },
-            "2026-12-18T16:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 19
-            },
             "2026-12-18T17:00": {
-              "temperature": 8.7,
+              "temperature": 9.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 12
+              "probability": 21
             },
             "2026-12-18T18:00": {
-              "temperature": 7.9,
+              "temperature": 9.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 5
+              "probability": 9
             },
             "2026-12-18T19:00": {
-              "temperature": 8.1,
+              "temperature": 9.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1244,7 +1244,7 @@
               "probability": 0
             },
             "2026-12-18T20:00": {
-              "temperature": 8.2,
+              "temperature": 9.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1252,15 +1252,15 @@
               "probability": 0
             },
             "2026-12-18T21:00": {
-              "temperature": 8.4,
+              "temperature": 8.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2026-12-18T22:00": {
-              "temperature": 8.5,
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1268,7 +1268,7 @@
               "probability": 0
             },
             "2026-12-18T23:00": {
-              "temperature": 8.1,
+              "temperature": 8.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1280,192 +1280,192 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2026-12-19T01:00": {
-              "temperature": 8.6,
+              "temperature": 8.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
               "probability": 0
             },
             "2026-12-19T02:00": {
-              "temperature": 8.6,
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
+              "weather_code": 2,
+              "probability": 1
             },
             "2026-12-19T03:00": {
-              "temperature": 8.3,
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 2
             },
             "2026-12-19T04:00": {
-              "temperature": 8.6,
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 3
             },
             "2026-12-19T05:00": {
-              "temperature": 8.7,
+              "temperature": 8.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 4
+            },
+            "2026-12-19T06:00": {
+              "temperature": 8.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 5
             },
-            "2026-12-19T06:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 11
-            },
             "2026-12-19T07:00": {
-              "temperature": 9.0,
+              "temperature": 9.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 45,
-              "probability": 19
+              "probability": 10
             },
             "2026-12-19T08:00": {
-              "temperature": 9.0,
+              "temperature": 9.5,
               "precipitation": 0.1,
               "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 28
+              "probability": 24
             },
             "2026-12-19T09:00": {
-              "temperature": 9.7,
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 45,
-              "probability": 38
+              "probability": 42
             },
             "2026-12-19T10:00": {
-              "temperature": 10.4,
+              "temperature": 10.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 45
+              "probability": 55
             },
             "2026-12-19T11:00": {
-              "temperature": 11.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 45
-            },
-            "2026-12-19T12:00": {
               "temperature": 10.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 43
+              "probability": 55
+            },
+            "2026-12-19T12:00": {
+              "temperature": 10.3,
+              "precipitation": 0.2,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 49
             },
             "2026-12-19T13:00": {
-              "temperature": 10.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 45
-            },
-            "2026-12-19T14:00": {
-              "temperature": 11.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 59
-            },
-            "2026-12-19T15:00": {
-              "temperature": 11.4,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 77
-            },
-            "2026-12-19T16:00": {
               "temperature": 10.9,
-              "precipitation": 0.5,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 90
-            },
-            "2026-12-19T17:00": {
-              "temperature": 9.6,
               "precipitation": 0.1,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 94
+              "probability": 48
+            },
+            "2026-12-19T14:00": {
+              "temperature": 10.8,
+              "precipitation": 0.2,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 57
+            },
+            "2026-12-19T15:00": {
+              "temperature": 11.5,
+              "precipitation": 0.2,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 71
+            },
+            "2026-12-19T16:00": {
+              "temperature": 11.3,
+              "precipitation": 0.3,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 81
+            },
+            "2026-12-19T17:00": {
+              "temperature": 10.0,
+              "precipitation": 0.9,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 87
             },
             "2026-12-19T18:00": {
-              "temperature": 7.7,
+              "temperature": 7.9,
+              "precipitation": 0.4,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 90
+            },
+            "2026-12-19T19:00": {
+              "temperature": 7.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 93
+              "weather_code": 2,
+              "probability": 84
             },
-            "2026-12-19T19:00": {
+            "2026-12-19T20:00": {
               "temperature": 7.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 0,
-              "probability": 84
-            },
-            "2026-12-19T20:00": {
-              "temperature": 6.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 61
+              "probability": 60
             },
             "2026-12-19T21:00": {
-              "temperature": 7.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 31
-            },
-            "2026-12-19T22:00": {
-              "temperature": 6.5,
+              "temperature": 6.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 0,
-              "probability": 10
+              "probability": 28
             },
-            "2026-12-19T23:00": {
-              "temperature": 6.1,
-              "precipitation": 0.0,
+            "2026-12-19T22:00": {
+              "temperature": 5.8,
+              "precipitation": 0.1,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 8
+              "weather_code": 51,
+              "probability": 6
+            },
+            "2026-12-19T23:00": {
+              "temperature": 5.4,
+              "precipitation": 0.2,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 6
             }
           },
           "AROME": {
@@ -1526,7 +1526,7 @@
               "probability": null
             },
             "2026-12-17T07:00": {
-              "temperature": 6.1,
+              "temperature": 6.4,
               "precipitation": 0.2,
               "rain": null,
               "snowfall": null,
@@ -1534,7 +1534,7 @@
               "probability": null
             },
             "2026-12-17T08:00": {
-              "temperature": 6.3,
+              "temperature": 6.5,
               "precipitation": 0.3,
               "rain": null,
               "snowfall": null,
@@ -1542,198 +1542,6 @@
               "probability": null
             },
             "2026-12-17T09:00": {
-              "temperature": 6.2,
-              "precipitation": 0.1,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T10:00": {
-              "temperature": 7.0,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T11:00": {
-              "temperature": 7.3,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T12:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T13:00": {
-              "temperature": 9.9,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T14:00": {
-              "temperature": 10.1,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T15:00": {
-              "temperature": 9.8,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T16:00": {
-              "temperature": 9.6,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T17:00": {
-              "temperature": 8.4,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T18:00": {
-              "temperature": 7.3,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T19:00": {
-              "temperature": 6.5,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T20:00": {
-              "temperature": 5.5,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T21:00": {
-              "temperature": 5.4,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T22:00": {
-              "temperature": 5.2,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T23:00": {
-              "temperature": 5.5,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T00:00": {
-              "temperature": 5.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T01:00": {
-              "temperature": 5.6,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T02:00": {
-              "temperature": 5.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T03:00": {
-              "temperature": 5.6,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T04:00": {
-              "temperature": 5.8,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T05:00": {
-              "temperature": 5.8,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T06:00": {
-              "temperature": 5.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T07:00": {
-              "temperature": 5.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T08:00": {
-              "temperature": 6.0,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T09:00": {
               "temperature": 6.4,
               "precipitation": 0.0,
               "rain": null,
@@ -1741,24 +1549,216 @@
               "weather_code": null,
               "probability": null
             },
-            "2026-12-18T10:00": {
-              "temperature": 6.6,
+            "2026-12-17T10:00": {
+              "temperature": 7.4,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T11:00": {
+              "temperature": 7.7,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T12:00": {
+              "temperature": 9.3,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T13:00": {
+              "temperature": 10.3,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T14:00": {
+              "temperature": 10.2,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T15:00": {
+              "temperature": 10.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T16:00": {
+              "temperature": 9.7,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T17:00": {
+              "temperature": 9.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T18:00": {
+              "temperature": 8.1,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T19:00": {
+              "temperature": 7.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T20:00": {
+              "temperature": 6.4,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T21:00": {
+              "temperature": 6.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T22:00": {
+              "temperature": 5.6,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-17T23:00": {
+              "temperature": 6.1,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T00:00": {
+              "temperature": 5.9,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T01:00": {
+              "temperature": 5.9,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T02:00": {
+              "temperature": 6.1,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T03:00": {
+              "temperature": 6.2,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T04:00": {
+              "temperature": 6.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T05:00": {
+              "temperature": 6.0,
+              "precipitation": 0.7,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T06:00": {
+              "temperature": 6.1,
               "precipitation": 0.1,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T07:00": {
+              "temperature": 6.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T08:00": {
+              "temperature": 6.3,
+              "precipitation": 0.5,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T09:00": {
+              "temperature": 6.5,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T10:00": {
+              "temperature": 6.8,
+              "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-18T11:00": {
-              "temperature": 7.5,
-              "precipitation": 0.1,
+              "temperature": 7.4,
+              "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-18T12:00": {
-              "temperature": 8.1,
+              "temperature": 7.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1790,15 +1790,15 @@
               "probability": null
             },
             "2026-12-18T16:00": {
-              "temperature": 8.3,
-              "precipitation": 0.0,
+              "temperature": 8.4,
+              "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-18T17:00": {
-              "temperature": 8.3,
+              "temperature": 8.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1806,7 +1806,7 @@
               "probability": null
             },
             "2026-12-18T18:00": {
-              "temperature": 8.5,
+              "temperature": 8.7,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1822,7 +1822,7 @@
               "probability": null
             },
             "2026-12-18T20:00": {
-              "temperature": 8.7,
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1830,14 +1830,6 @@
               "probability": null
             },
             "2026-12-18T21:00": {
-              "temperature": 9.0,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T22:00": {
               "temperature": 9.1,
               "precipitation": 0.0,
               "rain": null,
@@ -1845,8 +1837,16 @@
               "weather_code": null,
               "probability": null
             },
-            "2026-12-18T23:00": {
+            "2026-12-18T22:00": {
               "temperature": 9.2,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T23:00": {
+              "temperature": 9.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1962,12 +1962,12 @@
           "2026-12-17T05:00": 100,
           "2026-12-17T06:00": 88,
           "2026-12-17T07:00": 65,
-          "2026-12-17T08:00": 58,
-          "2026-12-17T09:00": 43,
-          "2026-12-17T10:00": 25,
-          "2026-12-17T11:00": 5,
-          "2026-12-17T12:00": 5,
-          "2026-12-17T13:00": 3,
+          "2026-12-17T08:00": 40,
+          "2026-12-17T09:00": 35,
+          "2026-12-17T10:00": 20,
+          "2026-12-17T11:00": 10,
+          "2026-12-17T12:00": 3,
+          "2026-12-17T13:00": 0,
           "2026-12-17T14:00": 0,
           "2026-12-17T15:00": 0,
           "2026-12-17T16:00": 0,
@@ -1980,66 +1980,55 @@
           "2026-12-17T23:00": 0,
           "2026-12-18T00:00": 0,
           "2026-12-18T01:00": 0,
-          "2026-12-18T02:00": 10,
-          "2026-12-18T03:00": 20,
-          "2026-12-18T04:00": 48,
-          "2026-12-18T05:00": 75,
-          "2026-12-18T06:00": 80,
-          "2026-12-18T07:00": 90,
-          "2026-12-18T08:00": 83,
-          "2026-12-18T09:00": 60,
-          "2026-12-18T10:00": 43,
-          "2026-12-18T11:00": 43,
-          "2026-12-18T12:00": 35,
-          "2026-12-18T13:00": 38,
-          "2026-12-18T14:00": 23,
-          "2026-12-18T15:00": 8,
-          "2026-12-18T16:00": 3,
-          "2026-12-18T17:00": 3,
+          "2026-12-18T02:00": 0,
+          "2026-12-18T03:00": 8,
+          "2026-12-18T04:00": 58,
+          "2026-12-18T05:00": 78,
+          "2026-12-18T06:00": 95,
+          "2026-12-18T07:00": 88,
+          "2026-12-18T08:00": 78,
+          "2026-12-18T09:00": 70,
+          "2026-12-18T10:00": 50,
+          "2026-12-18T11:00": 40,
+          "2026-12-18T12:00": 38,
+          "2026-12-18T13:00": 15,
+          "2026-12-18T14:00": 10,
+          "2026-12-18T15:00": 3,
+          "2026-12-18T16:00": 0,
+          "2026-12-18T17:00": 0,
           "2026-12-18T18:00": 0,
           "2026-12-18T19:00": 0,
           "2026-12-18T20:00": 0,
-          "2026-12-18T21:00": 3,
-          "2026-12-18T22:00": 3,
-          "2026-12-18T23:00": 0,
-          "2026-12-19T00:00": 0,
-          "2026-12-19T01:00": 0,
-          "2026-12-19T02:00": 1,
-          "2026-12-19T03:00": 2,
+          "2026-12-18T21:00": 0,
+          "2026-12-18T22:00": 0,
+          "2026-12-18T23:00": 3,
+          "2026-12-19T00:00": 8,
+          "2026-12-19T01:00": 5,
+          "2026-12-19T02:00": 10,
+          "2026-12-19T03:00": 3,
           "2026-12-19T04:00": 3,
-          "2026-12-19T05:00": 4,
-          "2026-12-19T06:00": 4,
-          "2026-12-19T07:00": 5,
-          "2026-12-19T08:00": 6,
-          "2026-12-19T09:00": 7,
-          "2026-12-19T10:00": 8,
-          "2026-12-19T11:00": 8,
-          "2026-12-19T12:00": 9,
-          "2026-12-19T13:00": 13,
-          "2026-12-19T14:00": 24,
-          "2026-12-19T15:00": 39,
+          "2026-12-19T05:00": 3,
+          "2026-12-19T06:00": 0,
+          "2026-12-19T07:00": 13,
+          "2026-12-19T08:00": 3,
+          "2026-12-19T09:00": 5,
+          "2026-12-19T10:00": 10,
+          "2026-12-19T11:00": 10,
+          "2026-12-19T12:00": 28,
+          "2026-12-19T13:00": 38,
+          "2026-12-19T14:00": 43,
+          "2026-12-19T15:00": 48,
           "2026-12-19T16:00": 55,
-          "2026-12-19T17:00": 75,
-          "2026-12-19T18:00": 95,
+          "2026-12-19T17:00": 73,
+          "2026-12-19T18:00": 94,
           "2026-12-19T19:00": 100,
-          "2026-12-19T20:00": 77,
-          "2026-12-19T21:00": 39,
-          "2026-12-19T22:00": 10,
-          "2026-12-19T23:00": 33
+          "2026-12-19T20:00": 75,
+          "2026-12-19T21:00": 35,
+          "2026-12-19T22:00": 5,
+          "2026-12-19T23:00": 0
         },
         "errors": {},
         "times": [
-          "2026-12-17T07:00",
-          "2026-12-17T08:00",
-          "2026-12-17T09:00",
-          "2026-12-17T10:00",
-          "2026-12-17T11:00",
-          "2026-12-17T12:00",
-          "2026-12-17T13:00",
-          "2026-12-17T14:00",
-          "2026-12-17T15:00",
-          "2026-12-17T16:00",
-          "2026-12-17T17:00",
           "2026-12-17T18:00",
           "2026-12-17T19:00",
           "2026-12-17T20:00",
@@ -2076,34 +2065,45 @@
           "2026-12-19T03:00",
           "2026-12-19T04:00",
           "2026-12-19T05:00",
-          "2026-12-19T06:00"
+          "2026-12-19T06:00",
+          "2026-12-19T07:00",
+          "2026-12-19T08:00",
+          "2026-12-19T09:00",
+          "2026-12-19T10:00",
+          "2026-12-19T11:00",
+          "2026-12-19T12:00",
+          "2026-12-19T13:00",
+          "2026-12-19T14:00",
+          "2026-12-19T15:00",
+          "2026-12-19T16:00",
+          "2026-12-19T17:00"
         ],
         "diagnostics": {
           "models": {
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:24.017451+01:00",
-              "finished_at": "2026-12-17T07:15:24.168891+01:00",
-              "duration_seconds": 0.151,
+              "started_at": "2026-12-17T18:57:53.613964+01:00",
+              "finished_at": "2026-12-17T18:57:53.658780+01:00",
+              "duration_seconds": 0.045,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:24.669051+01:00",
-              "finished_at": "2026-12-17T07:15:24.818901+01:00",
-              "duration_seconds": 0.15,
+              "started_at": "2026-12-17T18:57:54.158959+01:00",
+              "finished_at": "2026-12-17T18:57:54.203638+01:00",
+              "duration_seconds": 0.045,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:25.319049+01:00",
-              "finished_at": "2026-12-17T07:15:25.471354+01:00",
-              "duration_seconds": 0.152,
+              "started_at": "2026-12-17T18:57:54.703797+01:00",
+              "finished_at": "2026-12-17T18:57:54.748323+01:00",
+              "duration_seconds": 0.045,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -2111,17 +2111,17 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:15:25.971505+01:00",
-            "finished_at": "2026-12-17T07:15:26.169074+01:00",
-            "duration_seconds": 0.198,
+            "started_at": "2026-12-17T18:57:55.248500+01:00",
+            "finished_at": "2026-12-17T18:57:55.296137+01:00",
+            "duration_seconds": 0.048,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:15:26.169116+01:00",
-            "finished_at": "2026-12-17T07:15:26.292902+01:00",
-            "duration_seconds": 0.124,
+            "started_at": "2026-12-17T18:57:55.296186+01:00",
+            "finished_at": "2026-12-17T18:57:55.340063+01:00",
+            "duration_seconds": 0.044,
             "hours": 72
           }
         }
@@ -2129,9 +2129,9 @@
       "diagnostics": {
         "daily": {
           "status": "ok",
-          "started_at": "2026-12-17T07:15:20.261115+01:00",
-          "finished_at": "2026-12-17T07:15:23.824452+01:00",
-          "duration_seconds": 3.563,
+          "started_at": "2026-12-17T18:57:50.313328+01:00",
+          "finished_at": "2026-12-17T18:57:53.567104+01:00",
+          "duration_seconds": 3.254,
           "error": null,
           "models": {
             "ECMWF": {
@@ -2156,9 +2156,9 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta",
-            "started_at": "2026-12-17T07:15:23.824492+01:00",
-            "finished_at": "2026-12-17T07:15:24.017427+01:00",
-            "duration_seconds": 0.193,
+            "started_at": "2026-12-17T18:57:53.567158+01:00",
+            "finished_at": "2026-12-17T18:57:53.613937+01:00",
+            "duration_seconds": 0.047,
             "days": 4
           }
         },
@@ -2167,27 +2167,27 @@
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:24.017451+01:00",
-              "finished_at": "2026-12-17T07:15:24.168891+01:00",
-              "duration_seconds": 0.151,
+              "started_at": "2026-12-17T18:57:53.613964+01:00",
+              "finished_at": "2026-12-17T18:57:53.658780+01:00",
+              "duration_seconds": 0.045,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:24.669051+01:00",
-              "finished_at": "2026-12-17T07:15:24.818901+01:00",
-              "duration_seconds": 0.15,
+              "started_at": "2026-12-17T18:57:54.158959+01:00",
+              "finished_at": "2026-12-17T18:57:54.203638+01:00",
+              "duration_seconds": 0.045,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:15:25.319049+01:00",
-              "finished_at": "2026-12-17T07:15:25.471354+01:00",
-              "duration_seconds": 0.152,
+              "started_at": "2026-12-17T18:57:54.703797+01:00",
+              "finished_at": "2026-12-17T18:57:54.748323+01:00",
+              "duration_seconds": 0.045,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -2195,62 +2195,90 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:15:25.971505+01:00",
-            "finished_at": "2026-12-17T07:15:26.169074+01:00",
-            "duration_seconds": 0.198,
+            "started_at": "2026-12-17T18:57:55.248500+01:00",
+            "finished_at": "2026-12-17T18:57:55.296137+01:00",
+            "duration_seconds": 0.048,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:15:26.169116+01:00",
-            "finished_at": "2026-12-17T07:15:26.292902+01:00",
-            "duration_seconds": 0.124,
+            "started_at": "2026-12-17T18:57:55.296186+01:00",
+            "finished_at": "2026-12-17T18:57:55.340063+01:00",
+            "duration_seconds": 0.044,
             "hours": 72
           }
         }
       },
       "air_quality": {
-        "2026-12-17": 63,
-        "2026-12-18": 57,
-        "2026-12-19": 48,
-        "2026-12-20": 26,
-        "2026-12-21": 27
+        "2026-12-17": 62,
+        "2026-12-18": 54,
+        "2026-12-19": 27,
+        "2026-12-20": 40,
+        "2026-12-21": 30,
+        "2026-12-22": 24
       },
       "alerts": {
         "models": [
           {
             "model": "ECMWF (europeo)",
             "type": "viento",
-            "severity": 64.8,
-            "text": "💨🔴⚠️ 2026-12-19: rachas de hasta 65 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente OSO."
+            "severity": 65.5,
+            "text": "💨🔴⚠️ 2026-12-19: rachas de hasta 66 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente SO."
           },
           {
             "model": "GFS",
             "type": "viento",
-            "severity": 58.0,
-            "text": "💨⚠️ 2026-12-20: rachas de hasta 58 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente O."
+            "severity": 56.5,
+            "text": "💨⚠️ 2026-12-20: rachas de hasta 56 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente O."
           }
         ],
         "aemet": {
           "available": true,
           "alerts": [
             {
-              "identifier": "2.49.0.0.724.0.ES.20261216103419.722801NENV18071797417259",
+              "identifier": "2.49.0.0.724.0.ES.20261217095617.722801NENV18071797501377",
               "level": "amarillo",
               "phenomenon": "Aviso de nevadas de nivel amarillo",
               "zone": "Sierra de Madrid",
-              "effective": "2026-12-16T11:34:19+01:00",
+              "effective": "2026-12-17T10:56:17+01:00",
               "expires": "2026-12-18T07:59:59+01:00"
+            },
+            {
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.722801VIRM19191797503606",
+              "level": "amarillo",
+              "phenomenon": "Aviso de vientos de nivel amarillo",
+              "zone": "Sierra de Madrid",
+              "effective": "2026-12-17T11:33:26+01:00",
+              "expires": "2026-12-19T19:59:59+01:00"
+            },
+            {
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.722802VIRM19191797503606",
+              "level": "amarillo",
+              "phenomenon": "Aviso de vientos de nivel amarillo",
+              "zone": "Metropolitana y Henares",
+              "effective": "2026-12-17T11:33:26+01:00",
+              "expires": "2026-12-19T19:59:59+01:00"
+            },
+            {
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.722803VIRM19191797503606",
+              "level": "amarillo",
+              "phenomenon": "Aviso de vientos de nivel amarillo",
+              "zone": "Sur, Vegas y Oeste",
+              "effective": "2026-12-17T11:33:26+01:00",
+              "expires": "2026-12-19T19:59:59+01:00"
             }
           ],
           "new_ids": [
-            "2.49.0.0.724.0.ES.20261216103419.722801NENV18071797417259"
+            "2.49.0.0.724.0.ES.20261217095617.722801NENV18071797501377",
+            "2.49.0.0.724.0.ES.20261217103326.722801VIRM19191797503606",
+            "2.49.0.0.724.0.ES.20261217103326.722802VIRM19191797503606",
+            "2.49.0.0.724.0.ES.20261217103326.722803VIRM19191797503606"
           ]
         }
       },
       "model_agreement": "🤝📊 🇪🇺 ECMWF (europeo) y 🇺🇸 GFS coinciden razonablemente para 2026-12-18.",
-      "confidence": 65.0,
+      "confidence": 72.0,
       "previous_forecast": {},
       "errors": {}
     },
@@ -2262,156 +2290,156 @@
         "longitude": -4.970196,
         "elevation_m": 1380
       },
-      "generated_at": "2026-12-17T07:18:01.759354+01:00",
+      "generated_at": "2026-12-17T19:00:31.414041+01:00",
       "timezone": "Europe/Madrid",
       "daily": {
         "models": {
           "GFS": {
             "2026-12-17": {
-              "tmax": 4.7,
-              "tmin": 0.0,
+              "tmax": 4.9,
+              "tmin": -0.3,
               "rain_prob": 100,
-              "rain_mm": 9.8,
+              "rain_mm": 9.3,
               "snow_cm": 0.07,
-              "wind_gust": 33.8,
-              "wind_dir": 266,
+              "wind_gust": 33.1,
+              "wind_dir": 263,
               "weather_code": 71,
               "feels_max": 0.1,
-              "feels_min": -4.0,
-              "t850_min": 0.2,
-              "iso_min": 1500.0,
+              "feels_min": -3.9,
+              "t850_min": 0.1,
+              "iso_min": 1490.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 20.0
             },
             "2026-12-18": {
-              "tmax": 7.3,
-              "tmin": -0.3,
+              "tmax": 7.1,
+              "tmin": -0.6,
               "rain_prob": 100,
-              "rain_mm": 5.5,
+              "rain_mm": 5.7,
               "snow_cm": 0.0,
-              "wind_gust": 50.8,
-              "wind_dir": 238,
-              "weather_code": 61,
-              "feels_max": 2.8,
-              "feels_min": -4.4,
-              "t850_min": 2.7,
-              "iso_min": 1840.0,
+              "wind_gust": 56.2,
+              "wind_dir": 241,
+              "weather_code": 63,
+              "feels_max": 1.9,
+              "feels_min": -4.7,
+              "t850_min": 2.4,
+              "iso_min": 1870.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 40.0
+              "cape_max": 50.0
             },
             "2026-12-19": {
-              "tmax": 7.5,
-              "tmin": -0.7,
+              "tmax": 7.7,
+              "tmin": -0.1,
               "rain_prob": 100,
-              "rain_mm": 4.6,
-              "snow_cm": 1.75,
-              "wind_gust": 71.3,
-              "wind_dir": 257,
+              "rain_mm": 3.8,
+              "snow_cm": 1.05,
+              "wind_gust": 74.2,
+              "wind_dir": 255,
               "weather_code": 85,
-              "feels_max": 3.1,
-              "feels_min": -7.7,
-              "t850_min": -1.0,
-              "iso_min": 1260.0,
-              "snow_depth_max_m": 0.01,
-              "cape_max": 110.0
+              "feels_max": 3.7,
+              "feels_min": -6.9,
+              "t850_min": -0.8,
+              "iso_min": 1270.0,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 90.0
             },
             "2026-12-20": {
-              "tmax": 0.4,
-              "tmin": -0.9,
-              "rain_prob": 89,
-              "rain_mm": 2.5,
-              "snow_cm": 1.54,
-              "wind_gust": 71.6,
-              "wind_dir": 290,
-              "weather_code": 73,
-              "feels_max": -5.9,
-              "feels_min": -9.6,
-              "t850_min": -1.9,
-              "iso_min": 1230.0,
+              "tmax": 0.8,
+              "tmin": -0.8,
+              "rain_prob": 93,
+              "rain_mm": 3.6,
+              "snow_cm": 2.17,
+              "wind_gust": 67.7,
+              "wind_dir": 285,
+              "weather_code": 85,
+              "feels_max": -5.6,
+              "feels_min": -8.6,
+              "t850_min": -1.4,
+              "iso_min": 1270.0,
               "snow_depth_max_m": 0.01,
-              "cape_max": 40.0
+              "cape_max": 50.0
             },
             "2026-12-21": {
-              "tmax": 4.4,
-              "tmin": -0.5,
-              "rain_prob": 19,
-              "rain_mm": 0.2,
-              "snow_cm": 0.0,
-              "wind_gust": 62.6,
-              "wind_dir": 275,
-              "weather_code": 51,
-              "feels_max": -1.7,
-              "feels_min": -6.3,
-              "t850_min": -1.1,
-              "iso_min": 1310.0,
-              "snow_depth_max_m": 0.01,
-              "cape_max": 10.0
+              "tmax": 3.0,
+              "tmin": -0.8,
+              "rain_prob": 11,
+              "rain_mm": 5.7,
+              "snow_cm": 2.1,
+              "wind_gust": 65.2,
+              "wind_dir": 281,
+              "weather_code": 73,
+              "feels_max": -2.5,
+              "feels_min": -6.6,
+              "t850_min": -1.4,
+              "iso_min": 1290.0,
+              "snow_depth_max_m": 0.02,
+              "cape_max": 20.0
             },
             "2026-12-22": {
-              "tmax": 5.1,
-              "tmin": -1.4,
-              "rain_prob": 33,
-              "rain_mm": 1.0,
-              "snow_cm": 0.42,
+              "tmax": 5.6,
+              "tmin": 1.3,
+              "rain_prob": 26,
+              "rain_mm": 0.9,
+              "snow_cm": 0.0,
               "wind_gust": 68.8,
-              "wind_dir": 292,
-              "weather_code": 85,
-              "feels_max": -0.5,
-              "feels_min": -7.1,
-              "t850_min": -0.7,
-              "iso_min": 1330.0,
-              "snow_depth_max_m": 0.0,
-              "cape_max": 40.0
-            },
-            "2026-12-23": {
-              "tmax": -0.1,
-              "tmin": -1.7,
-              "rain_prob": 13,
-              "rain_mm": 2.5,
-              "snow_cm": 1.33,
-              "wind_gust": 44.6,
-              "wind_dir": 329,
-              "weather_code": 85,
-              "feels_max": -4.8,
-              "feels_min": -7.2,
-              "t850_min": -2.9,
-              "iso_min": 1070.0,
+              "wind_dir": 293,
+              "weather_code": 51,
+              "feels_max": 0.0,
+              "feels_min": -4.4,
+              "t850_min": 0.8,
+              "iso_min": 1730.0,
               "snow_depth_max_m": 0.01,
               "cape_max": 20.0
+            },
+            "2026-12-23": {
+              "tmax": 3.0,
+              "tmin": -1.5,
+              "rain_prob": 11,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 45.4,
+              "wind_dir": 311,
+              "weather_code": 45,
+              "feels_max": 0.3,
+              "feels_min": -4.6,
+              "t850_min": -1.2,
+              "iso_min": 1160.0,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 30.0
             }
           },
           "AROME": {
             "2026-12-17": {
               "tmax": 3.7,
-              "tmin": 0.7,
+              "tmin": 1.0,
               "rain_prob": null,
-              "rain_mm": 11.4,
+              "rain_mm": 11.5,
               "snow_cm": null,
-              "wind_gust": 38.9,
+              "wind_gust": 41.4,
               "wind_dir": 281,
               "weather_code": null,
               "feels_max": 0.8,
-              "feels_min": -3.7,
+              "feels_min": -4.1,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 20.0
+              "cape_max": 30.0
             },
             "2026-12-18": {
-              "tmax": 6.4,
-              "tmin": 1.5,
+              "tmax": 6.1,
+              "tmin": 1.4,
               "rain_prob": null,
-              "rain_mm": 0.8,
+              "rain_mm": 0.9,
               "snow_cm": null,
-              "wind_gust": 66.2,
-              "wind_dir": 247,
+              "wind_gust": 69.1,
+              "wind_dir": 250,
               "weather_code": null,
               "feels_max": 1.9,
-              "feels_min": -2.8,
+              "feels_min": -3.2,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 110.0
+              "cape_max": 150.0
             }
           }
         },
@@ -2450,7 +2478,7 @@
         "models": {
           "ECMWF": {
             "2026-12-17T00:00": {
-              "temperature": 3.7,
+              "temperature": 3.5,
               "precipitation": 2.37,
               "rain": 2.37,
               "snowfall": 0.0,
@@ -2458,7 +2486,7 @@
               "probability": 100
             },
             "2026-12-17T01:00": {
-              "temperature": 3.4,
+              "temperature": 3.2,
               "precipitation": 2.37,
               "rain": 2.37,
               "snowfall": 0.0,
@@ -2466,119 +2494,119 @@
               "probability": 100
             },
             "2026-12-17T02:00": {
-              "temperature": 3.1,
-              "precipitation": 1.73,
-              "rain": 1.73,
+              "temperature": 2.8,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
-              "weather_code": 61,
+              "weather_code": 53,
               "probability": 100
             },
             "2026-12-17T03:00": {
-              "temperature": 2.7,
-              "precipitation": 1.73,
-              "rain": 1.73,
+              "temperature": 2.5,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
-              "weather_code": 61,
+              "weather_code": 53,
               "probability": 100
             },
             "2026-12-17T04:00": {
-              "temperature": 2.4,
-              "precipitation": 1.73,
-              "rain": 1.73,
+              "temperature": 2.2,
+              "precipitation": 0.9,
+              "rain": 0.9,
               "snowfall": 0.0,
-              "weather_code": 61,
+              "weather_code": 53,
               "probability": 100
             },
             "2026-12-17T05:00": {
-              "temperature": 2.3,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 2.0,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 99
+              "probability": 92
             },
             "2026-12-17T06:00": {
-              "temperature": 2.2,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 1.9,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 97
+              "probability": 80
             },
             "2026-12-17T07:00": {
-              "temperature": 2.1,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 1.8,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 88
+              "probability": 67
             },
             "2026-12-17T08:00": {
-              "temperature": 1.6,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 68
-            },
-            "2026-12-17T09:00": {
-              "temperature": 1.1,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 41
-            },
-            "2026-12-17T10:00": {
-              "temperature": 0.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 20
-            },
-            "2026-12-17T11:00": {
-              "temperature": 1.3,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 9
-            },
-            "2026-12-17T12:00": {
-              "temperature": 2.2,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 3
-            },
-            "2026-12-17T13:00": {
-              "temperature": 2.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 0
-            },
-            "2026-12-17T14:00": {
-              "temperature": 3.4,
+              "temperature": 1.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 0
+              "weather_code": 3,
+              "probability": 53
             },
-            "2026-12-17T15:00": {
-              "temperature": 3.9,
+            "2026-12-17T09:00": {
+              "temperature": 1.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 38
+            },
+            "2026-12-17T10:00": {
+              "temperature": 1.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 25
+            },
+            "2026-12-17T11:00": {
+              "temperature": 1.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 14
+            },
+            "2026-12-17T12:00": {
+              "temperature": 2.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 6
+            },
+            "2026-12-17T13:00": {
+              "temperature": 2.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 2,
               "probability": 0
             },
+            "2026-12-17T14:00": {
+              "temperature": 3.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2026-12-17T15:00": {
+              "temperature": 3.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
             "2026-12-17T16:00": {
-              "temperature": 4.0,
+              "temperature": 3.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2586,215 +2614,215 @@
               "probability": 0
             },
             "2026-12-17T17:00": {
-              "temperature": 3.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 3.4,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
+              "weather_code": 51,
+              "probability": 0
             },
             "2026-12-17T18:00": {
-              "temperature": 2.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 2.5,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 3
+              "weather_code": 51,
+              "probability": 0
             },
             "2026-12-17T19:00": {
-              "temperature": 1.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 1.7,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 4
+              "weather_code": 51,
+              "probability": 0
             },
             "2026-12-17T20:00": {
               "temperature": 1.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 3
+              "weather_code": 1,
+              "probability": 0
             },
             "2026-12-17T21:00": {
               "temperature": 0.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
+              "weather_code": 2,
+              "probability": 0
             },
             "2026-12-17T22:00": {
+              "temperature": 0.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2026-12-17T23:00": {
               "temperature": 0.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-17T23:00": {
-              "temperature": 0.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
+              "weather_code": 2,
+              "probability": 4
             },
             "2026-12-18T00:00": {
-              "temperature": 1.5,
+              "temperature": 1.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
+              "probability": 9
             },
             "2026-12-18T01:00": {
-              "temperature": 2.1,
+              "temperature": 1.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 10
+              "probability": 20
             },
             "2026-12-18T02:00": {
-              "temperature": 2.7,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 2.4,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 32
+              "probability": 40
             },
             "2026-12-18T03:00": {
               "temperature": 3.4,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 61
+              "probability": 65
             },
             "2026-12-18T04:00": {
-              "temperature": 4.0,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 4.2,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 82
+              "probability": 84
             },
             "2026-12-18T05:00": {
-              "temperature": 4.4,
-              "precipitation": 0.43,
-              "rain": 0.43,
+              "temperature": 4.6,
+              "precipitation": 0.2,
+              "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 89
+              "probability": 93
             },
             "2026-12-18T06:00": {
-              "temperature": 4.6,
-              "precipitation": 0.43,
-              "rain": 0.43,
+              "temperature": 4.7,
+              "precipitation": 0.2,
+              "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 89
+              "probability": 95
             },
             "2026-12-18T07:00": {
               "temperature": 4.8,
-              "precipitation": 0.43,
-              "rain": 0.43,
+              "precipitation": 0.2,
+              "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 82
+              "probability": 88
             },
             "2026-12-18T08:00": {
-              "temperature": 4.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 5.0,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 51,
               "probability": 65
             },
             "2026-12-18T09:00": {
-              "temperature": 5.0,
+              "temperature": 5.1,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 34
+            },
+            "2026-12-18T10:00": {
+              "temperature": 5.3,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 12
+            },
+            "2026-12-18T11:00": {
+              "temperature": 5.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 41
+              "probability": 11
             },
-            "2026-12-18T10:00": {
-              "temperature": 5.1,
+            "2026-12-18T12:00": {
+              "temperature": 5.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 19
+            },
+            "2026-12-18T13:00": {
+              "temperature": 5.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 25
             },
-            "2026-12-18T11:00": {
-              "temperature": 5.3,
-              "precipitation": 0.07,
-              "rain": 0.07,
+            "2026-12-18T14:00": {
+              "temperature": 6.1,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 23
             },
-            "2026-12-18T12:00": {
-              "temperature": 5.4,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 28
-            },
-            "2026-12-18T13:00": {
-              "temperature": 5.5,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 31
-            },
-            "2026-12-18T14:00": {
-              "temperature": 5.7,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 30
-            },
             "2026-12-18T15:00": {
-              "temperature": 5.8,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 6.5,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 27
+              "probability": 17
             },
             "2026-12-18T16:00": {
-              "temperature": 5.9,
-              "precipitation": 0.07,
-              "rain": 0.07,
+              "temperature": 6.6,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 22
+              "probability": 12
             },
             "2026-12-18T17:00": {
-              "temperature": 5.7,
+              "temperature": 6.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 15
+              "weather_code": 2,
+              "probability": 7
             },
             "2026-12-18T18:00": {
-              "temperature": 5.3,
+              "temperature": 5.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 6
+              "weather_code": 2,
+              "probability": 3
             },
             "2026-12-18T19:00": {
-              "temperature": 5.1,
+              "temperature": 4.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2802,7 +2830,7 @@
               "probability": 0
             },
             "2026-12-18T20:00": {
-              "temperature": 5.0,
+              "temperature": 4.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2810,23 +2838,23 @@
               "probability": 0
             },
             "2026-12-18T21:00": {
-              "temperature": 5.0,
+              "temperature": 4.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
               "probability": 0
             },
             "2026-12-18T22:00": {
-              "temperature": 4.9,
+              "temperature": 4.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
               "probability": 0
             },
             "2026-12-18T23:00": {
-              "temperature": 4.6,
+              "temperature": 4.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2834,7 +2862,7 @@
               "probability": 0
             },
             "2026-12-19T00:00": {
-              "temperature": 4.3,
+              "temperature": 5.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2842,30 +2870,6 @@
               "probability": 0
             },
             "2026-12-19T01:00": {
-              "temperature": 4.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-19T02:00": {
-              "temperature": 4.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-19T03:00": {
-              "temperature": 5.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-19T04:00": {
               "temperature": 5.5,
               "precipitation": 0.0,
               "rain": 0.0,
@@ -2873,157 +2877,181 @@
               "weather_code": 3,
               "probability": 0
             },
-            "2026-12-19T05:00": {
+            "2026-12-19T02:00": {
               "temperature": 6.0,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
+              "weather_code": 3,
               "probability": 3
             },
-            "2026-12-19T06:00": {
-              "temperature": 6.5,
-              "precipitation": 0.03,
-              "rain": 0.03,
+            "2026-12-19T03:00": {
+              "temperature": 6.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 8
+              "weather_code": 3,
+              "probability": 7
             },
-            "2026-12-19T07:00": {
+            "2026-12-19T04:00": {
               "temperature": 6.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 10
-            },
-            "2026-12-19T08:00": {
-              "temperature": 6.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 6
-            },
-            "2026-12-19T09:00": {
-              "temperature": 6.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
-            },
-            "2026-12-19T10:00": {
-              "temperature": 6.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 2
-            },
-            "2026-12-19T11:00": {
-              "temperature": 7.3,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 17
-            },
-            "2026-12-19T12:00": {
-              "temperature": 7.9,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 39
-            },
-            "2026-12-19T13:00": {
-              "temperature": 7.8,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 59
-            },
-            "2026-12-19T14:00": {
-              "temperature": 6.2,
-              "precipitation": 1.23,
-              "rain": 1.23,
-              "snowfall": 0.0,
-              "weather_code": 55,
-              "probability": 76
-            },
-            "2026-12-19T15:00": {
-              "temperature": 4.0,
-              "precipitation": 1.23,
-              "rain": 1.23,
-              "snowfall": 0.0,
-              "weather_code": 55,
-              "probability": 91
-            },
-            "2026-12-19T16:00": {
-              "temperature": 2.2,
-              "precipitation": 1.23,
-              "rain": 1.23,
-              "snowfall": 0.0,
-              "weather_code": 55,
-              "probability": 100
-            },
-            "2026-12-19T17:00": {
-              "temperature": 1.4,
-              "precipitation": 0.4,
-              "rain": 0.4,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 100
-            },
-            "2026-12-19T18:00": {
-              "temperature": 1.1,
-              "precipitation": 0.4,
-              "rain": 0.4,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 94
-            },
-            "2026-12-19T19:00": {
-              "temperature": 0.9,
-              "precipitation": 0.4,
-              "rain": 0.4,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 82
-            },
-            "2026-12-19T20:00": {
-              "temperature": 0.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 60
-            },
-            "2026-12-19T21:00": {
-              "temperature": 1.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 31
-            },
-            "2026-12-19T22:00": {
-              "temperature": 1.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 12
             },
-            "2026-12-19T23:00": {
-              "temperature": 1.1,
+            "2026-12-19T05:00": {
+              "temperature": 6.9,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 22
+            },
+            "2026-12-19T06:00": {
+              "temperature": 6.8,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 32
+            },
+            "2026-12-19T07:00": {
+              "temperature": 6.6,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 37
+            },
+            "2026-12-19T08:00": {
+              "temperature": 6.5,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 9
+              "probability": 28
+            },
+            "2026-12-19T09:00": {
+              "temperature": 6.4,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 12
+            },
+            "2026-12-19T10:00": {
+              "temperature": 6.6,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 4
+            },
+            "2026-12-19T11:00": {
+              "temperature": 7.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 12
+            },
+            "2026-12-19T12:00": {
+              "temperature": 8.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 28
+            },
+            "2026-12-19T13:00": {
+              "temperature": 8.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 45
+            },
+            "2026-12-19T14:00": {
+              "temperature": 7.0,
+              "precipitation": 0.57,
+              "rain": 0.57,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 64
+            },
+            "2026-12-19T15:00": {
+              "temperature": 4.7,
+              "precipitation": 0.57,
+              "rain": 0.57,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 84
+            },
+            "2026-12-19T16:00": {
+              "temperature": 2.9,
+              "precipitation": 0.57,
+              "rain": 0.57,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 98
+            },
+            "2026-12-19T17:00": {
+              "temperature": 1.9,
+              "precipitation": 0.37,
+              "rain": 0.37,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 100
+            },
+            "2026-12-19T18:00": {
+              "temperature": 1.4,
+              "precipitation": 0.37,
+              "rain": 0.37,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 100
+            },
+            "2026-12-19T19:00": {
+              "temperature": 1.1,
+              "precipitation": 0.37,
+              "rain": 0.37,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 92
+            },
+            "2026-12-19T20:00": {
+              "temperature": 0.9,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 66
+            },
+            "2026-12-19T21:00": {
+              "temperature": 0.8,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 32
+            },
+            "2026-12-19T22:00": {
+              "temperature": 0.8,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 8
+            },
+            "2026-12-19T23:00": {
+              "temperature": 0.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 5
             }
           },
           "GFS": {
@@ -3073,7 +3101,7 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 40
+              "probability": 41
             },
             "2026-12-17T06:00": {
               "temperature": 2.5,
@@ -3081,10 +3109,10 @@
               "rain": 0.4,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 74
+              "probability": 75
             },
             "2026-12-17T07:00": {
-              "temperature": 1.9,
+              "temperature": 2.0,
               "precipitation": 1.8,
               "rain": 1.7,
               "snowfall": 0.07,
@@ -3093,19 +3121,19 @@
             },
             "2026-12-17T08:00": {
               "temperature": 2.0,
-              "precipitation": 0.7,
-              "rain": 0.7,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 85
-            },
-            "2026-12-17T09:00": {
-              "temperature": 2.0,
-              "precipitation": 0.2,
-              "rain": 0.1,
+              "precipitation": 0.3,
+              "rain": 0.3,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 63
+              "probability": 79
+            },
+            "2026-12-17T09:00": {
+              "temperature": 1.9,
+              "precipitation": 0.1,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 48
             },
             "2026-12-17T10:00": {
               "temperature": 1.8,
@@ -3113,7 +3141,7 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 42
+              "probability": 23
             },
             "2026-12-17T11:00": {
               "temperature": 2.4,
@@ -3121,26 +3149,26 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 26
-            },
-            "2026-12-17T12:00": {
-              "temperature": 3.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
               "probability": 11
             },
-            "2026-12-17T13:00": {
-              "temperature": 4.2,
+            "2026-12-17T12:00": {
+              "temperature": 3.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 0,
+              "probability": 4
+            },
+            "2026-12-17T13:00": {
+              "temperature": 4.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
               "probability": 0
             },
             "2026-12-17T14:00": {
-              "temperature": 4.6,
+              "temperature": 4.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3148,7 +3176,7 @@
               "probability": 0
             },
             "2026-12-17T15:00": {
-              "temperature": 4.7,
+              "temperature": 4.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3156,15 +3184,15 @@
               "probability": 0
             },
             "2026-12-17T16:00": {
-              "temperature": 4.4,
+              "temperature": 4.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 3,
               "probability": 0
             },
             "2026-12-17T17:00": {
-              "temperature": 3.5,
+              "temperature": 3.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3172,7 +3200,7 @@
               "probability": 0
             },
             "2026-12-17T18:00": {
-              "temperature": 2.2,
+              "temperature": 2.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3188,7 +3216,7 @@
               "probability": 0
             },
             "2026-12-17T20:00": {
-              "temperature": 1.7,
+              "temperature": 1.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3196,15 +3224,15 @@
               "probability": 0
             },
             "2026-12-17T21:00": {
-              "temperature": 1.0,
+              "temperature": 0.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 0,
               "probability": 0
             },
             "2026-12-17T22:00": {
-              "temperature": 0.2,
+              "temperature": 0.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3212,7 +3240,7 @@
               "probability": 0
             },
             "2026-12-17T23:00": {
-              "temperature": 0.0,
+              "temperature": -0.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3220,92 +3248,92 @@
               "probability": 0
             },
             "2026-12-18T00:00": {
-              "temperature": 0.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 0
-            },
-            "2026-12-18T01:00": {
               "temperature": -0.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2026-12-18T01:00": {
+              "temperature": -0.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
               "probability": 0
             },
             "2026-12-18T02:00": {
-              "temperature": -0.2,
+              "temperature": -0.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 20
+              "weather_code": 3,
+              "probability": 21
             },
             "2026-12-18T03:00": {
               "temperature": -0.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "precipitation": 0.1,
+              "rain": 0.1,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 48
+              "weather_code": 51,
+              "probability": 50
             },
             "2026-12-18T04:00": {
-              "temperature": 0.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 71
-            },
-            "2026-12-18T05:00": {
               "temperature": 1.1,
               "precipitation": 0.6,
               "rain": 0.6,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 86
+              "probability": 74
+            },
+            "2026-12-18T05:00": {
+              "temperature": 1.4,
+              "precipitation": 2.5,
+              "rain": 2.5,
+              "snowfall": 0.0,
+              "weather_code": 63,
+              "probability": 88
             },
             "2026-12-18T06:00": {
-              "temperature": 1.4,
-              "precipitation": 2.2,
-              "rain": 2.2,
+              "temperature": 1.6,
+              "precipitation": 1.5,
+              "rain": 1.5,
               "snowfall": 0.0,
               "weather_code": 61,
               "probability": 96
             },
             "2026-12-18T07:00": {
-              "temperature": 1.5,
-              "precipitation": 2.0,
-              "rain": 2.0,
+              "temperature": 2.2,
+              "precipitation": 0.5,
+              "rain": 0.5,
               "snowfall": 0.0,
-              "weather_code": 61,
+              "weather_code": 53,
               "probability": 100
             },
             "2026-12-18T08:00": {
-              "temperature": 1.7,
-              "precipitation": 0.4,
-              "rain": 0.4,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 96
-            },
-            "2026-12-18T09:00": {
-              "temperature": 2.8,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 87
-            },
-            "2026-12-18T10:00": {
-              "temperature": 4.6,
+              "temperature": 3.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 77
+              "probability": 98
+            },
+            "2026-12-18T09:00": {
+              "temperature": 4.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 91
+            },
+            "2026-12-18T10:00": {
+              "temperature": 5.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 84
             },
             "2026-12-18T11:00": {
               "temperature": 5.2,
@@ -3313,63 +3341,63 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 69
+              "probability": 80
             },
             "2026-12-18T12:00": {
-              "temperature": 6.2,
-              "precipitation": 0.1,
-              "rain": 0.0,
+              "temperature": 5.7,
+              "precipitation": 0.2,
+              "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 61
+              "probability": 77
             },
             "2026-12-18T13:00": {
-              "temperature": 6.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "temperature": 5.1,
+              "precipitation": 0.2,
+              "rain": 0.2,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 52
+              "weather_code": 51,
+              "probability": 68
             },
             "2026-12-18T14:00": {
-              "temperature": 7.3,
+              "temperature": 6.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 40
+              "probability": 49
             },
             "2026-12-18T15:00": {
-              "temperature": 7.3,
+              "temperature": 7.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 27
+              "probability": 24
             },
             "2026-12-18T16:00": {
-              "temperature": 7.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 16
-            },
-            "2026-12-18T17:00": {
-              "temperature": 5.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 10
-            },
-            "2026-12-18T18:00": {
-              "temperature": 4.9,
+              "temperature": 6.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 6
+            },
+            "2026-12-18T17:00": {
+              "temperature": 5.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2026-12-18T18:00": {
+              "temperature": 4.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
             },
             "2026-12-18T19:00": {
               "temperature": 4.7,
@@ -3377,33 +3405,9 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 3
+              "probability": 0
             },
             "2026-12-18T20:00": {
-              "temperature": 4.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
-            },
-            "2026-12-18T21:00": {
-              "temperature": 4.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-18T22:00": {
-              "temperature": 4.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2026-12-18T23:00": {
               "temperature": 4.7,
               "precipitation": 0.0,
               "rain": 0.0,
@@ -3411,32 +3415,56 @@
               "weather_code": 3,
               "probability": 0
             },
-            "2026-12-19T00:00": {
-              "temperature": 3.8,
+            "2026-12-18T21:00": {
+              "temperature": 4.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2026-12-18T22:00": {
+              "temperature": 4.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2026-12-18T23:00": {
+              "temperature": 4.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 1,
               "probability": 0
             },
-            "2026-12-19T01:00": {
-              "temperature": 3.0,
+            "2026-12-19T00:00": {
+              "temperature": 4.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2026-12-19T01:00": {
+              "temperature": 5.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
               "probability": 0
             },
             "2026-12-19T02:00": {
-              "temperature": 3.2,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 3,
               "probability": 0
             },
             "2026-12-19T03:00": {
-              "temperature": 4.9,
+              "temperature": 5.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3444,164 +3472,164 @@
               "probability": 0
             },
             "2026-12-19T04:00": {
-              "temperature": 5.1,
+              "temperature": 5.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 3
+              "probability": 6
             },
             "2026-12-19T05:00": {
-              "temperature": 4.8,
+              "temperature": 4.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 22
+              "probability": 29
             },
             "2026-12-19T06:00": {
-              "temperature": 4.8,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 49
+              "probability": 61
             },
             "2026-12-19T07:00": {
-              "temperature": 5.2,
+              "temperature": 4.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 71
+              "probability": 84
             },
             "2026-12-19T08:00": {
-              "temperature": 5.6,
+              "temperature": 5.5,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 91
+            },
+            "2026-12-19T09:00": {
+              "temperature": 4.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 89
+            },
+            "2026-12-19T10:00": {
+              "temperature": 5.8,
+              "precipitation": 0.2,
+              "rain": 0.2,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 87
+            },
+            "2026-12-19T11:00": {
+              "temperature": 7.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 85
             },
-            "2026-12-19T09:00": {
-              "temperature": 5.4,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 94
-            },
-            "2026-12-19T10:00": {
-              "temperature": 6.0,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 100
-            },
-            "2026-12-19T11:00": {
-              "temperature": 6.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 100
-            },
             "2026-12-19T12:00": {
-              "temperature": 6.9,
-              "precipitation": 0.1,
+              "temperature": 7.4,
+              "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 96
+              "weather_code": 3,
+              "probability": 81
             },
             "2026-12-19T13:00": {
-              "temperature": 7.5,
+              "temperature": 6.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 94
+              "weather_code": 3,
+              "probability": 81
             },
             "2026-12-19T14:00": {
-              "temperature": 6.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 95
-            },
-            "2026-12-19T15:00": {
-              "temperature": 3.3,
-              "precipitation": 1.5,
-              "rain": 0.9,
-              "snowfall": 0.28,
-              "weather_code": 85,
-              "probability": 98
-            },
-            "2026-12-19T16:00": {
-              "temperature": 1.8,
+              "temperature": 5.9,
               "precipitation": 0.1,
               "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 86
+            },
+            "2026-12-19T15:00": {
+              "temperature": 4.2,
+              "precipitation": 0.6,
+              "rain": 0.5,
               "snowfall": 0.07,
-              "weather_code": 85,
+              "weather_code": 71,
+              "probability": 94
+            },
+            "2026-12-19T16:00": {
+              "temperature": 2.7,
+              "precipitation": 1.3,
+              "rain": 1.0,
+              "snowfall": 0.0,
+              "weather_code": 80,
               "probability": 100
             },
             "2026-12-19T17:00": {
-              "temperature": 0.8,
-              "precipitation": 0.9,
-              "rain": 0.3,
-              "snowfall": 0.42,
-              "weather_code": 73,
+              "temperature": 1.1,
+              "precipitation": 0.3,
+              "rain": 0.0,
+              "snowfall": 0.21,
+              "weather_code": 85,
               "probability": 100
             },
             "2026-12-19T18:00": {
-              "temperature": 0.4,
-              "precipitation": 0.5,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 100
+              "temperature": 0.6,
+              "precipitation": 0.3,
+              "rain": 0.0,
+              "snowfall": 0.21,
+              "weather_code": 85,
+              "probability": 99
             },
             "2026-12-19T19:00": {
-              "temperature": -0.6,
-              "precipitation": 0.3,
-              "rain": 0.0,
-              "snowfall": 0.21,
-              "weather_code": 73,
-              "probability": 100
-            },
-            "2026-12-19T20:00": {
-              "temperature": -0.2,
-              "precipitation": 0.4,
-              "rain": 0.0,
-              "snowfall": 0.28,
-              "weather_code": 73,
-              "probability": 96
-            },
-            "2026-12-19T21:00": {
-              "temperature": -0.4,
-              "precipitation": 0.3,
-              "rain": 0.0,
-              "snowfall": 0.21,
-              "weather_code": 73,
-              "probability": 91
-            },
-            "2026-12-19T22:00": {
-              "temperature": -0.3,
-              "precipitation": 0.3,
-              "rain": 0.0,
-              "snowfall": 0.21,
-              "weather_code": 73,
-              "probability": 87
-            },
-            "2026-12-19T23:00": {
-              "temperature": -0.2,
+              "temperature": -0.1,
               "precipitation": 0.1,
               "rain": 0.0,
               "snowfall": 0.07,
               "weather_code": 71,
-              "probability": 86
+              "probability": 97
+            },
+            "2026-12-19T20:00": {
+              "temperature": 0.1,
+              "precipitation": 0.1,
+              "rain": 0.0,
+              "snowfall": 0.07,
+              "weather_code": 71,
+              "probability": 97
+            },
+            "2026-12-19T21:00": {
+              "temperature": 0.1,
+              "precipitation": 0.2,
+              "rain": 0.1,
+              "snowfall": 0.07,
+              "weather_code": 71,
+              "probability": 97
+            },
+            "2026-12-19T22:00": {
+              "temperature": -0.0,
+              "precipitation": 0.3,
+              "rain": 0.0,
+              "snowfall": 0.21,
+              "weather_code": 73,
+              "probability": 97
+            },
+            "2026-12-19T23:00": {
+              "temperature": 0.0,
+              "precipitation": 0.2,
+              "rain": 0.0,
+              "snowfall": 0.14,
+              "weather_code": 71,
+              "probability": 95
             }
           },
           "AROME": {
@@ -3662,7 +3690,7 @@
               "probability": null
             },
             "2026-12-17T07:00": {
-              "temperature": 1.5,
+              "temperature": 1.6,
               "precipitation": 0.5,
               "rain": null,
               "snowfall": null,
@@ -3670,31 +3698,31 @@
               "probability": null
             },
             "2026-12-17T08:00": {
-              "temperature": 1.3,
-              "precipitation": 0.2,
+              "temperature": 1.4,
+              "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-17T09:00": {
-              "temperature": 1.1,
-              "precipitation": 0.3,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-17T10:00": {
-              "temperature": 1.1,
+              "temperature": 1.2,
               "precipitation": 0.2,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
+            "2026-12-17T10:00": {
+              "temperature": 1.3,
+              "precipitation": 0.3,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
             "2026-12-17T11:00": {
-              "temperature": 1.1,
+              "temperature": 1.0,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
@@ -3710,7 +3738,7 @@
               "probability": null
             },
             "2026-12-17T13:00": {
-              "temperature": 1.8,
+              "temperature": 2.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3726,7 +3754,7 @@
               "probability": null
             },
             "2026-12-17T15:00": {
-              "temperature": 3.1,
+              "temperature": 2.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3734,7 +3762,7 @@
               "probability": null
             },
             "2026-12-17T16:00": {
-              "temperature": 3.1,
+              "temperature": 2.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3742,16 +3770,16 @@
               "probability": null
             },
             "2026-12-17T17:00": {
-              "temperature": 2.5,
-              "precipitation": 0.0,
+              "temperature": 2.1,
+              "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-17T18:00": {
-              "temperature": 2.0,
-              "precipitation": 0.0,
+              "temperature": 1.8,
+              "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
@@ -3766,7 +3794,7 @@
               "probability": null
             },
             "2026-12-17T20:00": {
-              "temperature": 1.0,
+              "temperature": 1.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3774,7 +3802,7 @@
               "probability": null
             },
             "2026-12-17T21:00": {
-              "temperature": 1.0,
+              "temperature": 1.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3782,7 +3810,7 @@
               "probability": null
             },
             "2026-12-17T22:00": {
-              "temperature": 0.7,
+              "temperature": 1.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3790,7 +3818,7 @@
               "probability": null
             },
             "2026-12-17T23:00": {
-              "temperature": 1.1,
+              "temperature": 1.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3798,7 +3826,7 @@
               "probability": null
             },
             "2026-12-18T00:00": {
-              "temperature": 1.5,
+              "temperature": 1.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3806,7 +3834,7 @@
               "probability": null
             },
             "2026-12-18T01:00": {
-              "temperature": 1.7,
+              "temperature": 2.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3814,7 +3842,7 @@
               "probability": null
             },
             "2026-12-18T02:00": {
-              "temperature": 2.5,
+              "temperature": 2.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3822,7 +3850,7 @@
               "probability": null
             },
             "2026-12-18T03:00": {
-              "temperature": 3.2,
+              "temperature": 3.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3830,7 +3858,7 @@
               "probability": null
             },
             "2026-12-18T04:00": {
-              "temperature": 4.1,
+              "temperature": 4.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3838,55 +3866,55 @@
               "probability": null
             },
             "2026-12-18T05:00": {
-              "temperature": 4.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T06:00": {
-              "temperature": 4.7,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T07:00": {
-              "temperature": 4.9,
-              "precipitation": 0.2,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T08:00": {
-              "temperature": 5.5,
-              "precipitation": 0.2,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T09:00": {
-              "temperature": 5.6,
-              "precipitation": 0.3,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2026-12-18T10:00": {
-              "temperature": 5.3,
+              "temperature": 4.4,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
+            "2026-12-18T06:00": {
+              "temperature": 4.9,
+              "precipitation": 0.1,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T07:00": {
+              "temperature": 5.1,
+              "precipitation": 0.5,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T08:00": {
+              "temperature": 5.4,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T09:00": {
+              "temperature": 5.7,
+              "precipitation": 0.1,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2026-12-18T10:00": {
+              "temperature": 5.4,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
             "2026-12-18T11:00": {
-              "temperature": 5.3,
+              "temperature": 5.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3894,7 +3922,7 @@
               "probability": null
             },
             "2026-12-18T12:00": {
-              "temperature": 5.6,
+              "temperature": 5.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3902,15 +3930,15 @@
               "probability": null
             },
             "2026-12-18T13:00": {
-              "temperature": 5.4,
-              "precipitation": 0.0,
+              "temperature": 5.2,
+              "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2026-12-18T14:00": {
-              "temperature": 6.3,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3918,7 +3946,7 @@
               "probability": null
             },
             "2026-12-18T15:00": {
-              "temperature": 6.4,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3926,7 +3954,7 @@
               "probability": null
             },
             "2026-12-18T16:00": {
-              "temperature": 6.2,
+              "temperature": 6.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3934,7 +3962,7 @@
               "probability": null
             },
             "2026-12-18T17:00": {
-              "temperature": 5.7,
+              "temperature": 5.8,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3942,7 +3970,7 @@
               "probability": null
             },
             "2026-12-18T18:00": {
-              "temperature": 5.4,
+              "temperature": 5.0,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3958,7 +3986,7 @@
               "probability": null
             },
             "2026-12-18T20:00": {
-              "temperature": 5.2,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3966,7 +3994,7 @@
               "probability": null
             },
             "2026-12-18T21:00": {
-              "temperature": 5.4,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3974,7 +4002,7 @@
               "probability": null
             },
             "2026-12-18T22:00": {
-              "temperature": 5.4,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3982,7 +4010,7 @@
               "probability": null
             },
             "2026-12-18T23:00": {
-              "temperature": 5.6,
+              "temperature": 5.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -4098,9 +4126,9 @@
           "2026-12-17T05:00": 80,
           "2026-12-17T06:00": 85,
           "2026-12-17T07:00": 53,
-          "2026-12-17T08:00": 23,
-          "2026-12-17T09:00": 3,
-          "2026-12-17T10:00": 3,
+          "2026-12-17T08:00": 20,
+          "2026-12-17T09:00": 5,
+          "2026-12-17T10:00": 0,
           "2026-12-17T11:00": 0,
           "2026-12-17T12:00": 0,
           "2026-12-17T13:00": 0,
@@ -4113,70 +4141,58 @@
           "2026-12-17T20:00": 0,
           "2026-12-17T21:00": 0,
           "2026-12-17T22:00": 0,
-          "2026-12-17T23:00": 3,
-          "2026-12-18T00:00": 0,
-          "2026-12-18T01:00": 20,
+          "2026-12-17T23:00": 0,
+          "2026-12-18T00:00": 3,
+          "2026-12-18T01:00": 8,
           "2026-12-18T02:00": 35,
-          "2026-12-18T03:00": 55,
-          "2026-12-18T04:00": 73,
+          "2026-12-18T03:00": 68,
+          "2026-12-18T04:00": 85,
           "2026-12-18T05:00": 88,
-          "2026-12-18T06:00": 80,
-          "2026-12-18T07:00": 65,
-          "2026-12-18T08:00": 50,
-          "2026-12-18T09:00": 60,
-          "2026-12-18T10:00": 68,
-          "2026-12-18T11:00": 63,
-          "2026-12-18T12:00": 70,
+          "2026-12-18T06:00": 85,
+          "2026-12-18T07:00": 83,
+          "2026-12-18T08:00": 65,
+          "2026-12-18T09:00": 63,
+          "2026-12-18T10:00": 78,
+          "2026-12-18T11:00": 70,
+          "2026-12-18T12:00": 55,
           "2026-12-18T13:00": 58,
-          "2026-12-18T14:00": 40,
-          "2026-12-18T15:00": 23,
-          "2026-12-18T16:00": 10,
-          "2026-12-18T17:00": 5,
-          "2026-12-18T18:00": 8,
-          "2026-12-18T19:00": 5,
-          "2026-12-18T20:00": 8,
-          "2026-12-18T21:00": 3,
+          "2026-12-18T14:00": 23,
+          "2026-12-18T15:00": 8,
+          "2026-12-18T16:00": 5,
+          "2026-12-18T17:00": 0,
+          "2026-12-18T18:00": 3,
+          "2026-12-18T19:00": 0,
+          "2026-12-18T20:00": 3,
+          "2026-12-18T21:00": 0,
           "2026-12-18T22:00": 0,
           "2026-12-18T23:00": 0,
           "2026-12-19T00:00": 0,
-          "2026-12-19T01:00": 0,
-          "2026-12-19T02:00": 0,
-          "2026-12-19T03:00": 0,
+          "2026-12-19T01:00": 3,
+          "2026-12-19T02:00": 3,
+          "2026-12-19T03:00": 3,
           "2026-12-19T04:00": 0,
-          "2026-12-19T05:00": 1,
-          "2026-12-19T06:00": 2,
-          "2026-12-19T07:00": 3,
-          "2026-12-19T08:00": 2,
-          "2026-12-19T09:00": 2,
-          "2026-12-19T10:00": 3,
-          "2026-12-19T11:00": 7,
-          "2026-12-19T12:00": 13,
+          "2026-12-19T05:00": 0,
+          "2026-12-19T06:00": 3,
+          "2026-12-19T07:00": 5,
+          "2026-12-19T08:00": 8,
+          "2026-12-19T09:00": 18,
+          "2026-12-19T10:00": 23,
+          "2026-12-19T11:00": 33,
+          "2026-12-19T12:00": 28,
           "2026-12-19T13:00": 23,
-          "2026-12-19T14:00": 41,
-          "2026-12-19T15:00": 63,
+          "2026-12-19T14:00": 39,
+          "2026-12-19T15:00": 62,
           "2026-12-19T16:00": 78,
-          "2026-12-19T17:00": 82,
-          "2026-12-19T18:00": 78,
-          "2026-12-19T19:00": 68,
-          "2026-12-19T20:00": 48,
-          "2026-12-19T21:00": 22,
-          "2026-12-19T22:00": 3,
-          "2026-12-19T23:00": 21
+          "2026-12-19T17:00": 83,
+          "2026-12-19T18:00": 82,
+          "2026-12-19T19:00": 73,
+          "2026-12-19T20:00": 51,
+          "2026-12-19T21:00": 21,
+          "2026-12-19T22:00": 0,
+          "2026-12-19T23:00": 0
         },
         "errors": {},
         "times": [
-          "2026-12-17T07:00",
-          "2026-12-17T08:00",
-          "2026-12-17T09:00",
-          "2026-12-17T10:00",
-          "2026-12-17T11:00",
-          "2026-12-17T12:00",
-          "2026-12-17T13:00",
-          "2026-12-17T14:00",
-          "2026-12-17T15:00",
-          "2026-12-17T16:00",
-          "2026-12-17T17:00",
-          "2026-12-17T18:00",
           "2026-12-17T19:00",
           "2026-12-17T20:00",
           "2026-12-17T21:00",
@@ -4212,34 +4228,46 @@
           "2026-12-19T03:00",
           "2026-12-19T04:00",
           "2026-12-19T05:00",
-          "2026-12-19T06:00"
+          "2026-12-19T06:00",
+          "2026-12-19T07:00",
+          "2026-12-19T08:00",
+          "2026-12-19T09:00",
+          "2026-12-19T10:00",
+          "2026-12-19T11:00",
+          "2026-12-19T12:00",
+          "2026-12-19T13:00",
+          "2026-12-19T14:00",
+          "2026-12-19T15:00",
+          "2026-12-19T16:00",
+          "2026-12-19T17:00",
+          "2026-12-19T18:00"
         ],
         "diagnostics": {
           "models": {
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:57.029829+01:00",
-              "finished_at": "2026-12-17T07:17:57.202304+01:00",
-              "duration_seconds": 0.172,
+              "started_at": "2026-12-17T19:00:26.613358+01:00",
+              "finished_at": "2026-12-17T19:00:26.692245+01:00",
+              "duration_seconds": 0.079,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:57.702460+01:00",
-              "finished_at": "2026-12-17T07:17:57.827059+01:00",
-              "duration_seconds": 0.125,
+              "started_at": "2026-12-17T19:00:27.192382+01:00",
+              "finished_at": "2026-12-17T19:00:27.240050+01:00",
+              "duration_seconds": 0.048,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:58.327216+01:00",
-              "finished_at": "2026-12-17T07:17:58.512507+01:00",
-              "duration_seconds": 0.185,
+              "started_at": "2026-12-17T19:00:27.740207+01:00",
+              "finished_at": "2026-12-17T19:00:27.783652+01:00",
+              "duration_seconds": 0.043,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -4247,17 +4275,17 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:17:59.012673+01:00",
-            "finished_at": "2026-12-17T07:17:59.137599+01:00",
-            "duration_seconds": 0.125,
+            "started_at": "2026-12-17T19:00:28.283864+01:00",
+            "finished_at": "2026-12-17T19:00:28.328339+01:00",
+            "duration_seconds": 0.044,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:17:59.137644+01:00",
-            "finished_at": "2026-12-17T07:17:59.338018+01:00",
-            "duration_seconds": 0.2,
+            "started_at": "2026-12-17T19:00:28.328389+01:00",
+            "finished_at": "2026-12-17T19:00:28.371798+01:00",
+            "duration_seconds": 0.043,
             "hours": 72
           }
         }
@@ -4265,9 +4293,9 @@
       "diagnostics": {
         "daily": {
           "status": "ok",
-          "started_at": "2026-12-17T07:15:28.199730+01:00",
-          "finished_at": "2026-12-17T07:17:56.878038+01:00",
-          "duration_seconds": 148.678,
+          "started_at": "2026-12-17T18:57:57.631090+01:00",
+          "finished_at": "2026-12-17T19:00:26.536208+01:00",
+          "duration_seconds": 148.905,
           "error": null,
           "models": {
             "ECMWF": {
@@ -4292,9 +4320,9 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta",
-            "started_at": "2026-12-17T07:17:56.878079+01:00",
-            "finished_at": "2026-12-17T07:17:57.029799+01:00",
-            "duration_seconds": 0.152,
+            "started_at": "2026-12-17T19:00:26.536262+01:00",
+            "finished_at": "2026-12-17T19:00:26.613315+01:00",
+            "duration_seconds": 0.077,
             "days": 4
           }
         },
@@ -4303,27 +4331,27 @@
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:57.029829+01:00",
-              "finished_at": "2026-12-17T07:17:57.202304+01:00",
-              "duration_seconds": 0.172,
+              "started_at": "2026-12-17T19:00:26.613358+01:00",
+              "finished_at": "2026-12-17T19:00:26.692245+01:00",
+              "duration_seconds": 0.079,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:57.702460+01:00",
-              "finished_at": "2026-12-17T07:17:57.827059+01:00",
-              "duration_seconds": 0.125,
+              "started_at": "2026-12-17T19:00:27.192382+01:00",
+              "finished_at": "2026-12-17T19:00:27.240050+01:00",
+              "duration_seconds": 0.048,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2026-12-17T07:17:58.327216+01:00",
-              "finished_at": "2026-12-17T07:17:58.512507+01:00",
-              "duration_seconds": 0.185,
+              "started_at": "2026-12-17T19:00:27.740207+01:00",
+              "finished_at": "2026-12-17T19:00:27.783652+01:00",
+              "duration_seconds": 0.043,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -4331,67 +4359,86 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:17:59.012673+01:00",
-            "finished_at": "2026-12-17T07:17:59.137599+01:00",
-            "duration_seconds": 0.125,
+            "started_at": "2026-12-17T19:00:28.283864+01:00",
+            "finished_at": "2026-12-17T19:00:28.328339+01:00",
+            "duration_seconds": 0.044,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2026-12-17T07:17:59.137644+01:00",
-            "finished_at": "2026-12-17T07:17:59.338018+01:00",
-            "duration_seconds": 0.2,
+            "started_at": "2026-12-17T19:00:28.328389+01:00",
+            "finished_at": "2026-12-17T19:00:28.371798+01:00",
+            "duration_seconds": 0.043,
             "hours": 72
           }
         }
       },
       "air_quality": {
-        "2026-12-17": 31,
+        "2026-12-17": 29,
         "2026-12-18": 27,
-        "2026-12-19": 29,
+        "2026-12-19": 30,
         "2026-12-20": 28,
-        "2026-12-21": 29
+        "2026-12-21": 29,
+        "2026-12-22": 25
       },
       "alerts": {
         "models": [
           {
             "model": "GFS",
             "type": "tmax",
-            "severity": 4.3,
-            "text": "📉🌡️ 2026-12-20: la temperatura máxima bajaría 4.3 °C respecto a hoy (4.7 °C → 0.4 °C)."
+            "severity": 4.1000000000000005,
+            "text": "📉🌡️ 2026-12-20: la temperatura máxima bajaría 4.1 °C respecto a hoy (4.9 °C → 0.8 °C)."
           },
           {
             "model": "GFS",
             "type": "nieve",
-            "severity": 1.75,
-            "text": "❄️⚠️ 2026-12-19: posible nevada en Oco (Avila) — ~1.8 cm caídos, probabilidad 100%. 🏔️ Cota de nieve estimada ≈ 1160 m (isozero 1260 m). Nieve cuajada estimada: 1.0 cm."
+            "severity": 2.17,
+            "text": "❄️⚠️ 2026-12-20: posible nevada en Oco (Avila) — ~2.2 cm caídos, probabilidad 93%. 🏔️ Cota de nieve estimada ≈ 1170 m (isozero 1270 m). Nieve cuajada estimada: 1.0 cm."
           },
           {
             "model": "GFS",
             "type": "viento",
-            "severity": 71.6,
-            "text": "💨🔴⚠️ 2026-12-20: rachas de hasta 72 km/h previstas en Oco (Avila), componente ONO."
+            "severity": 74.2,
+            "text": "💨🔴⚠️ 2026-12-19: rachas de hasta 74 km/h previstas en Oco (Avila), componente OSO."
           }
         ],
         "aemet": {
           "available": true,
           "alerts": [
             {
-              "identifier": "2.49.0.0.724.0.ES.20261216225001.670501VIRM19171797461401",
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.670501VIRM19171797503606",
               "level": "amarillo",
               "phenomenon": "Aviso de vientos de nivel amarillo",
               "zone": "Meseta de Ávila",
-              "effective": "2026-12-16T23:50:01+01:00",
+              "effective": "2026-12-17T11:33:26+01:00",
+              "expires": "2026-12-19T17:59:59+01:00"
+            },
+            {
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.670502VIRM19171797503606",
+              "level": "amarillo",
+              "phenomenon": "Aviso de vientos de nivel amarillo",
+              "zone": "Sistema Central de Ávila",
+              "effective": "2026-12-17T11:33:26+01:00",
+              "expires": "2026-12-19T17:59:59+01:00"
+            },
+            {
+              "identifier": "2.49.0.0.724.0.ES.20261217103326.670503VIRM19171797503606",
+              "level": "amarillo",
+              "phenomenon": "Aviso de vientos de nivel amarillo",
+              "zone": "Sur de Ávila",
+              "effective": "2026-12-17T11:33:26+01:00",
               "expires": "2026-12-19T17:59:59+01:00"
             }
           ],
           "new_ids": [
-            "2.49.0.0.724.0.ES.20261216225001.670501VIRM19171797461401"
+            "2.49.0.0.724.0.ES.20261217103326.670501VIRM19171797503606",
+            "2.49.0.0.724.0.ES.20261217103326.670502VIRM19171797503606",
+            "2.49.0.0.724.0.ES.20261217103326.670503VIRM19171797503606"
           ]
         }
       },
-      "model_agreement": "📊⚠️ 🇺🇸 GFS y 🔬 AROME difieren para 2026-12-18 (Tmax 7.3/6.4 °C, lluvia 5.5/0.8 mm) — previsión aún incierta.",
+      "model_agreement": "📊⚠️ 🇺🇸 GFS y 🔬 AROME difieren para 2026-12-18 (Tmax 7.1/6.1 °C, lluvia 5.7/0.9 mm) — previsión aún incierta.",
       "confidence": null,
       "previous_forecast": {},
       "errors": {}
