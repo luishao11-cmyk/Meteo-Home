@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:21:36.253717+01:00",
+  "generated_at": "2027-01-01T21:05:19.311771+01:00",
   "timezone": "Europe/Madrid",
   "source": "Meteo v14",
   "locations": {
@@ -12,119 +12,119 @@
         "longitude": -3.639,
         "elevation_m": 680
       },
-      "generated_at": "2027-01-01T08:21:55.219767+01:00",
+      "generated_at": "2027-01-01T21:06:39.095167+01:00",
       "timezone": "Europe/Madrid",
       "daily": {
         "models": {
           "ECMWF (europeo)": {
             "2027-01-01": {
-              "tmax": 9.3,
-              "tmin": 2.1,
-              "rain_prob": 2,
+              "tmax": 9.4,
+              "tmin": 2.3,
+              "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 32.8,
-              "wind_dir": 255,
+              "wind_gust": 34.6,
+              "wind_dir": 257,
               "weather_code": 3,
-              "feels_max": 4.8,
-              "feels_min": -1.4,
-              "t850_min": 0.2,
+              "feels_max": 5.3,
+              "feels_min": -1.9,
+              "t850_min": -0.1,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-02": {
-              "tmax": 10.1,
-              "tmin": 4.3,
-              "rain_prob": 81,
-              "rain_mm": 1.0,
+              "tmax": 10.4,
+              "tmin": 3.9,
+              "rain_prob": 49,
+              "rain_mm": 0.8,
               "snow_cm": 0.0,
-              "wind_gust": 50.8,
-              "wind_dir": 226,
+              "wind_gust": 49.7,
+              "wind_dir": 228,
               "weather_code": 51,
-              "feels_max": 6.6,
+              "feels_max": 6.4,
               "feels_min": 0.7,
-              "t850_min": 2.8,
+              "t850_min": 2.9,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 20.0
+              "cape_max": 10.0
             },
             "2027-01-03": {
-              "tmax": 9.3,
-              "tmin": 4.9,
-              "rain_prob": 78,
-              "rain_mm": 3.2,
+              "tmax": 8.9,
+              "tmin": 3.2,
+              "rain_prob": 76,
+              "rain_mm": 2.2,
               "snow_cm": 0.0,
-              "wind_gust": 29.2,
-              "wind_dir": 236,
+              "wind_gust": 41.0,
+              "wind_dir": 237,
               "weather_code": 53,
-              "feels_max": 5.5,
-              "feels_min": 2.4,
-              "t850_min": 0.5,
+              "feels_max": 4.3,
+              "feels_min": 0.8,
+              "t850_min": -0.2,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 20.0
+              "cape_max": 10.0
             },
             "2027-01-04": {
-              "tmax": 13.5,
-              "tmin": 5.1,
-              "rain_prob": 60,
-              "rain_mm": 4.1,
+              "tmax": 14.1,
+              "tmin": 6.7,
+              "rain_prob": 72,
+              "rain_mm": 3.0,
               "snow_cm": 0.0,
-              "wind_gust": 44.3,
+              "wind_gust": 48.2,
               "wind_dir": 233,
               "weather_code": 51,
-              "feels_max": 11.7,
-              "feels_min": 3.9,
-              "t850_min": 5.8,
+              "feels_max": 12.3,
+              "feels_min": 4.8,
+              "t850_min": 5.6,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
-              "cape_max": 20.0
+              "cape_max": 30.0
             },
             "2027-01-05": {
-              "tmax": 14.9,
-              "tmin": 7.3,
-              "rain_prob": 0,
+              "tmax": 14.1,
+              "tmin": 3.5,
+              "rain_prob": 2,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
               "wind_gust": 34.9,
-              "wind_dir": 256,
+              "wind_dir": 100,
               "weather_code": 2,
-              "feels_max": 14.3,
-              "feels_min": 6.0,
-              "t850_min": 6.2,
+              "feels_max": 13.0,
+              "feels_min": 2.4,
+              "t850_min": 5.4,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-06": {
-              "tmax": 10.4,
-              "tmin": 2.8,
+              "tmax": 9.8,
+              "tmin": 3.5,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
               "wind_gust": 37.1,
-              "wind_dir": 39,
+              "wind_dir": 42,
               "weather_code": 3,
-              "feels_max": 9.2,
-              "feels_min": 0.8,
-              "t850_min": 8.9,
+              "feels_max": 8.5,
+              "feels_min": 1.8,
+              "t850_min": 7.6,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-07": {
-              "tmax": 8.2,
-              "tmin": 2.2,
-              "rain_prob": 1,
-              "rain_mm": 0.2,
+              "tmax": 9.7,
+              "tmin": 3.0,
+              "rain_prob": 0,
+              "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 22.3,
-              "wind_dir": 272,
-              "weather_code": 51,
-              "feels_max": 3.2,
-              "feels_min": 0.2,
-              "t850_min": 7.2,
+              "wind_gust": 13.0,
+              "wind_dir": 59,
+              "weather_code": 3,
+              "feels_max": 5.3,
+              "feels_min": 1.3,
+              "t850_min": 10.9,
               "iso_min": null,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
@@ -137,109 +137,109 @@
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 49.0,
-              "wind_dir": 257,
+              "wind_gust": 44.3,
+              "wind_dir": 252,
               "weather_code": 3,
-              "feels_max": 6.2,
-              "feels_min": 0.4,
+              "feels_max": 6.0,
+              "feels_min": 0.5,
               "t850_min": 0.0,
-              "iso_min": 1670.0,
+              "iso_min": 1620.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-02": {
-              "tmax": 11.2,
-              "tmin": 5.0,
-              "rain_prob": 71,
-              "rain_mm": 0.6,
+              "tmax": 11.1,
+              "tmin": 4.8,
+              "rain_prob": 73,
+              "rain_mm": 0.2,
               "snow_cm": 0.0,
-              "wind_gust": 66.2,
-              "wind_dir": 242,
+              "wind_gust": 65.9,
+              "wind_dir": 244,
               "weather_code": 51,
-              "feels_max": 7.3,
-              "feels_min": 0.5,
-              "t850_min": 2.9,
-              "iso_min": 1820.0,
+              "feels_max": 7.5,
+              "feels_min": 0.4,
+              "t850_min": 2.1,
+              "iso_min": 1770.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 20.0
+              "cape_max": 30.0
             },
             "2027-01-03": {
-              "tmax": 12.1,
-              "tmin": 6.8,
-              "rain_prob": 71,
-              "rain_mm": 2.2,
+              "tmax": 10.4,
+              "tmin": 6.4,
+              "rain_prob": 58,
+              "rain_mm": 0.9,
               "snow_cm": 0.0,
-              "wind_gust": 45.7,
-              "wind_dir": 269,
-              "weather_code": 53,
-              "feels_max": 6.7,
-              "feels_min": 2.4,
-              "t850_min": 0.2,
-              "iso_min": 1540.0,
+              "wind_gust": 59.4,
+              "wind_dir": 262,
+              "weather_code": 51,
+              "feels_max": 5.0,
+              "feels_min": 1.8,
+              "t850_min": -0.4,
+              "iso_min": 1440.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-04": {
-              "tmax": 13.2,
-              "tmin": 8.7,
-              "rain_prob": 61,
-              "rain_mm": 0.7,
+              "tmax": 13.5,
+              "tmin": 9.8,
+              "rain_prob": 50,
+              "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 49.7,
-              "wind_dir": 296,
-              "weather_code": 53,
-              "feels_max": 11.3,
-              "feels_min": 7.3,
-              "t850_min": 3.6,
-              "iso_min": 2320.0,
+              "wind_gust": 63.0,
+              "wind_dir": 283,
+              "weather_code": 3,
+              "feels_max": 11.4,
+              "feels_min": 5.9,
+              "t850_min": 5.3,
+              "iso_min": 2570.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 20.0
             },
             "2027-01-05": {
-              "tmax": 13.7,
-              "tmin": 7.0,
+              "tmax": 14.6,
+              "tmin": 8.4,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 4.7,
-              "wind_dir": 99,
-              "weather_code": 0,
-              "feels_max": 12.3,
-              "feels_min": 5.2,
-              "t850_min": 5.7,
-              "iso_min": 3390.0,
+              "wind_gust": 6.1,
+              "wind_dir": 52,
+              "weather_code": 3,
+              "feels_max": 13.3,
+              "feels_min": 6.7,
+              "t850_min": 5.4,
+              "iso_min": 2760.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-06": {
-              "tmax": 13.9,
-              "tmin": 6.9,
+              "tmax": 13.7,
+              "tmin": 6.4,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 4.7,
-              "wind_dir": 37,
+              "wind_gust": 5.0,
+              "wind_dir": 46,
               "weather_code": 1,
-              "feels_max": 11.6,
-              "feels_min": 4.8,
-              "t850_min": 9.8,
-              "iso_min": 3530.0,
+              "feels_max": 11.5,
+              "feels_min": 4.2,
+              "t850_min": 6.9,
+              "iso_min": 3500.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-07": {
-              "tmax": 14.6,
-              "tmin": 7.5,
+              "tmax": 14.8,
+              "tmin": 7.3,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 4.7,
-              "wind_dir": 46,
+              "wind_gust": 3.6,
+              "wind_dir": 41,
               "weather_code": 3,
               "feels_max": 11.6,
               "feels_min": 4.2,
-              "t850_min": 11.1,
-              "iso_min": 3640.0,
+              "t850_min": 12.4,
+              "iso_min": 3470.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             }
@@ -247,35 +247,35 @@
           "AROME": {
             "2027-01-01": {
               "tmax": 10.7,
-              "tmin": 3.2,
+              "tmin": 3.6,
               "rain_prob": null,
               "rain_mm": 0.0,
               "snow_cm": null,
               "wind_gust": 42.5,
-              "wind_dir": 253,
+              "wind_dir": 252,
               "weather_code": null,
-              "feels_max": 6.8,
-              "feels_min": -1.0,
+              "feels_max": 6.5,
+              "feels_min": -0.9,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 90.0
+              "cape_max": 100.0
             },
             "2027-01-02": {
-              "tmax": 10.6,
-              "tmin": 6.3,
+              "tmax": 10.2,
+              "tmin": 5.9,
               "rain_prob": null,
-              "rain_mm": 1.2,
+              "rain_mm": 3.8,
               "snow_cm": null,
-              "wind_gust": 64.4,
-              "wind_dir": 242,
+              "wind_gust": 63.7,
+              "wind_dir": 244,
               "weather_code": null,
               "feels_max": 7.2,
-              "feels_min": 2.0,
+              "feels_min": 1.3,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 80.0
+              "cape_max": 100.0
             }
           }
         },
@@ -318,7 +318,7 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T01:00": {
@@ -326,11 +326,11 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 0,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T02:00": {
-              "temperature": 2.9,
+              "temperature": 3.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -338,7 +338,7 @@
               "probability": 0
             },
             "2027-01-01T03:00": {
-              "temperature": 2.4,
+              "temperature": 2.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -354,31 +354,31 @@
               "probability": 0
             },
             "2027-01-01T05:00": {
-              "temperature": 2.4,
+              "temperature": 2.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T06:00": {
-              "temperature": 2.9,
+              "temperature": 2.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T07:00": {
-              "temperature": 3.4,
+              "temperature": 2.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T08:00": {
-              "temperature": 3.7,
+              "temperature": 3.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -386,7 +386,7 @@
               "probability": 0
             },
             "2027-01-01T09:00": {
-              "temperature": 4.0,
+              "temperature": 3.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -394,23 +394,23 @@
               "probability": 0
             },
             "2027-01-01T10:00": {
-              "temperature": 4.5,
+              "temperature": 4.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 0,
               "probability": 0
             },
             "2027-01-01T11:00": {
-              "temperature": 5.7,
+              "temperature": 6.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T12:00": {
-              "temperature": 7.1,
+              "temperature": 7.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -418,39 +418,39 @@
               "probability": 0
             },
             "2027-01-01T13:00": {
-              "temperature": 8.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 0
-            },
-            "2027-01-01T14:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 0
-            },
-            "2027-01-01T15:00": {
               "temperature": 8.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 3,
               "probability": 0
             },
-            "2027-01-01T16:00": {
-              "temperature": 8.6,
+            "2027-01-01T14:00": {
+              "temperature": 9.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-01T15:00": {
+              "temperature": 9.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-01T16:00": {
+              "temperature": 8.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
               "probability": 0
             },
             "2027-01-01T17:00": {
-              "temperature": 7.6,
+              "temperature": 7.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -466,7 +466,7 @@
               "probability": 0
             },
             "2027-01-01T19:00": {
-              "temperature": 5.1,
+              "temperature": 5.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -474,36 +474,36 @@
               "probability": 0
             },
             "2027-01-01T20:00": {
-              "temperature": 4.6,
+              "temperature": 4.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 1
+              "weather_code": 2,
+              "probability": 0
             },
             "2027-01-01T21:00": {
-              "temperature": 4.4,
+              "temperature": 4.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 2
+              "weather_code": 2,
+              "probability": 0
             },
             "2027-01-01T22:00": {
-              "temperature": 4.3,
+              "temperature": 3.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
+              "probability": 0
             },
             "2027-01-01T23:00": {
-              "temperature": 4.3,
+              "temperature": 4.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
+              "probability": 0
             },
             "2027-01-02T00:00": {
               "temperature": 4.5,
@@ -511,10 +511,10 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 1
+              "probability": 0
             },
             "2027-01-02T01:00": {
-              "temperature": 4.6,
+              "temperature": 4.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -522,372 +522,372 @@
               "probability": 0
             },
             "2027-01-02T02:00": {
-              "temperature": 4.6,
+              "temperature": 5.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 1
             },
             "2027-01-02T03:00": {
-              "temperature": 4.6,
+              "temperature": 5.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 1
             },
             "2027-01-02T04:00": {
-              "temperature": 4.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2027-01-02T05:00": {
-              "temperature": 5.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 4
-            },
-            "2027-01-02T06:00": {
               "temperature": 5.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 9
+              "probability": 2
             },
-            "2027-01-02T07:00": {
-              "temperature": 5.9,
+            "2027-01-02T05:00": {
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 14
+              "probability": 2
+            },
+            "2027-01-02T06:00": {
+              "temperature": 5.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-02T07:00": {
+              "temperature": 5.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 2
             },
             "2027-01-02T08:00": {
-              "temperature": 6.2,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 6.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 18
+              "weather_code": 3,
+              "probability": 5
             },
             "2027-01-02T09:00": {
-              "temperature": 6.5,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 6.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 21
+              "weather_code": 3,
+              "probability": 8
             },
             "2027-01-02T10:00": {
-              "temperature": 6.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 6.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 24
+              "weather_code": 3,
+              "probability": 12
             },
             "2027-01-02T11:00": {
-              "temperature": 7.2,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 27
-            },
-            "2027-01-02T12:00": {
               "temperature": 7.5,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 29
-            },
-            "2027-01-02T13:00": {
-              "temperature": 7.9,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 33
-            },
-            "2027-01-02T14:00": {
-              "temperature": 8.7,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 39
+              "probability": 15
             },
-            "2027-01-02T15:00": {
+            "2027-01-02T12:00": {
+              "temperature": 8.4,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 17
+            },
+            "2027-01-02T13:00": {
+              "temperature": 9.1,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 20
+            },
+            "2027-01-02T14:00": {
               "temperature": 9.6,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 47
+              "probability": 24
             },
-            "2027-01-02T16:00": {
+            "2027-01-02T15:00": {
               "temperature": 10.0,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 55
+              "probability": 28
+            },
+            "2027-01-02T16:00": {
+              "temperature": 10.1,
+              "precipitation": 0.03,
+              "rain": 0.03,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 33
             },
             "2027-01-02T17:00": {
-              "temperature": 9.7,
+              "temperature": 9.9,
               "precipitation": 0.2,
               "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 64
+              "probability": 39
             },
             "2027-01-02T18:00": {
+              "temperature": 9.4,
+              "precipitation": 0.2,
+              "rain": 0.2,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 46
+            },
+            "2027-01-02T19:00": {
               "temperature": 9.0,
               "precipitation": 0.2,
               "rain": 0.2,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 74
-            },
-            "2027-01-02T19:00": {
-              "temperature": 8.5,
-              "precipitation": 0.2,
-              "rain": 0.2,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 80
+              "probability": 49
             },
             "2027-01-02T20:00": {
-              "temperature": 8.3,
-              "precipitation": 0.2,
-              "rain": 0.2,
+              "temperature": 8.7,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 81
+              "probability": 48
             },
             "2027-01-02T21:00": {
-              "temperature": 8.2,
-              "precipitation": 0.2,
-              "rain": 0.2,
+              "temperature": 8.4,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 78
+              "probability": 43
             },
             "2027-01-02T22:00": {
-              "temperature": 8.1,
-              "precipitation": 0.2,
-              "rain": 0.2,
+              "temperature": 8.0,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 71
+              "probability": 37
             },
             "2027-01-02T23:00": {
+              "temperature": 7.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 28
+            },
+            "2027-01-03T00:00": {
+              "temperature": 6.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 18
+            },
+            "2027-01-03T01:00": {
+              "temperature": 6.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 10
+            },
+            "2027-01-03T02:00": {
+              "temperature": 5.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 5
+            },
+            "2027-01-03T03:00": {
+              "temperature": 5.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 2
+            },
+            "2027-01-03T04:00": {
+              "temperature": 5.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T05:00": {
+              "temperature": 4.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T06:00": {
+              "temperature": 4.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T07:00": {
+              "temperature": 3.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T08:00": {
+              "temperature": 3.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-03T09:00": {
+              "temperature": 3.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-03T10:00": {
+              "temperature": 4.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 2
+            },
+            "2027-01-03T11:00": {
+              "temperature": 5.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 2
+            },
+            "2027-01-03T12:00": {
+              "temperature": 7.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 1
+            },
+            "2027-01-03T13:00": {
+              "temperature": 8.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 4
+            },
+            "2027-01-03T14:00": {
+              "temperature": 8.1,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 11
+            },
+            "2027-01-03T15:00": {
+              "temperature": 7.4,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 20
+            },
+            "2027-01-03T16:00": {
+              "temperature": 6.6,
+              "precipitation": 0.13,
+              "rain": 0.13,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 31
+            },
+            "2027-01-03T17:00": {
+              "temperature": 5.9,
+              "precipitation": 0.53,
+              "rain": 0.53,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 44
+            },
+            "2027-01-03T18:00": {
+              "temperature": 5.2,
+              "precipitation": 0.53,
+              "rain": 0.53,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 58
+            },
+            "2027-01-03T19:00": {
+              "temperature": 4.9,
+              "precipitation": 0.53,
+              "rain": 0.53,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 69
+            },
+            "2027-01-03T20:00": {
+              "temperature": 5.3,
+              "precipitation": 0.3,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 74
+            },
+            "2027-01-03T21:00": {
+              "temperature": 6.1,
+              "precipitation": 0.3,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 76
+            },
+            "2027-01-03T22:00": {
+              "temperature": 6.9,
+              "precipitation": 0.3,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 76
+            },
+            "2027-01-03T23:00": {
               "temperature": 7.7,
               "precipitation": 0.07,
               "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 57
-            },
-            "2027-01-03T00:00": {
-              "temperature": 7.3,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 39
-            },
-            "2027-01-03T01:00": {
-              "temperature": 6.9,
-              "precipitation": 0.07,
-              "rain": 0.07,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 24
-            },
-            "2027-01-03T02:00": {
-              "temperature": 6.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 16
-            },
-            "2027-01-03T03:00": {
-              "temperature": 6.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 11
-            },
-            "2027-01-03T04:00": {
-              "temperature": 6.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 8
-            },
-            "2027-01-03T05:00": {
-              "temperature": 5.7,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 5
-            },
-            "2027-01-03T06:00": {
-              "temperature": 5.5,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 4
-            },
-            "2027-01-03T07:00": {
-              "temperature": 5.4,
-              "precipitation": 0.03,
-              "rain": 0.03,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 4
-            },
-            "2027-01-03T08:00": {
-              "temperature": 5.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 5
-            },
-            "2027-01-03T09:00": {
-              "temperature": 5.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 7
-            },
-            "2027-01-03T10:00": {
-              "temperature": 5.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 8
-            },
-            "2027-01-03T11:00": {
-              "temperature": 6.4,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 8
-            },
-            "2027-01-03T12:00": {
-              "temperature": 7.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 7
-            },
-            "2027-01-03T13:00": {
-              "temperature": 8.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 10
-            },
-            "2027-01-03T14:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 20
-            },
-            "2027-01-03T15:00": {
-              "temperature": 8.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 33
-            },
-            "2027-01-03T16:00": {
-              "temperature": 8.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 45
-            },
-            "2027-01-03T17:00": {
-              "temperature": 7.5,
-              "precipitation": 0.77,
-              "rain": 0.77,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 53
-            },
-            "2027-01-03T18:00": {
-              "temperature": 6.5,
-              "precipitation": 0.77,
-              "rain": 0.77,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 59
-            },
-            "2027-01-03T19:00": {
-              "temperature": 5.7,
-              "precipitation": 0.77,
-              "rain": 0.77,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 65
-            },
-            "2027-01-03T20:00": {
-              "temperature": 5.3,
-              "precipitation": 0.5,
-              "rain": 0.5,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 71
-            },
-            "2027-01-03T21:00": {
-              "temperature": 5.2,
-              "precipitation": 0.5,
-              "rain": 0.5,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 77
-            },
-            "2027-01-03T22:00": {
-              "temperature": 5.4,
-              "precipitation": 0.5,
-              "rain": 0.5,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 78
-            },
-            "2027-01-03T23:00": {
-              "temperature": 6.0,
-              "precipitation": 0.17,
-              "rain": 0.17,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 71
+              "probability": 75
             }
           },
           "GFS": {
@@ -964,7 +964,7 @@
               "probability": 0
             },
             "2027-01-01T09:00": {
-              "temperature": 5.9,
+              "temperature": 5.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -972,15 +972,15 @@
               "probability": 0
             },
             "2027-01-01T10:00": {
-              "temperature": 6.6,
+              "temperature": 6.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 3,
               "probability": 0
             },
             "2027-01-01T11:00": {
-              "temperature": 8.1,
+              "temperature": 8.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -988,15 +988,15 @@
               "probability": 0
             },
             "2027-01-01T12:00": {
-              "temperature": 9.2,
+              "temperature": 9.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T13:00": {
-              "temperature": 10.6,
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1008,11 +1008,11 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T15:00": {
-              "temperature": 11.2,
+              "temperature": 10.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1020,7 +1020,7 @@
               "probability": 0
             },
             "2027-01-01T16:00": {
-              "temperature": 11.3,
+              "temperature": 10.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1028,7 +1028,7 @@
               "probability": 0
             },
             "2027-01-01T17:00": {
-              "temperature": 10.8,
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1036,7 +1036,7 @@
               "probability": 0
             },
             "2027-01-01T18:00": {
-              "temperature": 9.9,
+              "temperature": 9.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1044,15 +1044,15 @@
               "probability": 0
             },
             "2027-01-01T19:00": {
-              "temperature": 9.3,
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T20:00": {
-              "temperature": 9.0,
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1060,15 +1060,15 @@
               "probability": 0
             },
             "2027-01-01T21:00": {
-              "temperature": 8.7,
+              "temperature": 8.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T22:00": {
-              "temperature": 8.6,
+              "temperature": 7.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1076,7 +1076,7 @@
               "probability": 0
             },
             "2027-01-01T23:00": {
-              "temperature": 8.3,
+              "temperature": 7.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1084,7 +1084,7 @@
               "probability": 0
             },
             "2027-01-02T00:00": {
-              "temperature": 7.3,
+              "temperature": 6.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1092,7 +1092,7 @@
               "probability": 0
             },
             "2027-01-02T01:00": {
-              "temperature": 5.6,
+              "temperature": 5.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -1108,6 +1108,14 @@
               "probability": 0
             },
             "2027-01-02T03:00": {
+              "temperature": 5.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2027-01-02T04:00": {
               "temperature": 5.2,
               "precipitation": 0.0,
               "rain": 0.0,
@@ -1115,167 +1123,143 @@
               "weather_code": 3,
               "probability": 0
             },
-            "2027-01-02T04:00": {
-              "temperature": 5.0,
+            "2027-01-02T05:00": {
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 3
             },
-            "2027-01-02T05:00": {
+            "2027-01-02T06:00": {
+              "temperature": 4.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 8
+            },
+            "2027-01-02T07:00": {
+              "temperature": 5.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 16
+            },
+            "2027-01-02T08:00": {
               "temperature": 5.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 33
             },
-            "2027-01-02T06:00": {
-              "temperature": 5.1,
+            "2027-01-02T09:00": {
+              "temperature": 5.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 1
+              "probability": 54
             },
-            "2027-01-02T07:00": {
-              "temperature": 5.1,
+            "2027-01-02T10:00": {
+              "temperature": 6.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 6
+              "probability": 65
             },
-            "2027-01-02T08:00": {
-              "temperature": 5.1,
+            "2027-01-02T11:00": {
+              "temperature": 7.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 53
+            },
+            "2027-01-02T12:00": {
+              "temperature": 8.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 31
+            },
+            "2027-01-02T13:00": {
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 19
             },
-            "2027-01-02T09:00": {
-              "temperature": 5.4,
+            "2027-01-02T14:00": {
+              "temperature": 9.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 30
+            },
+            "2027-01-02T15:00": {
+              "temperature": 10.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 52
+            },
+            "2027-01-02T16:00": {
+              "temperature": 10.9,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 68
+            },
+            "2027-01-02T17:00": {
+              "temperature": 10.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 73
+            },
+            "2027-01-02T18:00": {
+              "temperature": 11.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 73
+            },
+            "2027-01-02T19:00": {
+              "temperature": 10.8,
+              "precipitation": 0.1,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 68
+            },
+            "2027-01-02T20:00": {
+              "temperature": 11.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 54
+            },
+            "2027-01-02T21:00": {
+              "temperature": 10.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
               "probability": 35
             },
-            "2027-01-02T10:00": {
-              "temperature": 5.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 48
-            },
-            "2027-01-02T11:00": {
-              "temperature": 6.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 52
-            },
-            "2027-01-02T12:00": {
-              "temperature": 6.9,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 51
-            },
-            "2027-01-02T13:00": {
-              "temperature": 7.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 52
-            },
-            "2027-01-02T14:00": {
-              "temperature": 9.2,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 58
-            },
-            "2027-01-02T15:00": {
-              "temperature": 9.3,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 66
-            },
-            "2027-01-02T16:00": {
-              "temperature": 10.0,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 71
-            },
-            "2027-01-02T17:00": {
-              "temperature": 10.2,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 71
-            },
-            "2027-01-02T18:00": {
-              "temperature": 11.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 68
-            },
-            "2027-01-02T19:00": {
-              "temperature": 9.4,
-              "precipitation": 0.1,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 65
-            },
-            "2027-01-02T20:00": {
-              "temperature": 10.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 62
-            },
-            "2027-01-02T21:00": {
-              "temperature": 10.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 59
-            },
             "2027-01-02T22:00": {
-              "temperature": 10.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 52
-            },
-            "2027-01-02T23:00": {
-              "temperature": 10.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 0,
-              "probability": 37
-            },
-            "2027-01-03T00:00": {
               "temperature": 9.5,
               "precipitation": 0.0,
               "rain": 0.0,
@@ -1283,189 +1267,205 @@
               "weather_code": 0,
               "probability": 19
             },
-            "2027-01-03T01:00": {
+            "2027-01-02T23:00": {
               "temperature": 9.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 0,
+              "probability": 11
+            },
+            "2027-01-03T00:00": {
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 2,
               "probability": 6
             },
-            "2027-01-03T02:00": {
-              "temperature": 9.0,
+            "2027-01-03T01:00": {
+              "temperature": 8.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 2
-            },
-            "2027-01-03T03:00": {
-              "temperature": 8.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 4
-            },
-            "2027-01-03T04:00": {
-              "temperature": 8.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 6
-            },
-            "2027-01-03T05:00": {
-              "temperature": 7.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 8
-            },
-            "2027-01-03T06:00": {
-              "temperature": 7.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 12
-            },
-            "2027-01-03T07:00": {
-              "temperature": 7.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 13
-            },
-            "2027-01-03T08:00": {
-              "temperature": 7.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 10
-            },
-            "2027-01-03T09:00": {
-              "temperature": 6.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 6
-            },
-            "2027-01-03T10:00": {
-              "temperature": 7.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 3
             },
-            "2027-01-03T11:00": {
+            "2027-01-03T02:00": {
               "temperature": 8.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
+              "probability": 1
             },
-            "2027-01-03T12:00": {
-              "temperature": 9.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 3
-            },
-            "2027-01-03T13:00": {
-              "temperature": 9.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 6
-            },
-            "2027-01-03T14:00": {
-              "temperature": 10.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 11
-            },
-            "2027-01-03T15:00": {
-              "temperature": 10.6,
+            "2027-01-03T03:00": {
+              "temperature": 8.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 18
+              "probability": 0
             },
-            "2027-01-03T16:00": {
+            "2027-01-03T04:00": {
+              "temperature": 7.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T05:00": {
+              "temperature": 7.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T06:00": {
+              "temperature": 7.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T07:00": {
+              "temperature": 6.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T08:00": {
+              "temperature": 6.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T09:00": {
+              "temperature": 6.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T10:00": {
+              "temperature": 6.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T11:00": {
+              "temperature": 7.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2027-01-03T12:00": {
+              "temperature": 7.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2027-01-03T13:00": {
+              "temperature": 8.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 0
+            },
+            "2027-01-03T14:00": {
+              "temperature": 9.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-03T15:00": {
               "temperature": 10.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 26
+              "probability": 2
             },
-            "2027-01-03T17:00": {
-              "temperature": 9.3,
+            "2027-01-03T16:00": {
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 36
+              "probability": 6
+            },
+            "2027-01-03T17:00": {
+              "temperature": 7.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 16
             },
             "2027-01-03T18:00": {
-              "temperature": 8.1,
-              "precipitation": 0.4,
-              "rain": 0.4,
+              "temperature": 7.2,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 28
+            },
+            "2027-01-03T19:00": {
+              "temperature": 7.0,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 39
+            },
+            "2027-01-03T20:00": {
+              "temperature": 6.7,
+              "precipitation": 0.3,
+              "rain": 0.3,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 48
             },
-            "2027-01-03T19:00": {
-              "temperature": 7.7,
+            "2027-01-03T21:00": {
+              "temperature": 6.7,
               "precipitation": 0.3,
               "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 55
+            },
+            "2027-01-03T22:00": {
+              "temperature": 6.7,
+              "precipitation": 0.1,
+              "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 58
             },
-            "2027-01-03T20:00": {
-              "temperature": 7.6,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 65
-            },
-            "2027-01-03T21:00": {
-              "temperature": 7.3,
-              "precipitation": 0.9,
-              "rain": 0.9,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 70
-            },
-            "2027-01-03T22:00": {
-              "temperature": 8.2,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 71
-            },
             "2027-01-03T23:00": {
-              "temperature": 11.0,
+              "temperature": 9.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 68
+              "probability": 56
             }
           },
           "AROME": {
@@ -1526,7 +1526,7 @@
               "probability": null
             },
             "2027-01-01T07:00": {
-              "temperature": 3.2,
+              "temperature": 3.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1534,7 +1534,7 @@
               "probability": null
             },
             "2027-01-01T08:00": {
-              "temperature": 3.2,
+              "temperature": 3.7,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1542,7 +1542,7 @@
               "probability": null
             },
             "2027-01-01T09:00": {
-              "temperature": 3.4,
+              "temperature": 4.0,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1550,7 +1550,7 @@
               "probability": null
             },
             "2027-01-01T10:00": {
-              "temperature": 5.2,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1558,7 +1558,7 @@
               "probability": null
             },
             "2027-01-01T11:00": {
-              "temperature": 6.8,
+              "temperature": 6.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1566,7 +1566,7 @@
               "probability": null
             },
             "2027-01-01T12:00": {
-              "temperature": 7.4,
+              "temperature": 7.7,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1582,7 +1582,7 @@
               "probability": null
             },
             "2027-01-01T14:00": {
-              "temperature": 10.4,
+              "temperature": 10.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1590,7 +1590,7 @@
               "probability": null
             },
             "2027-01-01T15:00": {
-              "temperature": 10.7,
+              "temperature": 10.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1598,7 +1598,7 @@
               "probability": null
             },
             "2027-01-01T16:00": {
-              "temperature": 10.4,
+              "temperature": 8.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1606,7 +1606,7 @@
               "probability": null
             },
             "2027-01-01T17:00": {
-              "temperature": 9.1,
+              "temperature": 8.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1614,7 +1614,7 @@
               "probability": null
             },
             "2027-01-01T18:00": {
-              "temperature": 7.6,
+              "temperature": 7.7,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1630,7 +1630,7 @@
               "probability": null
             },
             "2027-01-01T20:00": {
-              "temperature": 5.9,
+              "temperature": 6.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1638,7 +1638,7 @@
               "probability": null
             },
             "2027-01-01T21:00": {
-              "temperature": 5.8,
+              "temperature": 6.0,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1646,7 +1646,7 @@
               "probability": null
             },
             "2027-01-01T22:00": {
-              "temperature": 5.8,
+              "temperature": 5.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1662,7 +1662,7 @@
               "probability": null
             },
             "2027-01-02T00:00": {
-              "temperature": 6.3,
+              "temperature": 5.9,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1670,7 +1670,7 @@
               "probability": null
             },
             "2027-01-02T01:00": {
-              "temperature": 6.7,
+              "temperature": 6.0,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1678,7 +1678,7 @@
               "probability": null
             },
             "2027-01-02T02:00": {
-              "temperature": 6.7,
+              "temperature": 6.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1686,7 +1686,7 @@
               "probability": null
             },
             "2027-01-02T03:00": {
-              "temperature": 6.6,
+              "temperature": 6.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1694,7 +1694,7 @@
               "probability": null
             },
             "2027-01-02T04:00": {
-              "temperature": 6.6,
+              "temperature": 6.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1702,7 +1702,7 @@
               "probability": null
             },
             "2027-01-02T05:00": {
-              "temperature": 6.6,
+              "temperature": 6.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1710,7 +1710,7 @@
               "probability": null
             },
             "2027-01-02T06:00": {
-              "temperature": 6.7,
+              "temperature": 6.8,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1718,7 +1718,7 @@
               "probability": null
             },
             "2027-01-02T07:00": {
-              "temperature": 7.3,
+              "temperature": 6.8,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1726,7 +1726,7 @@
               "probability": null
             },
             "2027-01-02T08:00": {
-              "temperature": 7.5,
+              "temperature": 7.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1734,7 +1734,7 @@
               "probability": null
             },
             "2027-01-02T09:00": {
-              "temperature": 7.6,
+              "temperature": 7.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1742,7 +1742,7 @@
               "probability": null
             },
             "2027-01-02T10:00": {
-              "temperature": 7.8,
+              "temperature": 7.5,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1750,23 +1750,23 @@
               "probability": null
             },
             "2027-01-02T11:00": {
-              "temperature": 8.3,
-              "precipitation": 0.1,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-02T12:00": {
-              "temperature": 8.9,
+              "temperature": 8.0,
               "precipitation": 0.3,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
+            "2027-01-02T12:00": {
+              "temperature": 8.3,
+              "precipitation": 0.4,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
             "2027-01-02T13:00": {
-              "temperature": 9.2,
+              "temperature": 9.0,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
@@ -1774,7 +1774,7 @@
               "probability": null
             },
             "2027-01-02T14:00": {
-              "temperature": 9.8,
+              "temperature": 9.7,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
@@ -1782,7 +1782,7 @@
               "probability": null
             },
             "2027-01-02T15:00": {
-              "temperature": 10.6,
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1790,7 +1790,7 @@
               "probability": null
             },
             "2027-01-02T16:00": {
-              "temperature": 10.5,
+              "temperature": 10.1,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
@@ -1798,8 +1798,8 @@
               "probability": null
             },
             "2027-01-02T17:00": {
-              "temperature": 10.3,
-              "precipitation": 0.0,
+              "temperature": 10.1,
+              "precipitation": 0.5,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
@@ -1807,15 +1807,15 @@
             },
             "2027-01-02T18:00": {
               "temperature": 10.0,
-              "precipitation": 0.3,
+              "precipitation": 1.0,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T19:00": {
-              "temperature": 10.1,
-              "precipitation": 0.2,
+              "temperature": 10.0,
+              "precipitation": 0.6,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
@@ -1823,22 +1823,22 @@
             },
             "2027-01-02T20:00": {
               "temperature": 9.8,
-              "precipitation": 0.0,
+              "precipitation": 0.2,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T21:00": {
-              "temperature": 9.9,
-              "precipitation": 0.0,
+              "temperature": 9.7,
+              "precipitation": 0.5,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T22:00": {
-              "temperature": 9.9,
+              "temperature": 10.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1846,7 +1846,7 @@
               "probability": null
             },
             "2027-01-02T23:00": {
-              "temperature": 10.2,
+              "temperature": 9.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -1983,65 +1983,52 @@
           "2027-01-02T02:00": 0,
           "2027-01-02T03:00": 0,
           "2027-01-02T04:00": 0,
-          "2027-01-02T05:00": 5,
+          "2027-01-02T05:00": 3,
           "2027-01-02T06:00": 3,
-          "2027-01-02T07:00": 8,
-          "2027-01-02T08:00": 5,
+          "2027-01-02T07:00": 0,
+          "2027-01-02T08:00": 8,
           "2027-01-02T09:00": 8,
-          "2027-01-02T10:00": 20,
-          "2027-01-02T11:00": 18,
-          "2027-01-02T12:00": 10,
-          "2027-01-02T13:00": 10,
-          "2027-01-02T14:00": 18,
-          "2027-01-02T15:00": 8,
-          "2027-01-02T16:00": 15,
+          "2027-01-02T10:00": 15,
+          "2027-01-02T11:00": 25,
+          "2027-01-02T12:00": 15,
+          "2027-01-02T13:00": 8,
+          "2027-01-02T14:00": 8,
+          "2027-01-02T15:00": 13,
+          "2027-01-02T16:00": 18,
           "2027-01-02T17:00": 13,
           "2027-01-02T18:00": 13,
-          "2027-01-02T19:00": 8,
+          "2027-01-02T19:00": 0,
           "2027-01-02T20:00": 0,
-          "2027-01-02T21:00": 0,
+          "2027-01-02T21:00": 3,
           "2027-01-02T22:00": 0,
           "2027-01-02T23:00": 0,
           "2027-01-03T00:00": 0,
           "2027-01-03T01:00": 0,
-          "2027-01-03T02:00": 1,
-          "2027-01-03T03:00": 2,
-          "2027-01-03T04:00": 3,
-          "2027-01-03T05:00": 5,
-          "2027-01-03T06:00": 6,
-          "2027-01-03T07:00": 8,
-          "2027-01-03T08:00": 9,
-          "2027-01-03T09:00": 11,
+          "2027-01-03T02:00": 0,
+          "2027-01-03T03:00": 0,
+          "2027-01-03T04:00": 0,
+          "2027-01-03T05:00": 0,
+          "2027-01-03T06:00": 0,
+          "2027-01-03T07:00": 0,
+          "2027-01-03T08:00": 3,
+          "2027-01-03T09:00": 8,
           "2027-01-03T10:00": 13,
-          "2027-01-03T11:00": 16,
-          "2027-01-03T12:00": 20,
-          "2027-01-03T13:00": 23,
-          "2027-01-03T14:00": 24,
-          "2027-01-03T15:00": 25,
-          "2027-01-03T16:00": 28,
-          "2027-01-03T17:00": 34,
-          "2027-01-03T18:00": 42,
-          "2027-01-03T19:00": 48,
-          "2027-01-03T20:00": 51,
-          "2027-01-03T21:00": 52,
+          "2027-01-03T11:00": 23,
+          "2027-01-03T12:00": 28,
+          "2027-01-03T13:00": 45,
+          "2027-01-03T14:00": 51,
+          "2027-01-03T15:00": 55,
+          "2027-01-03T16:00": 60,
+          "2027-01-03T17:00": 67,
+          "2027-01-03T18:00": 75,
+          "2027-01-03T19:00": 78,
+          "2027-01-03T20:00": 72,
+          "2027-01-03T21:00": 61,
           "2027-01-03T22:00": 50,
-          "2027-01-03T23:00": 37
+          "2027-01-03T23:00": 39
         },
         "errors": {},
         "times": [
-          "2027-01-01T08:00",
-          "2027-01-01T09:00",
-          "2027-01-01T10:00",
-          "2027-01-01T11:00",
-          "2027-01-01T12:00",
-          "2027-01-01T13:00",
-          "2027-01-01T14:00",
-          "2027-01-01T15:00",
-          "2027-01-01T16:00",
-          "2027-01-01T17:00",
-          "2027-01-01T18:00",
-          "2027-01-01T19:00",
-          "2027-01-01T20:00",
           "2027-01-01T21:00",
           "2027-01-01T22:00",
           "2027-01-01T23:00",
@@ -2076,34 +2063,47 @@
           "2027-01-03T04:00",
           "2027-01-03T05:00",
           "2027-01-03T06:00",
-          "2027-01-03T07:00"
+          "2027-01-03T07:00",
+          "2027-01-03T08:00",
+          "2027-01-03T09:00",
+          "2027-01-03T10:00",
+          "2027-01-03T11:00",
+          "2027-01-03T12:00",
+          "2027-01-03T13:00",
+          "2027-01-03T14:00",
+          "2027-01-03T15:00",
+          "2027-01-03T16:00",
+          "2027-01-03T17:00",
+          "2027-01-03T18:00",
+          "2027-01-03T19:00",
+          "2027-01-03T20:00"
         ],
         "diagnostics": {
           "models": {
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:39.683376+01:00",
-              "finished_at": "2027-01-01T08:21:39.770416+01:00",
-              "duration_seconds": 0.087,
+              "started_at": "2027-01-01T21:05:22.988952+01:00",
+              "finished_at": "2027-01-01T21:05:23.078402+01:00",
+              "duration_seconds": 0.089,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:40.270680+01:00",
-              "finished_at": "2027-01-01T08:21:40.361890+01:00",
-              "duration_seconds": 0.091,
+              "started_at": "2027-01-01T21:05:23.578559+01:00",
+              "finished_at": "2027-01-01T21:05:23.664500+01:00",
+              "duration_seconds": 0.086,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:40.862042+01:00",
-              "finished_at": "2027-01-01T08:21:40.964097+01:00",
-              "duration_seconds": 0.102,
+              "started_at": "2027-01-01T21:05:24.164627+01:00",
+              "finished_at": "2027-01-01T21:05:24.257426+01:00",
+              "duration_seconds": 0.093,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -2111,17 +2111,17 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:21:41.464240+01:00",
-            "finished_at": "2027-01-01T08:21:41.567854+01:00",
-            "duration_seconds": 0.104,
+            "started_at": "2027-01-01T21:05:24.757584+01:00",
+            "finished_at": "2027-01-01T21:05:24.872055+01:00",
+            "duration_seconds": 0.114,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:21:41.567904+01:00",
-            "finished_at": "2027-01-01T08:21:41.656638+01:00",
-            "duration_seconds": 0.089,
+            "started_at": "2027-01-01T21:05:24.872098+01:00",
+            "finished_at": "2027-01-01T21:05:24.965292+01:00",
+            "duration_seconds": 0.093,
             "hours": 72
           }
         }
@@ -2129,9 +2129,9 @@
       "diagnostics": {
         "daily": {
           "status": "ok",
-          "started_at": "2027-01-01T08:21:36.253782+01:00",
-          "finished_at": "2027-01-01T08:21:39.594693+01:00",
-          "duration_seconds": 3.341,
+          "started_at": "2027-01-01T21:05:19.311839+01:00",
+          "finished_at": "2027-01-01T21:05:22.733286+01:00",
+          "duration_seconds": 3.421,
           "error": null,
           "models": {
             "ECMWF": {
@@ -2156,9 +2156,9 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta",
-            "started_at": "2027-01-01T08:21:39.594771+01:00",
-            "finished_at": "2027-01-01T08:21:39.683338+01:00",
-            "duration_seconds": 0.089,
+            "started_at": "2027-01-01T21:05:22.733332+01:00",
+            "finished_at": "2027-01-01T21:05:22.988920+01:00",
+            "duration_seconds": 0.256,
             "days": 4
           }
         },
@@ -2167,27 +2167,27 @@
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:39.683376+01:00",
-              "finished_at": "2027-01-01T08:21:39.770416+01:00",
-              "duration_seconds": 0.087,
+              "started_at": "2027-01-01T21:05:22.988952+01:00",
+              "finished_at": "2027-01-01T21:05:23.078402+01:00",
+              "duration_seconds": 0.089,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:40.270680+01:00",
-              "finished_at": "2027-01-01T08:21:40.361890+01:00",
-              "duration_seconds": 0.091,
+              "started_at": "2027-01-01T21:05:23.578559+01:00",
+              "finished_at": "2027-01-01T21:05:23.664500+01:00",
+              "duration_seconds": 0.086,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:21:40.862042+01:00",
-              "finished_at": "2027-01-01T08:21:40.964097+01:00",
-              "duration_seconds": 0.102,
+              "started_at": "2027-01-01T21:05:24.164627+01:00",
+              "finished_at": "2027-01-01T21:05:24.257426+01:00",
+              "duration_seconds": 0.093,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -2195,46 +2195,41 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:21:41.464240+01:00",
-            "finished_at": "2027-01-01T08:21:41.567854+01:00",
-            "duration_seconds": 0.104,
+            "started_at": "2027-01-01T21:05:24.757584+01:00",
+            "finished_at": "2027-01-01T21:05:24.872055+01:00",
+            "duration_seconds": 0.114,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:21:41.567904+01:00",
-            "finished_at": "2027-01-01T08:21:41.656638+01:00",
-            "duration_seconds": 0.089,
+            "started_at": "2027-01-01T21:05:24.872098+01:00",
+            "finished_at": "2027-01-01T21:05:24.965292+01:00",
+            "duration_seconds": 0.093,
             "hours": 72
           }
         }
       },
       "air_quality": {
-        "2027-01-01": 64,
+        "2027-01-01": 63,
         "2027-01-02": 37,
-        "2027-01-03": 53,
-        "2027-01-04": 59,
-        "2027-01-05": 56
+        "2027-01-03": 49,
+        "2027-01-04": 71,
+        "2027-01-05": 71,
+        "2027-01-06": 63
       },
       "alerts": {
         "models": [
           {
             "model": "ECMWF (europeo)",
-            "type": "rain",
-            "severity": 8.3,
-            "text": "☔ 2027-01-02: llega la lluvia tras días secos (1.0 mm ese día, prob. máx. 81%). 💧 Acumulado en los próximos 3 días: 8.3 mm."
-          },
-          {
-            "model": "ECMWF (europeo)",
             "type": "viento",
-            "severity": 50.8,
-            "text": "💨⚠️ 2027-01-02: rachas de hasta 51 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente SO."
+            "severity": 49.7,
+            "text": "💨⚠️ 2027-01-02: rachas de hasta 50 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente SO."
           },
           {
             "model": "GFS",
             "type": "viento",
-            "severity": 66.2,
+            "severity": 65.9,
             "text": "💨🔴⚠️ 2027-01-02: rachas de hasta 66 km/h previstas en Hortaleza - C. López de Hoyos 454 (Madrid), componente OSO."
           }
         ],
@@ -2245,8 +2240,8 @@
           "error": "502 Server Error: Bad Gateway for url: https://opendata.aemet.es/opendata/api/avisos_cap/ultimoelaborado/area/72"
         }
       },
-      "model_agreement": "🤝📊 🇪🇺 ECMWF (europeo) y 🇺🇸 GFS coinciden razonablemente para 2027-01-02.",
-      "confidence": 37.0,
+      "model_agreement": "📊⚠️ 🇪🇺 ECMWF (europeo) y 🇺🇸 GFS difieren para 2027-01-02 (Tmax 10.4/11.1 °C, lluvia 0.8/0.2 mm) — previsión aún incierta.",
+      "confidence": 44.0,
       "previous_forecast": {},
       "errors": {}
     },
@@ -2258,21 +2253,135 @@
         "longitude": -4.970196,
         "elevation_m": 1380
       },
-      "generated_at": "2027-01-01T08:24:39.113959+01:00",
+      "generated_at": "2027-01-01T21:08:39.157353+01:00",
       "timezone": "Europe/Madrid",
       "daily": {
         "models": {
+          "ECMWF (europeo)": {
+            "2027-01-01": {
+              "tmax": 4.0,
+              "tmin": -1.5,
+              "rain_prob": 2,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 65.2,
+              "wind_dir": 256,
+              "weather_code": 3,
+              "feels_max": -2.9,
+              "feels_min": -7.2,
+              "t850_min": -1.4,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 0.0
+            },
+            "2027-01-02": {
+              "tmax": 6.1,
+              "tmin": 2.8,
+              "rain_prob": 100,
+              "rain_mm": 8.5,
+              "snow_cm": 0.0,
+              "wind_gust": 68.8,
+              "wind_dir": 256,
+              "weather_code": 61,
+              "feels_max": 1.2,
+              "feels_min": -3.9,
+              "t850_min": 2.3,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 20.0
+            },
+            "2027-01-03": {
+              "tmax": 5.8,
+              "tmin": -1.2,
+              "rain_prob": 67,
+              "rain_mm": 1.2,
+              "snow_cm": 0.0,
+              "wind_gust": 69.8,
+              "wind_dir": 263,
+              "weather_code": 51,
+              "feels_max": 0.5,
+              "feels_min": -6.0,
+              "t850_min": -1.6,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 10.0
+            },
+            "2027-01-04": {
+              "tmax": 8.3,
+              "tmin": 5.4,
+              "rain_prob": 46,
+              "rain_mm": 2.7,
+              "snow_cm": 0.0,
+              "wind_gust": 59.8,
+              "wind_dir": 275,
+              "weather_code": 51,
+              "feels_max": 4.6,
+              "feels_min": 0.8,
+              "t850_min": 5.7,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 30.0
+            },
+            "2027-01-05": {
+              "tmax": 11.4,
+              "tmin": 3.2,
+              "rain_prob": 2,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 39.6,
+              "wind_dir": 250,
+              "weather_code": 3,
+              "feels_max": 9.8,
+              "feels_min": -0.1,
+              "t850_min": 5.3,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 0.0
+            },
+            "2027-01-06": {
+              "tmax": 12.5,
+              "tmin": 2.3,
+              "rain_prob": 0,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 29.5,
+              "wind_dir": 238,
+              "weather_code": 3,
+              "feels_max": 9.2,
+              "feels_min": -1.1,
+              "t850_min": 8.9,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 0.0
+            },
+            "2027-01-07": {
+              "tmax": 12.6,
+              "tmin": 3.3,
+              "rain_prob": 0,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 33.8,
+              "wind_dir": 242,
+              "weather_code": 3,
+              "feels_max": 7.9,
+              "feels_min": -1.2,
+              "t850_min": 9.8,
+              "iso_min": null,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 0.0
+            }
+          },
           "GFS": {
             "2027-01-01": {
-              "tmax": 5.4,
+              "tmax": 5.6,
               "tmin": -2.0,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 63.7,
-              "wind_dir": 271,
+              "wind_gust": 68.4,
+              "wind_dir": 269,
               "weather_code": 3,
-              "feels_max": -0.5,
+              "feels_max": -0.0,
               "feels_min": -6.7,
               "t850_min": -2.1,
               "iso_min": 1140.0,
@@ -2280,98 +2389,98 @@
               "cape_max": 10.0
             },
             "2027-01-02": {
-              "tmax": 6.0,
-              "tmin": 1.9,
+              "tmax": 6.2,
+              "tmin": 2.0,
               "rain_prob": 100,
-              "rain_mm": 4.7,
+              "rain_mm": 3.2,
               "snow_cm": 0.0,
-              "wind_gust": 85.0,
-              "wind_dir": 275,
-              "weather_code": 61,
-              "feels_max": 0.7,
-              "feels_min": -3.3,
-              "t850_min": 1.6,
-              "iso_min": 1920.0,
+              "wind_gust": 84.6,
+              "wind_dir": 276,
+              "weather_code": 53,
+              "feels_max": 0.8,
+              "feels_min": -4.7,
+              "t850_min": 1.0,
+              "iso_min": 1650.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 50.0
+              "cape_max": 40.0
             },
             "2027-01-03": {
-              "tmax": 8.3,
-              "tmin": 0.2,
-              "rain_prob": 90,
-              "rain_mm": 1.2,
-              "snow_cm": 0.0,
-              "wind_gust": 75.2,
-              "wind_dir": 283,
-              "weather_code": 51,
-              "feels_max": 1.6,
-              "feels_min": -5.4,
-              "t850_min": -0.2,
-              "iso_min": 1450.0,
+              "tmax": 8.0,
+              "tmin": -0.5,
+              "rain_prob": 69,
+              "rain_mm": 0.8,
+              "snow_cm": 0.21,
+              "wind_gust": 82.4,
+              "wind_dir": 279,
+              "weather_code": 71,
+              "feels_max": 0.8,
+              "feels_min": -5.9,
+              "t850_min": -1.8,
+              "iso_min": 1210.0,
               "snow_depth_max_m": 0.0,
-              "cape_max": 10.0
+              "cape_max": 0.0
             },
             "2027-01-04": {
-              "tmax": 8.3,
-              "tmin": 6.7,
-              "rain_prob": 86,
-              "rain_mm": 2.5,
+              "tmax": 8.2,
+              "tmin": 6.9,
+              "rain_prob": 74,
+              "rain_mm": 1.9,
               "snow_cm": 0.0,
-              "wind_gust": 70.9,
-              "wind_dir": 299,
+              "wind_gust": 80.6,
+              "wind_dir": 295,
               "weather_code": 51,
-              "feels_max": 4.8,
-              "feels_min": 1.0,
-              "t850_min": 4.5,
-              "iso_min": 2340.0,
+              "feels_max": 4.3,
+              "feels_min": 0.1,
+              "t850_min": 5.7,
+              "iso_min": 2510.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 40.0
             },
             "2027-01-05": {
-              "tmax": 10.7,
-              "tmin": 4.3,
-              "rain_prob": 0,
-              "rain_mm": 0.1,
-              "snow_cm": 0.0,
-              "wind_gust": 26.6,
-              "wind_dir": 317,
-              "weather_code": 51,
-              "feels_max": 8.4,
-              "feels_min": 2.4,
-              "t850_min": 4.7,
-              "iso_min": 2990.0,
-              "snow_depth_max_m": 0.0,
-              "cape_max": 0.0
-            },
-            "2027-01-06": {
-              "tmax": 13.2,
-              "tmin": 3.4,
+              "tmax": 10.1,
+              "tmin": 3.3,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
-              "wind_gust": 7.9,
-              "wind_dir": 90,
+              "wind_gust": 23.8,
+              "wind_dir": 315,
+              "weather_code": 3,
+              "feels_max": 7.5,
+              "feels_min": 1.5,
+              "t850_min": 4.6,
+              "iso_min": 2720.0,
+              "snow_depth_max_m": 0.0,
+              "cape_max": 10.0
+            },
+            "2027-01-06": {
+              "tmax": 11.6,
+              "tmin": 2.3,
+              "rain_prob": 0,
+              "rain_mm": 0.0,
+              "snow_cm": 0.0,
+              "wind_gust": 8.6,
+              "wind_dir": 48,
               "weather_code": 1,
-              "feels_max": 10.4,
-              "feels_min": 0.7,
-              "t850_min": 9.5,
-              "iso_min": 3570.0,
+              "feels_max": 8.6,
+              "feels_min": -0.3,
+              "t850_min": 7.1,
+              "iso_min": 3530.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             },
             "2027-01-07": {
-              "tmax": 15.1,
-              "tmin": 6.2,
+              "tmax": 15.4,
+              "tmin": 5.2,
               "rain_prob": 0,
               "rain_mm": 0.0,
               "snow_cm": 0.0,
               "wind_gust": 6.8,
-              "wind_dir": 174,
-              "weather_code": 3,
-              "feels_max": 12.1,
-              "feels_min": 1.8,
-              "t850_min": 12.6,
-              "iso_min": 3630.0,
+              "wind_dir": 198,
+              "weather_code": 2,
+              "feels_max": 12.7,
+              "feels_min": 1.7,
+              "t850_min": 12.3,
+              "iso_min": 3490.0,
               "snow_depth_max_m": 0.0,
               "cape_max": 0.0
             }
@@ -2383,31 +2492,31 @@
               "rain_prob": null,
               "rain_mm": 0.0,
               "snow_cm": null,
-              "wind_gust": 60.1,
-              "wind_dir": 276,
+              "wind_gust": 59.0,
+              "wind_dir": 278,
               "weather_code": null,
               "feels_max": -1.8,
               "feels_min": -6.4,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 80.0
+              "cape_max": 90.0
             },
             "2027-01-02": {
-              "tmax": 6.8,
-              "tmin": 3.7,
+              "tmax": 6.6,
+              "tmin": 3.2,
               "rain_prob": null,
-              "rain_mm": 12.7,
+              "rain_mm": 10.8,
               "snow_cm": null,
-              "wind_gust": 82.4,
-              "wind_dir": 275,
+              "wind_gust": 83.2,
+              "wind_dir": 277,
               "weather_code": null,
-              "feels_max": 3.1,
-              "feels_min": -1.9,
+              "feels_max": 1.8,
+              "feels_min": -3.2,
               "t850_min": null,
               "iso_min": null,
               "snow_depth_max_m": null,
-              "cape_max": 70.0
+              "cape_max": 110.0
             }
           }
         },
@@ -2466,15 +2575,15 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 0,
               "probability": 0
             },
             "2027-01-01T03:00": {
-              "temperature": -1.4,
+              "temperature": -1.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 0,
               "probability": 0
             },
             "2027-01-01T04:00": {
@@ -2490,7 +2599,7 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 2,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T06:00": {
@@ -2502,15 +2611,15 @@
               "probability": 0
             },
             "2027-01-01T07:00": {
-              "temperature": -1.2,
+              "temperature": -1.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T08:00": {
-              "temperature": -0.7,
+              "temperature": -0.8,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2518,7 +2627,7 @@
               "probability": 0
             },
             "2027-01-01T09:00": {
-              "temperature": -0.0,
+              "temperature": -0.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2526,7 +2635,7 @@
               "probability": 0
             },
             "2027-01-01T10:00": {
-              "temperature": 0.7,
+              "temperature": 0.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2534,7 +2643,7 @@
               "probability": 0
             },
             "2027-01-01T11:00": {
-              "temperature": 1.3,
+              "temperature": 1.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2542,7 +2651,7 @@
               "probability": 0
             },
             "2027-01-01T12:00": {
-              "temperature": 1.8,
+              "temperature": 2.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2550,7 +2659,7 @@
               "probability": 0
             },
             "2027-01-01T13:00": {
-              "temperature": 2.4,
+              "temperature": 3.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2558,47 +2667,47 @@
               "probability": 0
             },
             "2027-01-01T14:00": {
-              "temperature": 3.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2027-01-01T15:00": {
-              "temperature": 3.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2027-01-01T16:00": {
-              "temperature": 4.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2027-01-01T17:00": {
-              "temperature": 4.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 0
-            },
-            "2027-01-01T18:00": {
               "temperature": 3.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 0
+              "probability": 1
+            },
+            "2027-01-01T15:00": {
+              "temperature": 3.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 2
+            },
+            "2027-01-01T16:00": {
+              "temperature": 4.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 2
+            },
+            "2027-01-01T17:00": {
+              "temperature": 3.9,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 2
+            },
+            "2027-01-01T18:00": {
+              "temperature": 3.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
             },
             "2027-01-01T19:00": {
-              "temperature": 3.2,
+              "temperature": 3.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2606,7 +2715,7 @@
               "probability": 0
             },
             "2027-01-01T20:00": {
-              "temperature": 3.1,
+              "temperature": 3.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2635,26 +2744,26 @@
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 1
+              "probability": 0
             },
             "2027-01-02T00:00": {
+              "temperature": 3.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-02T01:00": {
               "temperature": 3.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
-            },
-            "2027-01-02T01:00": {
-              "temperature": 3.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 2
+              "probability": 0
             },
             "2027-01-02T02:00": {
-              "temperature": 3.4,
+              "temperature": 3.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2662,7 +2771,7 @@
               "probability": 0
             },
             "2027-01-02T03:00": {
-              "temperature": 3.5,
+              "temperature": 3.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2670,7 +2779,7 @@
               "probability": 0
             },
             "2027-01-02T04:00": {
-              "temperature": 3.7,
+              "temperature": 3.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -2678,348 +2787,348 @@
               "probability": 0
             },
             "2027-01-02T05:00": {
-              "temperature": 3.9,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 3.8,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 15
+              "probability": 13
             },
             "2027-01-02T06:00": {
-              "temperature": 4.1,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 4.0,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 37
+              "probability": 31
             },
             "2027-01-02T07:00": {
-              "temperature": 4.3,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 4.2,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 55
+              "probability": 45
             },
             "2027-01-02T08:00": {
               "temperature": 4.3,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 65
+              "probability": 52
             },
             "2027-01-02T09:00": {
-              "temperature": 4.2,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 4.4,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 72
+              "probability": 54
             },
             "2027-01-02T10:00": {
-              "temperature": 4.3,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 4.5,
+              "precipitation": 0.17,
+              "rain": 0.17,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 76
+              "probability": 53
             },
             "2027-01-02T11:00": {
-              "temperature": 4.5,
+              "temperature": 4.7,
               "precipitation": 0.13,
               "rain": 0.13,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 76
+              "probability": 43
             },
             "2027-01-02T12:00": {
-              "temperature": 4.8,
+              "temperature": 5.0,
               "precipitation": 0.13,
               "rain": 0.13,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 74
+              "probability": 30
             },
             "2027-01-02T13:00": {
-              "temperature": 5.1,
+              "temperature": 5.3,
               "precipitation": 0.13,
               "rain": 0.13,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 73
+              "probability": 27
             },
             "2027-01-02T14:00": {
-              "temperature": 5.2,
-              "precipitation": 0.77,
-              "rain": 0.77,
+              "temperature": 5.6,
+              "precipitation": 0.57,
+              "rain": 0.57,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 75
+              "probability": 45
             },
             "2027-01-02T15:00": {
-              "temperature": 5.3,
-              "precipitation": 0.77,
-              "rain": 0.77,
+              "temperature": 5.8,
+              "precipitation": 0.57,
+              "rain": 0.57,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 79
+              "probability": 73
             },
             "2027-01-02T16:00": {
-              "temperature": 5.4,
-              "precipitation": 0.77,
-              "rain": 0.77,
+              "temperature": 6.0,
+              "precipitation": 0.57,
+              "rain": 0.57,
               "snowfall": 0.0,
               "weather_code": 53,
-              "probability": 84
+              "probability": 94
             },
             "2027-01-02T17:00": {
-              "temperature": 5.7,
-              "precipitation": 0.93,
-              "rain": 0.93,
+              "temperature": 5.9,
+              "precipitation": 1.9,
+              "rain": 1.9,
               "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 90
+              "weather_code": 61,
+              "probability": 100
             },
             "2027-01-02T18:00": {
-              "temperature": 5.9,
-              "precipitation": 0.93,
-              "rain": 0.93,
+              "temperature": 5.8,
+              "precipitation": 1.9,
+              "rain": 1.9,
               "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 96
+              "weather_code": 61,
+              "probability": 98
             },
             "2027-01-02T19:00": {
-              "temperature": 5.9,
-              "precipitation": 0.93,
-              "rain": 0.93,
+              "temperature": 5.4,
+              "precipitation": 1.9,
+              "rain": 1.9,
               "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 100
+              "weather_code": 61,
+              "probability": 96
             },
             "2027-01-02T20:00": {
-              "temperature": 5.4,
-              "precipitation": 0.37,
-              "rain": 0.37,
+              "temperature": 4.7,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 100
+              "probability": 97
             },
             "2027-01-02T21:00": {
-              "temperature": 4.7,
-              "precipitation": 0.37,
-              "rain": 0.37,
+              "temperature": 3.7,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 98
             },
             "2027-01-02T22:00": {
-              "temperature": 4.0,
-              "precipitation": 0.37,
-              "rain": 0.37,
+              "temperature": 2.9,
+              "precipitation": 0.07,
+              "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 94
             },
             "2027-01-02T23:00": {
-              "temperature": 3.4,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 2.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 87
+              "weather_code": 3,
+              "probability": 81
             },
             "2027-01-03T00:00": {
-              "temperature": 2.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 1.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 78
+              "weather_code": 3,
+              "probability": 62
             },
             "2027-01-03T01:00": {
-              "temperature": 2.3,
+              "temperature": 0.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 45
+            },
+            "2027-01-03T02:00": {
+              "temperature": 0.6,
               "precipitation": 0.03,
               "rain": 0.03,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 67
-            },
-            "2027-01-03T02:00": {
-              "temperature": 1.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 53
+              "probability": 31
             },
             "2027-01-03T03:00": {
-              "temperature": 1.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 37
-            },
-            "2027-01-03T04:00": {
-              "temperature": 0.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 25
-            },
-            "2027-01-03T05:00": {
               "temperature": 0.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 20
-            },
-            "2027-01-03T06:00": {
-              "temperature": 0.4,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 51,
               "probability": 19
             },
-            "2027-01-03T07:00": {
-              "temperature": 0.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
+            "2027-01-03T04:00": {
+              "temperature": 0.5,
+              "precipitation": 0.03,
+              "rain": 0.03,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 18
+              "weather_code": 51,
+              "probability": 10
             },
-            "2027-01-03T08:00": {
+            "2027-01-03T05:00": {
               "temperature": 0.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 16
+              "probability": 4
+            },
+            "2027-01-03T06:00": {
+              "temperature": -0.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-03T07:00": {
+              "temperature": -0.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T08:00": {
+              "temperature": -0.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
             },
             "2027-01-03T09:00": {
-              "temperature": 0.0,
+              "temperature": -0.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 14
+              "probability": 2
             },
             "2027-01-03T10:00": {
-              "temperature": 0.2,
+              "temperature": -0.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 14
+              "probability": 4
             },
             "2027-01-03T11:00": {
-              "temperature": 0.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 0.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 16
+              "weather_code": 3,
+              "probability": 5
             },
             "2027-01-03T12:00": {
-              "temperature": 1.9,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 2.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 19
+              "weather_code": 3,
+              "probability": 6
             },
             "2027-01-03T13:00": {
-              "temperature": 2.6,
-              "precipitation": 0.03,
-              "rain": 0.03,
+              "temperature": 3.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 25
+              "weather_code": 3,
+              "probability": 10
             },
             "2027-01-03T14:00": {
-              "temperature": 2.8,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 3.7,
+              "precipitation": 0.23,
+              "rain": 0.23,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 36
+              "probability": 17
             },
             "2027-01-03T15:00": {
-              "temperature": 2.8,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 3.6,
+              "precipitation": 0.23,
+              "rain": 0.23,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 51
+              "probability": 27
             },
             "2027-01-03T16:00": {
-              "temperature": 2.9,
-              "precipitation": 0.13,
-              "rain": 0.13,
+              "temperature": 3.8,
+              "precipitation": 0.23,
+              "rain": 0.23,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 63
+              "probability": 37
             },
             "2027-01-03T17:00": {
-              "temperature": 3.4,
-              "precipitation": 0.97,
-              "rain": 0.97,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 72
-            },
-            "2027-01-03T18:00": {
-              "temperature": 4.0,
-              "precipitation": 0.97,
-              "rain": 0.97,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 78
-            },
-            "2027-01-03T19:00": {
-              "temperature": 4.6,
-              "precipitation": 0.97,
-              "rain": 0.97,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 82
-            },
-            "2027-01-03T20:00": {
-              "temperature": 5.1,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 83
-            },
-            "2027-01-03T21:00": {
-              "temperature": 5.4,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 81
-            },
-            "2027-01-03T22:00": {
-              "temperature": 5.8,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 76
-            },
-            "2027-01-03T23:00": {
-              "temperature": 6.2,
+              "temperature": 4.4,
               "precipitation": 0.07,
               "rain": 0.07,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 66
+              "probability": 47
+            },
+            "2027-01-03T18:00": {
+              "temperature": 5.2,
+              "precipitation": 0.07,
+              "rain": 0.07,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 58
+            },
+            "2027-01-03T19:00": {
+              "temperature": 5.8,
+              "precipitation": 0.07,
+              "rain": 0.07,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 65
+            },
+            "2027-01-03T20:00": {
+              "temperature": 6.0,
+              "precipitation": 0.23,
+              "rain": 0.23,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 67
+            },
+            "2027-01-03T21:00": {
+              "temperature": 5.9,
+              "precipitation": 0.23,
+              "rain": 0.23,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 67
+            },
+            "2027-01-03T22:00": {
+              "temperature": 5.8,
+              "precipitation": 0.23,
+              "rain": 0.23,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 63
+            },
+            "2027-01-03T23:00": {
+              "temperature": 6.0,
+              "precipitation": 0.2,
+              "rain": 0.2,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 56
             }
           },
           "GFS": {
@@ -3080,7 +3189,7 @@
               "probability": 0
             },
             "2027-01-01T07:00": {
-              "temperature": -0.6,
+              "temperature": -0.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3096,7 +3205,7 @@
               "probability": 0
             },
             "2027-01-01T09:00": {
-              "temperature": -1.0,
+              "temperature": -0.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3104,7 +3213,7 @@
               "probability": 0
             },
             "2027-01-01T10:00": {
-              "temperature": 1.2,
+              "temperature": 1.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3112,15 +3221,15 @@
               "probability": 0
             },
             "2027-01-01T11:00": {
-              "temperature": 2.5,
+              "temperature": 2.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
+              "weather_code": 2,
               "probability": 0
             },
             "2027-01-01T12:00": {
-              "temperature": 3.6,
+              "temperature": 3.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3128,7 +3237,7 @@
               "probability": 0
             },
             "2027-01-01T13:00": {
-              "temperature": 4.8,
+              "temperature": 5.1,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3136,7 +3245,7 @@
               "probability": 0
             },
             "2027-01-01T14:00": {
-              "temperature": 5.3,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3144,7 +3253,7 @@
               "probability": 0
             },
             "2027-01-01T15:00": {
-              "temperature": 5.4,
+              "temperature": 5.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3152,7 +3261,7 @@
               "probability": 0
             },
             "2027-01-01T16:00": {
-              "temperature": 4.8,
+              "temperature": 4.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3160,11 +3269,11 @@
               "probability": 0
             },
             "2027-01-01T17:00": {
-              "temperature": 4.2,
+              "temperature": 4.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T18:00": {
@@ -3172,11 +3281,11 @@
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T19:00": {
-              "temperature": 3.4,
+              "temperature": 3.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3184,7 +3293,7 @@
               "probability": 0
             },
             "2027-01-01T20:00": {
-              "temperature": 3.1,
+              "temperature": 3.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3192,15 +3301,15 @@
               "probability": 0
             },
             "2027-01-01T21:00": {
-              "temperature": 2.2,
+              "temperature": 3.0,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 3,
+              "weather_code": 1,
               "probability": 0
             },
             "2027-01-01T22:00": {
-              "temperature": 2.7,
+              "temperature": 3.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3208,7 +3317,7 @@
               "probability": 0
             },
             "2027-01-01T23:00": {
-              "temperature": 2.9,
+              "temperature": 3.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3216,7 +3325,7 @@
               "probability": 0
             },
             "2027-01-02T00:00": {
-              "temperature": 1.9,
+              "temperature": 3.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3224,7 +3333,7 @@
               "probability": 0
             },
             "2027-01-02T01:00": {
-              "temperature": 2.2,
+              "temperature": 2.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3232,7 +3341,7 @@
               "probability": 0
             },
             "2027-01-02T02:00": {
-              "temperature": 3.7,
+              "temperature": 4.5,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
@@ -3240,364 +3349,364 @@
               "probability": 0
             },
             "2027-01-02T03:00": {
-              "temperature": 3.0,
+              "temperature": 4.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 2
+              "probability": 0
             },
             "2027-01-02T04:00": {
-              "temperature": 4.3,
+              "temperature": 5.2,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 10
+              "probability": 3
             },
             "2027-01-02T05:00": {
-              "temperature": 3.9,
+              "temperature": 4.9,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 32
+              "probability": 28
             },
             "2027-01-02T06:00": {
-              "temperature": 4.2,
+              "temperature": 4.7,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 60
+              "probability": 62
             },
             "2027-01-02T07:00": {
-              "temperature": 4.1,
+              "temperature": 4.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 81
-            },
-            "2027-01-02T08:00": {
-              "temperature": 5.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 88
-            },
-            "2027-01-02T09:00": {
-              "temperature": 4.5,
-              "precipitation": 0.3,
-              "rain": 0.3,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 88
-            },
-            "2027-01-02T10:00": {
-              "temperature": 4.3,
-              "precipitation": 0.5,
-              "rain": 0.5,
-              "snowfall": 0.0,
-              "weather_code": 53,
               "probability": 87
             },
-            "2027-01-02T11:00": {
-              "temperature": 4.6,
-              "precipitation": 0.2,
-              "rain": 0.2,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 88
-            },
-            "2027-01-02T12:00": {
-              "temperature": 5.0,
-              "precipitation": 0.2,
-              "rain": 0.2,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 89
-            },
-            "2027-01-02T13:00": {
-              "temperature": 5.4,
-              "precipitation": 0.2,
-              "rain": 0.2,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 90
-            },
-            "2027-01-02T14:00": {
-              "temperature": 5.5,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 93
-            },
-            "2027-01-02T15:00": {
-              "temperature": 5.5,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 98
-            },
-            "2027-01-02T16:00": {
-              "temperature": 5.8,
-              "precipitation": 0.6,
-              "rain": 0.6,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 100
-            },
-            "2027-01-02T17:00": {
-              "temperature": 6.0,
-              "precipitation": 1.6,
-              "rain": 1.6,
-              "snowfall": 0.0,
-              "weather_code": 61,
-              "probability": 100
-            },
-            "2027-01-02T18:00": {
-              "temperature": 6.0,
-              "precipitation": 0.6,
-              "rain": 0.5,
-              "snowfall": 0.0,
-              "weather_code": 53,
-              "probability": 98
-            },
-            "2027-01-02T19:00": {
-              "temperature": 5.9,
-              "precipitation": 0.2,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 94
-            },
-            "2027-01-02T20:00": {
-              "temperature": 5.6,
-              "precipitation": 0.1,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 89
-            },
-            "2027-01-02T21:00": {
-              "temperature": 5.4,
+            "2027-01-02T08:00": {
+              "temperature": 4.3,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 82
+              "probability": 94
             },
-            "2027-01-02T22:00": {
+            "2027-01-02T09:00": {
+              "temperature": 4.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 91
+            },
+            "2027-01-02T10:00": {
               "temperature": 4.4,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 71
+              "weather_code": 3,
+              "probability": 84
             },
-            "2027-01-02T23:00": {
-              "temperature": 4.1,
+            "2027-01-02T11:00": {
+              "temperature": 4.6,
               "precipitation": 0.0,
               "rain": 0.0,
               "snowfall": 0.0,
               "weather_code": 3,
-              "probability": 52
+              "probability": 70
             },
-            "2027-01-03T00:00": {
-              "temperature": 4.0,
+            "2027-01-02T12:00": {
+              "temperature": 5.3,
               "precipitation": 0.1,
-              "rain": 0.0,
+              "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 30
+              "probability": 53
             },
-            "2027-01-03T01:00": {
-              "temperature": 3.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
+            "2027-01-02T13:00": {
+              "temperature": 5.4,
+              "precipitation": 0.5,
+              "rain": 0.5,
               "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 16
+              "weather_code": 53,
+              "probability": 45
             },
-            "2027-01-03T02:00": {
-              "temperature": 3.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 17
-            },
-            "2027-01-03T03:00": {
-              "temperature": 2.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 26
-            },
-            "2027-01-03T04:00": {
-              "temperature": 2.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 32
-            },
-            "2027-01-03T05:00": {
-              "temperature": 1.7,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 29
-            },
-            "2027-01-03T06:00": {
-              "temperature": 1.2,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 24
-            },
-            "2027-01-03T07:00": {
-              "temperature": 0.8,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 19
-            },
-            "2027-01-03T08:00": {
-              "temperature": 0.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 17
-            },
-            "2027-01-03T09:00": {
-              "temperature": 0.4,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 16
-            },
-            "2027-01-03T10:00": {
-              "temperature": 0.9,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 16
-            },
-            "2027-01-03T11:00": {
-              "temperature": 2.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 18
-            },
-            "2027-01-03T12:00": {
-              "temperature": 3.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 22
-            },
-            "2027-01-03T13:00": {
-              "temperature": 4.1,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 2,
-              "probability": 26
-            },
-            "2027-01-03T14:00": {
-              "temperature": 4.3,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 1,
-              "probability": 30
-            },
-            "2027-01-03T15:00": {
-              "temperature": 4.0,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 33
-            },
-            "2027-01-03T16:00": {
-              "temperature": 3.6,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 39
-            },
-            "2027-01-03T17:00": {
-              "temperature": 5.5,
-              "precipitation": 0.0,
-              "rain": 0.0,
-              "snowfall": 0.0,
-              "weather_code": 3,
-              "probability": 48
-            },
-            "2027-01-03T18:00": {
-              "temperature": 5.8,
+            "2027-01-02T14:00": {
+              "temperature": 6.0,
               "precipitation": 0.3,
               "rain": 0.3,
               "snowfall": 0.0,
               "weather_code": 51,
               "probability": 58
             },
-            "2027-01-03T19:00": {
-              "temperature": 6.6,
+            "2027-01-02T15:00": {
+              "temperature": 5.7,
               "precipitation": 0.1,
               "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 68
+              "probability": 80
+            },
+            "2027-01-02T16:00": {
+              "temperature": 6.2,
+              "precipitation": 0.5,
+              "rain": 0.5,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 97
+            },
+            "2027-01-02T17:00": {
+              "temperature": 5.9,
+              "precipitation": 0.4,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 100
+            },
+            "2027-01-02T18:00": {
+              "temperature": 5.9,
+              "precipitation": 0.4,
+              "rain": 0.3,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 100
+            },
+            "2027-01-02T19:00": {
+              "temperature": 5.9,
+              "precipitation": 0.7,
+              "rain": 0.6,
+              "snowfall": 0.0,
+              "weather_code": 53,
+              "probability": 97
+            },
+            "2027-01-02T20:00": {
+              "temperature": 5.2,
+              "precipitation": 0.2,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 82
+            },
+            "2027-01-02T21:00": {
+              "temperature": 4.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 61
+            },
+            "2027-01-02T22:00": {
+              "temperature": 3.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 42
+            },
+            "2027-01-02T23:00": {
+              "temperature": 2.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 27
+            },
+            "2027-01-03T00:00": {
+              "temperature": 2.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 15
+            },
+            "2027-01-03T01:00": {
+              "temperature": 0.7,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 6
+            },
+            "2027-01-03T02:00": {
+              "temperature": 0.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
+              "probability": 3
+            },
+            "2027-01-03T03:00": {
+              "temperature": 0.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 5
+            },
+            "2027-01-03T04:00": {
+              "temperature": 0.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 6
+            },
+            "2027-01-03T05:00": {
+              "temperature": 0.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 5
+            },
+            "2027-01-03T06:00": {
+              "temperature": -0.0,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 4
+            },
+            "2027-01-03T07:00": {
+              "temperature": -0.1,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 3
+            },
+            "2027-01-03T08:00": {
+              "temperature": -0.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 2,
+              "probability": 2
+            },
+            "2027-01-03T09:00": {
+              "temperature": -0.5,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 1
+            },
+            "2027-01-03T10:00": {
+              "temperature": -0.2,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2027-01-03T11:00": {
+              "temperature": 1.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 1,
+              "probability": 0
+            },
+            "2027-01-03T12:00": {
+              "temperature": 2.8,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 0,
+              "probability": 0
+            },
+            "2027-01-03T13:00": {
+              "temperature": 2.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 0
+            },
+            "2027-01-03T14:00": {
+              "temperature": 1.6,
+              "precipitation": 0.1,
+              "rain": 0.0,
+              "snowfall": 0.07,
+              "weather_code": 71,
+              "probability": 3
+            },
+            "2027-01-03T15:00": {
+              "temperature": 1.7,
+              "precipitation": 0.2,
+              "rain": 0.0,
+              "snowfall": 0.14,
+              "weather_code": 71,
+              "probability": 8
+            },
+            "2027-01-03T16:00": {
+              "temperature": 2.4,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 13
+            },
+            "2027-01-03T17:00": {
+              "temperature": 4.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 16
+            },
+            "2027-01-03T18:00": {
+              "temperature": 5.6,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 18
+            },
+            "2027-01-03T19:00": {
+              "temperature": 6.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
+              "snowfall": 0.0,
+              "weather_code": 3,
+              "probability": 23
             },
             "2027-01-03T20:00": {
-              "temperature": 6.9,
-              "precipitation": 0.2,
-              "rain": 0.2,
+              "temperature": 6.3,
+              "precipitation": 0.0,
+              "rain": 0.0,
               "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 77
+              "weather_code": 45,
+              "probability": 35
             },
             "2027-01-03T21:00": {
-              "temperature": 7.1,
+              "temperature": 6.4,
               "precipitation": 0.1,
               "rain": 0.1,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 85
+              "probability": 49
             },
             "2027-01-03T22:00": {
-              "temperature": 7.9,
-              "precipitation": 0.1,
-              "rain": 0.1,
-              "snowfall": 0.0,
-              "weather_code": 51,
-              "probability": 90
-            },
-            "2027-01-03T23:00": {
-              "temperature": 8.1,
+              "temperature": 6.7,
               "precipitation": 0.3,
               "rain": 0.3,
               "snowfall": 0.0,
               "weather_code": 51,
-              "probability": 90
+              "probability": 61
+            },
+            "2027-01-03T23:00": {
+              "temperature": 7.6,
+              "precipitation": 0.1,
+              "rain": 0.1,
+              "snowfall": 0.0,
+              "weather_code": 51,
+              "probability": 69
             }
           },
           "AROME": {
@@ -3658,7 +3767,7 @@
               "probability": null
             },
             "2027-01-01T07:00": {
-              "temperature": -0.2,
+              "temperature": -0.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3682,7 +3791,7 @@
               "probability": null
             },
             "2027-01-01T10:00": {
-              "temperature": 0.7,
+              "temperature": 0.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3690,7 +3799,7 @@
               "probability": null
             },
             "2027-01-01T11:00": {
-              "temperature": 1.7,
+              "temperature": 1.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3698,7 +3807,7 @@
               "probability": null
             },
             "2027-01-01T12:00": {
-              "temperature": 2.7,
+              "temperature": 2.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3706,7 +3815,7 @@
               "probability": null
             },
             "2027-01-01T13:00": {
-              "temperature": 3.1,
+              "temperature": 3.7,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3714,62 +3823,6 @@
               "probability": null
             },
             "2027-01-01T14:00": {
-              "temperature": 3.4,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T15:00": {
-              "temperature": 3.6,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T16:00": {
-              "temperature": 3.2,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T17:00": {
-              "temperature": 2.9,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T18:00": {
-              "temperature": 2.9,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T19:00": {
-              "temperature": 3.3,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T20:00": {
-              "temperature": 3.4,
-              "precipitation": 0.0,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-01T21:00": {
               "temperature": 3.5,
               "precipitation": 0.0,
               "rain": null,
@@ -3777,8 +3830,64 @@
               "weather_code": null,
               "probability": null
             },
-            "2027-01-01T22:00": {
+            "2027-01-01T15:00": {
+              "temperature": 3.2,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T16:00": {
               "temperature": 3.7,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T17:00": {
+              "temperature": 3.6,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T18:00": {
+              "temperature": 3.1,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T19:00": {
+              "temperature": 2.9,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T20:00": {
+              "temperature": 3.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T21:00": {
+              "temperature": 3.0,
+              "precipitation": 0.0,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
+            "2027-01-01T22:00": {
+              "temperature": 3.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3786,7 +3895,7 @@
               "probability": null
             },
             "2027-01-01T23:00": {
-              "temperature": 3.8,
+              "temperature": 3.4,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3794,7 +3903,7 @@
               "probability": null
             },
             "2027-01-02T00:00": {
-              "temperature": 3.7,
+              "temperature": 3.2,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3802,7 +3911,7 @@
               "probability": null
             },
             "2027-01-02T01:00": {
-              "temperature": 3.8,
+              "temperature": 3.3,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3810,7 +3919,7 @@
               "probability": null
             },
             "2027-01-02T02:00": {
-              "temperature": 4.2,
+              "temperature": 3.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3818,7 +3927,7 @@
               "probability": null
             },
             "2027-01-02T03:00": {
-              "temperature": 4.2,
+              "temperature": 4.1,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3826,7 +3935,7 @@
               "probability": null
             },
             "2027-01-02T04:00": {
-              "temperature": 4.4,
+              "temperature": 4.8,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3842,15 +3951,15 @@
               "probability": null
             },
             "2027-01-02T06:00": {
-              "temperature": 5.8,
-              "precipitation": 0.3,
+              "temperature": 4.8,
+              "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T07:00": {
-              "temperature": 5.9,
+              "temperature": 5.6,
               "precipitation": 0.0,
               "rain": null,
               "snowfall": null,
@@ -3858,31 +3967,31 @@
               "probability": null
             },
             "2027-01-02T08:00": {
-              "temperature": 5.6,
-              "precipitation": 0.3,
+              "temperature": 5.5,
+              "precipitation": 0.2,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T09:00": {
-              "temperature": 5.3,
-              "precipitation": 0.3,
+              "temperature": 4.9,
+              "precipitation": 0.9,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T10:00": {
-              "temperature": 5.0,
-              "precipitation": 0.1,
+              "temperature": 5.1,
+              "precipitation": 0.7,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T11:00": {
-              "temperature": 5.2,
+              "temperature": 5.5,
               "precipitation": 0.1,
               "rain": null,
               "snowfall": null,
@@ -3891,15 +4000,15 @@
             },
             "2027-01-02T12:00": {
               "temperature": 5.5,
-              "precipitation": 0.1,
+              "precipitation": 0.4,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T13:00": {
-              "temperature": 5.6,
-              "precipitation": 0.4,
+              "temperature": 5.9,
+              "precipitation": 1.6,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
@@ -3907,62 +4016,62 @@
             },
             "2027-01-02T14:00": {
               "temperature": 6.3,
-              "precipitation": 1.1,
-              "rain": null,
-              "snowfall": null,
-              "weather_code": null,
-              "probability": null
-            },
-            "2027-01-02T15:00": {
-              "temperature": 6.5,
               "precipitation": 2.0,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
+            "2027-01-02T15:00": {
+              "temperature": 6.3,
+              "precipitation": 0.9,
+              "rain": null,
+              "snowfall": null,
+              "weather_code": null,
+              "probability": null
+            },
             "2027-01-02T16:00": {
-              "temperature": 6.8,
-              "precipitation": 0.7,
+              "temperature": 6.6,
+              "precipitation": 0.6,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T17:00": {
-              "temperature": 6.7,
-              "precipitation": 0.8,
+              "temperature": 6.2,
+              "precipitation": 0.9,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T18:00": {
-              "temperature": 6.6,
-              "precipitation": 1.7,
+              "temperature": 6.3,
+              "precipitation": 0.5,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T19:00": {
-              "temperature": 6.3,
-              "precipitation": 1.2,
+              "temperature": 6.1,
+              "precipitation": 0.3,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T20:00": {
-              "temperature": 6.3,
-              "precipitation": 1.9,
+              "temperature": 5.8,
+              "precipitation": 0.4,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T21:00": {
-              "temperature": 5.8,
+              "temperature": 5.4,
               "precipitation": 0.8,
               "rain": null,
               "snowfall": null,
@@ -3970,16 +4079,16 @@
               "probability": null
             },
             "2027-01-02T22:00": {
-              "temperature": 5.5,
-              "precipitation": 0.6,
+              "temperature": 4.5,
+              "precipitation": 0.3,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
               "probability": null
             },
             "2027-01-02T23:00": {
-              "temperature": 5.1,
-              "precipitation": 0.3,
+              "temperature": 4.1,
+              "precipitation": 0.2,
               "rain": null,
               "snowfall": null,
               "weather_code": null,
@@ -4116,64 +4225,51 @@
           "2027-01-02T03:00": 0,
           "2027-01-02T04:00": 0,
           "2027-01-02T05:00": 0,
-          "2027-01-02T06:00": 0,
-          "2027-01-02T07:00": 13,
-          "2027-01-02T08:00": 35,
-          "2027-01-02T09:00": 35,
-          "2027-01-02T10:00": 38,
-          "2027-01-02T11:00": 33,
-          "2027-01-02T12:00": 33,
-          "2027-01-02T13:00": 30,
-          "2027-01-02T14:00": 38,
-          "2027-01-02T15:00": 25,
-          "2027-01-02T16:00": 20,
-          "2027-01-02T17:00": 33,
-          "2027-01-02T18:00": 23,
-          "2027-01-02T19:00": 18,
-          "2027-01-02T20:00": 8,
-          "2027-01-02T21:00": 5,
-          "2027-01-02T22:00": 3,
-          "2027-01-02T23:00": 10,
-          "2027-01-03T00:00": 10,
-          "2027-01-03T01:00": 10,
-          "2027-01-03T02:00": 12,
-          "2027-01-03T03:00": 13,
-          "2027-01-03T04:00": 15,
-          "2027-01-03T05:00": 19,
-          "2027-01-03T06:00": 23,
-          "2027-01-03T07:00": 28,
-          "2027-01-03T08:00": 34,
-          "2027-01-03T09:00": 40,
-          "2027-01-03T10:00": 45,
-          "2027-01-03T11:00": 49,
-          "2027-01-03T12:00": 52,
-          "2027-01-03T13:00": 55,
-          "2027-01-03T14:00": 59,
-          "2027-01-03T15:00": 64,
-          "2027-01-03T16:00": 68,
-          "2027-01-03T17:00": 71,
-          "2027-01-03T18:00": 73,
-          "2027-01-03T19:00": 73,
-          "2027-01-03T20:00": 72,
-          "2027-01-03T21:00": 69,
-          "2027-01-03T22:00": 63,
-          "2027-01-03T23:00": 43
+          "2027-01-02T06:00": 3,
+          "2027-01-02T07:00": 8,
+          "2027-01-02T08:00": 33,
+          "2027-01-02T09:00": 43,
+          "2027-01-02T10:00": 43,
+          "2027-01-02T11:00": 35,
+          "2027-01-02T12:00": 28,
+          "2027-01-02T13:00": 28,
+          "2027-01-02T14:00": 33,
+          "2027-01-02T15:00": 28,
+          "2027-01-02T16:00": 30,
+          "2027-01-02T17:00": 18,
+          "2027-01-02T18:00": 18,
+          "2027-01-02T19:00": 20,
+          "2027-01-02T20:00": 10,
+          "2027-01-02T21:00": 13,
+          "2027-01-02T22:00": 5,
+          "2027-01-02T23:00": 3,
+          "2027-01-03T00:00": 5,
+          "2027-01-03T01:00": 5,
+          "2027-01-03T02:00": 3,
+          "2027-01-03T03:00": 3,
+          "2027-01-03T04:00": 5,
+          "2027-01-03T05:00": 5,
+          "2027-01-03T06:00": 3,
+          "2027-01-03T07:00": 5,
+          "2027-01-03T08:00": 15,
+          "2027-01-03T09:00": 23,
+          "2027-01-03T10:00": 28,
+          "2027-01-03T11:00": 38,
+          "2027-01-03T12:00": 63,
+          "2027-01-03T13:00": 63,
+          "2027-01-03T14:00": 71,
+          "2027-01-03T15:00": 76,
+          "2027-01-03T16:00": 78,
+          "2027-01-03T17:00": 74,
+          "2027-01-03T18:00": 66,
+          "2027-01-03T19:00": 60,
+          "2027-01-03T20:00": 59,
+          "2027-01-03T21:00": 60,
+          "2027-01-03T22:00": 60,
+          "2027-01-03T23:00": 57
         },
         "errors": {},
         "times": [
-          "2027-01-01T08:00",
-          "2027-01-01T09:00",
-          "2027-01-01T10:00",
-          "2027-01-01T11:00",
-          "2027-01-01T12:00",
-          "2027-01-01T13:00",
-          "2027-01-01T14:00",
-          "2027-01-01T15:00",
-          "2027-01-01T16:00",
-          "2027-01-01T17:00",
-          "2027-01-01T18:00",
-          "2027-01-01T19:00",
-          "2027-01-01T20:00",
           "2027-01-01T21:00",
           "2027-01-01T22:00",
           "2027-01-01T23:00",
@@ -4208,34 +4304,47 @@
           "2027-01-03T04:00",
           "2027-01-03T05:00",
           "2027-01-03T06:00",
-          "2027-01-03T07:00"
+          "2027-01-03T07:00",
+          "2027-01-03T08:00",
+          "2027-01-03T09:00",
+          "2027-01-03T10:00",
+          "2027-01-03T11:00",
+          "2027-01-03T12:00",
+          "2027-01-03T13:00",
+          "2027-01-03T14:00",
+          "2027-01-03T15:00",
+          "2027-01-03T16:00",
+          "2027-01-03T17:00",
+          "2027-01-03T18:00",
+          "2027-01-03T19:00",
+          "2027-01-03T20:00"
         ],
         "diagnostics": {
           "models": {
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:23.854715+01:00",
-              "finished_at": "2027-01-01T08:24:23.957881+01:00",
-              "duration_seconds": 0.103,
+              "started_at": "2027-01-01T21:07:32.561464+01:00",
+              "finished_at": "2027-01-01T21:07:32.647739+01:00",
+              "duration_seconds": 0.086,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:24.458029+01:00",
-              "finished_at": "2027-01-01T08:24:24.547628+01:00",
-              "duration_seconds": 0.09,
+              "started_at": "2027-01-01T21:07:33.147893+01:00",
+              "finished_at": "2027-01-01T21:07:33.232187+01:00",
+              "duration_seconds": 0.084,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:25.047777+01:00",
-              "finished_at": "2027-01-01T08:24:25.132235+01:00",
-              "duration_seconds": 0.084,
+              "started_at": "2027-01-01T21:07:33.732340+01:00",
+              "finished_at": "2027-01-01T21:07:33.817358+01:00",
+              "duration_seconds": 0.085,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -4243,17 +4352,17 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:24:25.632439+01:00",
-            "finished_at": "2027-01-01T08:24:25.730374+01:00",
-            "duration_seconds": 0.098,
+            "started_at": "2027-01-01T21:07:34.317529+01:00",
+            "finished_at": "2027-01-01T21:07:34.398992+01:00",
+            "duration_seconds": 0.081,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:24:25.730425+01:00",
-            "finished_at": "2027-01-01T08:24:25.822446+01:00",
-            "duration_seconds": 0.092,
+            "started_at": "2027-01-01T21:07:34.399034+01:00",
+            "finished_at": "2027-01-01T21:07:34.481892+01:00",
+            "duration_seconds": 0.083,
             "hours": 72
           }
         }
@@ -4261,9 +4370,9 @@
       "diagnostics": {
         "daily": {
           "status": "ok",
-          "started_at": "2027-01-01T08:21:55.219911+01:00",
-          "finished_at": "2027-01-01T08:24:23.755811+01:00",
-          "duration_seconds": 148.536,
+          "started_at": "2027-01-01T21:06:39.095289+01:00",
+          "finished_at": "2027-01-01T21:07:32.474713+01:00",
+          "duration_seconds": 53.379,
           "error": null,
           "models": {
             "ECMWF": {
@@ -4288,9 +4397,9 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta",
-            "started_at": "2027-01-01T08:24:23.755861+01:00",
-            "finished_at": "2027-01-01T08:24:23.854679+01:00",
-            "duration_seconds": 0.099,
+            "started_at": "2027-01-01T21:07:32.474759+01:00",
+            "finished_at": "2027-01-01T21:07:32.561433+01:00",
+            "duration_seconds": 0.087,
             "days": 4
           }
         },
@@ -4299,27 +4408,27 @@
             "ECMWF": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:23.854715+01:00",
-              "finished_at": "2027-01-01T08:24:23.957881+01:00",
-              "duration_seconds": 0.103,
+              "started_at": "2027-01-01T21:07:32.561464+01:00",
+              "finished_at": "2027-01-01T21:07:32.647739+01:00",
+              "duration_seconds": 0.086,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "GFS": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:24.458029+01:00",
-              "finished_at": "2027-01-01T08:24:24.547628+01:00",
-              "duration_seconds": 0.09,
+              "started_at": "2027-01-01T21:07:33.147893+01:00",
+              "finished_at": "2027-01-01T21:07:33.232187+01:00",
+              "duration_seconds": 0.084,
               "hours": 72,
               "cache_age_seconds_before": null
             },
             "AROME": {
               "status": "ok",
               "source": "consulta_nueva",
-              "started_at": "2027-01-01T08:24:25.047777+01:00",
-              "finished_at": "2027-01-01T08:24:25.132235+01:00",
-              "duration_seconds": 0.084,
+              "started_at": "2027-01-01T21:07:33.732340+01:00",
+              "finished_at": "2027-01-01T21:07:33.817358+01:00",
+              "duration_seconds": 0.085,
               "hours": 48,
               "cache_age_seconds_before": null
             }
@@ -4327,40 +4436,59 @@
           "ARPEGE": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:24:25.632439+01:00",
-            "finished_at": "2027-01-01T08:24:25.730374+01:00",
-            "duration_seconds": 0.098,
+            "started_at": "2027-01-01T21:07:34.317529+01:00",
+            "finished_at": "2027-01-01T21:07:34.398992+01:00",
+            "duration_seconds": 0.081,
             "hours": 96
           },
           "probabilities": {
             "status": "ok",
             "source": "consulta_o_cache_interna_no_expuesta",
-            "started_at": "2027-01-01T08:24:25.730425+01:00",
-            "finished_at": "2027-01-01T08:24:25.822446+01:00",
-            "duration_seconds": 0.092,
+            "started_at": "2027-01-01T21:07:34.399034+01:00",
+            "finished_at": "2027-01-01T21:07:34.481892+01:00",
+            "duration_seconds": 0.083,
             "hours": 72
           }
         }
       },
       "air_quality": {
         "2027-01-01": 33,
-        "2027-01-02": 30,
-        "2027-01-03": 31,
-        "2027-01-04": 28,
-        "2027-01-05": 32
+        "2027-01-02": 31,
+        "2027-01-03": 30,
+        "2027-01-04": 27,
+        "2027-01-05": 32,
+        "2027-01-06": 29
       },
       "alerts": {
         "models": [
           {
+            "model": "ECMWF (europeo)",
+            "type": "rain",
+            "severity": 12.4,
+            "text": "🌧️ 2027-01-02: llega la lluvia tras días secos (8.5 mm ese día, prob. máx. 100%). 💧 Acumulado en los próximos 3 días: 12.4 mm."
+          },
+          {
+            "model": "ECMWF (europeo)",
+            "type": "viento",
+            "severity": 69.8,
+            "text": "💨🔴⚠️ 2027-01-03: rachas de hasta 70 km/h previstas en Oco (Avila), componente O."
+          },
+          {
             "model": "GFS",
             "type": "rain",
-            "severity": 8.4,
-            "text": "☔ 2027-01-02: llega la lluvia tras días secos (4.7 mm ese día, prob. máx. 100%). 💧 Acumulado en los próximos 3 días: 8.4 mm."
+            "severity": 5.9,
+            "text": "☔ 2027-01-02: llega la lluvia tras días secos (3.2 mm ese día, prob. máx. 100%). 💧 Acumulado en los próximos 3 días: 5.9 mm."
+          },
+          {
+            "model": "GFS",
+            "type": "nieve",
+            "severity": 0.21,
+            "text": "❄️ 2027-01-03: posible nevada en Oco (Avila) — ~0.2 cm caídos, probabilidad 69%. 🏔️ Cota de nieve estimada ≈ 1110 m (isozero 1210 m). Nieve cuajada estimada: 0.0 cm."
           },
           {
             "model": "GFS",
             "type": "viento",
-            "severity": 85.0,
+            "severity": 84.6,
             "text": "💨🔴⚠️ 2027-01-02: rachas de hasta 85 km/h previstas en Oco (Avila), componente O."
           }
         ],
@@ -4368,11 +4496,11 @@
           "available": false,
           "alerts": [],
           "new_ids": [],
-          "error": "502 Server Error: Bad Gateway for url: https://opendata.aemet.es/opendata/api/avisos_cap/ultimoelaborado/area/67"
+          "error": "504 Server Error: Gateway Timeout for url: https://opendata.aemet.es/opendata/api/avisos_cap/ultimoelaborado/area/67"
         }
       },
-      "model_agreement": "📊⚠️ 🇺🇸 GFS y 🔬 AROME difieren para 2027-01-02 (Tmax 6.0/6.8 °C, lluvia 4.7/12.7 mm) — previsión aún incierta.",
-      "confidence": null,
+      "model_agreement": "📊⚠️ 🇪🇺 ECMWF (europeo) y 🇺🇸 GFS difieren para 2027-01-02 (Tmax 6.1/6.2 °C, lluvia 8.5/3.2 mm) — previsión aún incierta.",
+      "confidence": 44.0,
       "previous_forecast": {},
       "errors": {}
     }
